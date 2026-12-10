@@ -28,8 +28,8 @@
     <text x="400" y="798" text-anchor="middle" font-size="84" font-weight="800" fill="#ffffff">SCHILTIGHEIM</text>
 
     <rect x="160" y="866" width="480" height="2" fill="#ffffff" opacity=".22"/>
-    <text x="400" y="920" font-size="40" font-weight="700" fill="#ffffff">week-end des 6 et 7 février</text>
-    <text x="400" y="958" font-size="25" font-weight="600" fill="#fdd835">date et horaire à confirmer</text>
-    <text x="400" y="996" font-size="27" font-weight="500" fill="#ffffff" opacity=".7">Salle Marie Marvingt, Villers-lès-Nancy</text>
+    <text x="400" y="932" font-size="40" font-weight="700" fill="#ffffff">samedi 6 février · 19h00</text>
+    
+    <text x="400" y="978" font-size="27" font-weight="500" fill="#ffffff" opacity=".7">Salle Marie Marvingt, Villers-lès-Nancy</text>
   </g>
 </svg>

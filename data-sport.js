@@ -2,261 +2,30 @@
 // Rencontres des clubs de haut niveau du Grand Nancy, à domicile uniquement.
 // Sources : sites officiels des clubs et des ligues (voir sport-scrape.js).
 // Régénérer : node sport-scrape.js && node update-sport.js
-// Généré le : 2026-11-12 — 72 rencontre(s) à venir.
+// Généré le : 2026-12-10 — 61 rencontre(s) à venir.
 
 const CATEGORIES = {
   "volley": {
     "label": "Volley",
     "emoji": "🏐"
   },
-  "hand": {
-    "label": "Handball",
-    "emoji": "🤾"
+  "foot": {
+    "label": "Football",
+    "emoji": "⚽"
   },
   "basket": {
     "label": "Basket",
     "emoji": "🏀"
   },
-  "foot": {
-    "label": "Football",
-    "emoji": "⚽"
+  "hand": {
+    "label": "Handball",
+    "emoji": "🤾"
   }
 };
 
-const GENERATED_AT = "2026-11-12";
+const GENERATED_AT = "2026-12-10";
 
 const EVENTS = [
-  {
-    "uuid": "sport-gnvb-10019",
-    "title": "GNVB - Reims",
-    "category": "volley",
-    "subcats": [
-      "Grand Nancy Volley-Ball",
-      "Reims",
-      "Ligue B Masculine"
-    ],
-    "date": "2026-11-14",
-    "endDate": "2026-11-14",
-    "dateText": "Samedi 14 novembre 2026",
-    "schedule": "19h00",
-    "place": "Parc des Sports des Nations",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-sport/sport-gnvb-10019.svg",
-    "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
-  },
-  {
-    "uuid": "sport-nancy-villers-ffh-2639069",
-    "title": "NANCY / VILLERS - ABBEVILLE E A L",
-    "category": "hand",
-    "subcats": [
-      "Entente Nancy / Villers Handball",
-      "ABBEVILLE E A L",
-      "Nationale 2 masculine"
-    ],
-    "date": "2026-11-14",
-    "endDate": "2026-11-14",
-    "dateText": "Samedi 14 novembre 2026",
-    "schedule": "20h30",
-    "place": "Gymnase Provençal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-sport/sport-nancy-villers-ffh-2639069.svg",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/",
-    "addedAt": "2026-09-29"
-  },
-  {
-    "uuid": "sport-nancy-villers-2-ffh-2640127",
-    "title": "NANCY / VILLERS 2 - VAL DE GRAY HB",
-    "category": "hand",
-    "subcats": [
-      "Entente Nancy / Villers Handball (Nationale 3)",
-      "VAL DE GRAY HB",
-      "Nationale 3 masculine"
-    ],
-    "date": "2026-11-14",
-    "endDate": "2026-11-14",
-    "dateText": "Samedi 14 novembre 2026",
-    "schedule": "21h00",
-    "place": "Salle Marie Marvingt",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-sport/sport-nancy-villers-2-ffh-2640127.svg",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190854/",
-    "addedAt": "2026-09-30"
-  },
-  {
-    "uuid": "sport-sluc-fec-135773",
-    "title": "SLUC - BC Parnu",
-    "category": "basket",
-    "subcats": [
-      "SLUC Nancy Basket",
-      "BC Parnu",
-      "FIBA Europe Cup"
-    ],
-    "date": "2026-11-17",
-    "endDate": "2026-11-17",
-    "dateText": "Mardi 17 novembre 2026",
-    "schedule": "20h00",
-    "place": "Palais des Sports Jean Weille",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-sport/sport-sluc-fec-135773.svg",
-    "url": "https://billetterie.sluc-basket.fr/",
-    "addedAt": "2026-09-29"
-  },
-  {
-    "uuid": "sport-asnl-633130",
-    "title": "ASNL - Dijon FCO",
-    "category": "foot",
-    "subcats": [
-      "AS Nancy-Lorraine",
-      "Dijon FCO",
-      "Ligue 2 BKT"
-    ],
-    "date": "2026-11-20",
-    "endDate": "2026-11-20",
-    "dateText": "Vendredi 20 novembre 2026",
-    "schedule": "20h00",
-    "place": "Stade Marcel-Picot",
-    "city": "Tomblaine",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-sport/sport-asnl-633130.svg",
-    "url": "http://asnlbillets.net/Pages/Start.aspx",
-    "addedAt": "2026-09-18"
-  },
-  {
-    "uuid": "sport-sluc-j9",
-    "title": "SLUC - Pau-Lacq-Orthez",
-    "category": "basket",
-    "subcats": [
-      "SLUC Nancy Basket",
-      "Pau-Lacq-Orthez",
-      "Betclic ÉLITE"
-    ],
-    "date": "2026-11-21",
-    "endDate": "2026-11-21",
-    "dateText": "Samedi 21 novembre 2026",
-    "schedule": "18h00",
-    "place": "Palais des Sports Jean Weille",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-sport/sport-sluc-j9.svg",
-    "url": "https://billetterie.sluc-basket.fr/",
-    "addedAt": "2026-09-06"
-  },
-  {
-    "uuid": "sport-vnvb-636451",
-    "title": "VNVB - Béziers VB",
-    "category": "volley",
-    "subcats": [
-      "Vandœuvre Nancy Volley-Ball",
-      "Béziers VB",
-      "Saforelle Power 6"
-    ],
-    "date": "2026-11-21",
-    "endDate": "2026-11-21",
-    "dateText": "Samedi 21 novembre 2026",
-    "schedule": "19h30",
-    "place": "Parc des Sports des Nations",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-sport/sport-vnvb-636451.svg",
-    "url": "https://www.vnvb.fr/billetterie/",
-    "addedAt": "2026-09-18"
-  },
-  {
-    "uuid": "sport-villers-f-ffh-2649452",
-    "title": "VILLERS HB - CHEVIGNY ST SAUVEUR HANDBALL",
-    "category": "hand",
-    "subcats": [
-      "Villers Handball (féminines)",
-      "CHEVIGNY ST SAUVEUR HANDBALL",
-      "Nationale 2 féminine"
-    ],
-    "date": "2026-11-21",
-    "endDate": "2026-11-21",
-    "dateText": "Samedi 21 novembre 2026",
-    "schedule": "20h00",
-    "place": "Salle Marie Marvingt",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-sport/sport-villers-f-ffh-2649452.svg",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-feminine-2026-2027-32609/poule-191246/",
-    "addedAt": "2026-09-29"
-  },
-  {
-    "uuid": "sport-gnvb-10007",
-    "title": "GNVB - Martigues",
-    "category": "volley",
-    "subcats": [
-      "Grand Nancy Volley-Ball",
-      "Martigues",
-      "Ligue B Masculine"
-    ],
-    "date": "2026-11-28",
-    "endDate": "2026-11-28",
-    "dateText": "Samedi 28 novembre 2026",
-    "schedule": "19h00",
-    "place": "Parc des Sports des Nations",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-sport/sport-gnvb-10007.svg",
-    "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
-  },
-  {
-    "uuid": "sport-nancy-villers-2-ffh-2640141",
-    "title": "NANCY / VILLERS 2 - HOENHEIM",
-    "category": "hand",
-    "subcats": [
-      "Entente Nancy / Villers Handball (Nationale 3)",
-      "HOENHEIM",
-      "Nationale 3 masculine"
-    ],
-    "date": "2026-11-28",
-    "endDate": "2026-11-28",
-    "dateText": "Samedi 28 novembre 2026",
-    "schedule": "19h00",
-    "place": "Salle Marie Marvingt",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-sport/sport-nancy-villers-2-ffh-2640141.svg",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190854/",
-    "addedAt": "2026-09-30"
-  },
-  {
-    "uuid": "sport-nancy-villers-ffh-2639081",
-    "title": "NANCY / VILLERS - HBC LIVRY-GARGAN",
-    "category": "hand",
-    "subcats": [
-      "Entente Nancy / Villers Handball",
-      "HBC LIVRY-GARGAN",
-      "Nationale 2 masculine"
-    ],
-    "date": "2026-11-28",
-    "endDate": "2026-11-28",
-    "dateText": "Samedi 28 novembre 2026",
-    "schedule": "20h30",
-    "place": "Gymnase Provençal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-sport/sport-nancy-villers-ffh-2639081.svg",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/",
-    "addedAt": "2026-09-29"
-  },
   {
     "uuid": "sport-gnvb-9995",
     "title": "GNVB - France Avenir",
@@ -276,7 +45,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-9995.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-asnl-633132",
@@ -381,7 +150,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-9989.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-nancy-villers-2-ffh-2640154",
@@ -423,7 +192,7 @@ const EVENTS = [
     "reservation": false,
     "image": "affiches-sport/sport-nancy-villers-ffh-2639093.svg",
     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/",
-    "addedAt": "2026-09-29"
+    "addedAt": "2026-11-19"
   },
   {
     "uuid": "sport-gnvb-9983",
@@ -444,7 +213,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-9983.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-vnvb-636457",
@@ -500,7 +269,7 @@ const EVENTS = [
     "date": "2027-01-09",
     "endDate": "2027-01-09",
     "dateText": "Samedi 9 janvier 2027",
-    "schedule": "20h00",
+    "schedule": "18h30",
     "place": "Palais des Sports Jean Weille",
     "city": "Nancy",
     "free": false,
@@ -528,7 +297,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-9965.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-asnl-633134",
@@ -626,7 +395,7 @@ const EVENTS = [
     "date": "2027-01-23",
     "endDate": "2027-01-23",
     "dateText": "Samedi 23 janvier 2027",
-    "schedule": "20h00",
+    "schedule": "18h00",
     "place": "Palais des Sports Jean Weille",
     "city": "Nancy",
     "free": false,
@@ -675,28 +444,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10061.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
-  },
-  {
-    "uuid": "sport-nancy-villers-2-ffh-2640159",
-    "title": "NANCY / VILLERS 2 - E. STRASBOURG SCHILTIGHEIM ALSACE HANDBALL",
-    "category": "hand",
-    "subcats": [
-      "Entente Nancy / Villers Handball (Nationale 3)",
-      "E. STRASBOURG SCHILTIGHEIM ALSACE HANDBALL",
-      "Nationale 3 masculine"
-    ],
-    "date": "2027-02-06",
-    "endDate": "2027-02-07",
-    "dateText": "Week-end des 6 et 7 février 2027 (date à confirmer)",
-    "schedule": "",
-    "place": "Salle Marie Marvingt",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-sport/sport-nancy-villers-2-ffh-2640159.svg",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190854/",
-    "addedAt": "2026-10-16"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-gnvb-10066",
@@ -717,7 +465,28 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10066.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
+  },
+  {
+    "uuid": "sport-nancy-villers-2-ffh-2640159",
+    "title": "NANCY / VILLERS 2 - E. STRASBOURG SCHILTIGHEIM ALSACE HANDBALL",
+    "category": "hand",
+    "subcats": [
+      "Entente Nancy / Villers Handball (Nationale 3)",
+      "E. STRASBOURG SCHILTIGHEIM ALSACE HANDBALL",
+      "Nationale 3 masculine"
+    ],
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "dateText": "Samedi 6 février 2027",
+    "schedule": "19h00",
+    "place": "Salle Marie Marvingt",
+    "city": "Villers-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "affiches-sport/sport-nancy-villers-2-ffh-2640159.svg",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190854/",
+    "addedAt": "2026-10-16"
   },
   {
     "uuid": "sport-nancy-villers-ffh-2639099",
@@ -738,7 +507,7 @@ const EVENTS = [
     "reservation": false,
     "image": "affiches-sport/sport-nancy-villers-ffh-2639099.svg",
     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/",
-    "addedAt": "2026-09-29"
+    "addedAt": "2026-12-06"
   },
   {
     "uuid": "sport-asnl-633138",
@@ -885,7 +654,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10085.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-nancy-villers-ffh-2639117",
@@ -990,7 +759,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10090.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-asnl-633142",
@@ -1095,7 +864,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10103.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-nancy-villers-2-ffh-2640186",
@@ -1242,7 +1011,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10122.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-gnvb-10126",
@@ -1263,7 +1032,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10126.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-nancy-villers-2-ffh-2640200",
@@ -1305,7 +1074,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10133.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-sluc-j27",
@@ -1347,7 +1116,7 @@ const EVENTS = [
     "reservation": false,
     "image": "affiches-sport/sport-nancy-villers-ffh-2639141.svg",
     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/",
-    "addedAt": "2026-11-07"
+    "addedAt": "2026-12-06"
   },
   {
     "uuid": "sport-asnl-633147",
@@ -1431,7 +1200,7 @@ const EVENTS = [
     "reservation": true,
     "image": "affiches-sport/sport-gnvb-10145.svg",
     "url": "https://www.nancy-volley.fr/billetterie/",
-    "addedAt": "2026-10-29"
+    "addedAt": "2026-11-29"
   },
   {
     "uuid": "sport-asnl-633149",
@@ -1536,6 +1305,6 @@ const EVENTS = [
     "reservation": false,
     "image": "affiches-sport/sport-nancy-villers-ffh-2639153.svg",
     "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/",
-    "addedAt": "2026-09-29"
+    "addedAt": "2026-11-26"
   }
 ];

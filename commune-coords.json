@@ -1971,5 +1971,20 @@
  },
  "autigny-la-tour": null,
  "coin-sur-seille": null,
- "vandieres": null
+ "vandieres": null,
+ "phalsbourg": {
+  "lat": 48.765612,
+  "lon": 7.2622,
+  "city": "Phalsbourg"
+ },
+ "mecleuves": {
+  "lat": 49.054156,
+  "lon": 6.270419,
+  "city": "Mécleuves"
+ },
+ "marieulles": {
+  "lat": 49.004495,
+  "lon": 6.096303,
+  "city": "Marieulles"
+ }
 }

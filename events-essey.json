@@ -1,173 +1,5 @@
 [
   {
-    "uuid": "essey-repair-cafe-du-12-novembre",
-    "title": "Repair Café du 12 novembre",
-    "category": "conference",
-    "catLabel": "Conférences & rencontres",
-    "catEmoji": "🎓",
-    "subcats": [
-      "Vie associative"
-    ],
-    "date": "2026-11-12",
-    "endDate": "2026-11-12",
-    "dateText": "",
-    "schedule": "17h à 20h",
-    "place": "Foyer Foch",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/repair_cafe_new_1.jpg?itok=WozypZi1",
-    "url": "https://www.esseylesnancy.fr/agenda/repair-cafe-du-12-novembre",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-exposition-trois-regards-un-horizon-week-end-2",
-    "title": "Exposition : Trois regards, un horizon... - Week-end 2",
-    "category": "exposition",
-    "catLabel": "Expositions",
-    "catEmoji": "🖼️",
-    "subcats": [
-      "Exposition temporaire"
-    ],
-    "date": "2026-11-14",
-    "endDate": "2026-11-15",
-    "dateText": "",
-    "schedule": "14h à 18h",
-    "place": "Espace Michel Stricher",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/becker1.jpeg?itok=UHD3fsUT",
-    "url": "https://www.esseylesnancy.fr/agenda/exposition-trois-regards-un-horizon-week-end-2",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-brocante-musicale",
-    "title": "Brocante musicale",
-    "category": "autre",
-    "catLabel": "Autre",
-    "catEmoji": "📌",
-    "subcats": [
-      "Vie culturelle"
-    ],
-    "date": "2026-11-15",
-    "endDate": "2026-11-15",
-    "dateText": "",
-    "schedule": "10h",
-    "place": "Salle Maringer",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_1754454214.jpeg?itok=4mgsG_cV",
-    "url": "https://www.esseylesnancy.fr/agenda/brocante-musicale",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-exposition-bonjour-monsieur-galle",
-    "title": "Exposition « Bonjour, Monsieur Gallé »",
-    "category": "exposition",
-    "catLabel": "Expositions",
-    "catEmoji": "🖼️",
-    "subcats": [
-      "Vie culturelle"
-    ],
-    "date": "2026-11-16",
-    "endDate": "2026-11-20",
-    "dateText": "",
-    "schedule": "0h",
-    "place": "Collège Émile Gallé",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/expo-bonjour_monsieur_galle.jpg?itok=Kln4i1_A",
-    "url": "https://www.esseylesnancy.fr/agenda/exposition-bonjour-monsieur-galle",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-atelier-dart-floral-du-conseil-de-quartier-centre",
-    "title": "Atelier d'art floral du Conseil de quartier Centre",
-    "category": "citoyennete",
-    "catLabel": "Citoyenneté",
-    "catEmoji": "🤝",
-    "subcats": [
-      "Vie associative"
-    ],
-    "date": "2026-11-28",
-    "endDate": "2026-11-28",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/atelier-floral-visu-site.jpg?itok=-SPewAFe",
-    "url": "https://www.esseylesnancy.fr/agenda/atelier-dart-floral-du-conseil-de-quartier-centre",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-broc-aux-jouets",
-    "title": "Broc aux jouets",
-    "category": "activite",
-    "catLabel": "Activités & ateliers",
-    "catEmoji": "🎨",
-    "subcats": [
-      "Vie associative"
-    ],
-    "date": "2026-11-28",
-    "endDate": "2026-11-28",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_278170744.jpeg?itok=f-YcDGW6",
-    "url": "https://www.esseylesnancy.fr/agenda/broc-aux-jouets",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-boites-de-noel-solidaires-collecte-au-marche-solidaire-de-mouzimpre",
-    "title": "Boîtes de Noël solidaires : collecte au marché solidaire de Mouzimpré",
-    "category": "autre",
-    "catLabel": "Autre",
-    "catEmoji": "📌",
-    "subcats": [
-      "Solidarité"
-    ],
-    "date": "2026-12-04",
-    "endDate": "2026-12-04",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_300081131.jpeg?itok=N4BgTNjc",
-    "url": "https://www.esseylesnancy.fr/agenda/boites-de-noel-solidaires-collecte-au-marche-solidaire-de-mouzimpre",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-saint-nicolas-domicile",
-    "title": "Saint Nicolas à domicile",
-    "category": "activite",
-    "catLabel": "Activités & ateliers",
-    "catEmoji": "🎨",
-    "subcats": [
-      "Vie associative"
-    ],
-    "date": "2026-12-04",
-    "endDate": "2026-12-04",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/mg_2265-860x400.jpg?itok=I-js3Iup",
-    "url": "https://www.esseylesnancy.fr/agenda/saint-nicolas-domicile",
-    "source": "essey"
-  },
-  {
     "uuid": "essey-repair-cafe-du-10-decembre",
     "title": "Repair Café du 10 décembre",
     "category": "conference",
@@ -179,13 +11,34 @@
     "date": "2026-12-10",
     "endDate": "2026-12-10",
     "dateText": "",
-    "schedule": "",
-    "place": "",
+    "schedule": "17h à 20h",
+    "place": "Foyer Foch",
     "city": "Essey-lès-Nancy",
     "free": true,
     "reservation": false,
     "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/repair_cafe_new_1.jpg?itok=WozypZi1",
     "url": "https://www.esseylesnancy.fr/agenda/repair-cafe-du-10-decembre",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-marche-de-la-saint-nicolas-createurs-et-metiers-dart",
+    "title": "Marché de la Saint-Nicolas : créateurs et métiers d’art",
+    "category": "citoyennete",
+    "catLabel": "Citoyenneté",
+    "catEmoji": "🤝",
+    "subcats": [
+      "Vie municipale"
+    ],
+    "date": "2026-12-12",
+    "endDate": "2026-12-12",
+    "dateText": "",
+    "schedule": "16h à 20h",
+    "place": "Parc Maringer",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/saint_nicolas_0.jpg?itok=OELmpo5r",
+    "url": "https://www.esseylesnancy.fr/agenda/marche-de-la-saint-nicolas-createurs-et-metiers-dart",
     "source": "essey"
   },
   {
@@ -200,34 +53,13 @@
     "date": "2026-12-12",
     "endDate": "2026-12-12",
     "dateText": "",
-    "schedule": "",
-    "place": "",
+    "schedule": "17h à 20h",
+    "place": "Centre ville",
     "city": "Essey-lès-Nancy",
     "free": true,
     "reservation": false,
     "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/saint_nicolas_0.jpg?itok=OELmpo5r",
     "url": "https://www.esseylesnancy.fr/agenda/defile-de-la-saint-nicolas",
-    "source": "essey"
-  },
-  {
-    "uuid": "essey-marche-de-la-saint-nicolas",
-    "title": "Marché de la Saint-Nicolas",
-    "category": "citoyennete",
-    "catLabel": "Citoyenneté",
-    "catEmoji": "🤝",
-    "subcats": [
-      "Vie municipale"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/saint_nicolas_0.jpg?itok=OELmpo5r",
-    "url": "https://www.esseylesnancy.fr/agenda/marche-de-la-saint-nicolas",
     "source": "essey"
   },
   {
@@ -242,8 +74,8 @@
     "date": "2026-12-13",
     "endDate": "2026-12-13",
     "dateText": "",
-    "schedule": "",
-    "place": "",
+    "schedule": "9h25",
+    "place": "Parc Maringer",
     "city": "Essey-lès-Nancy",
     "free": true,
     "reservation": false,
@@ -263,8 +95,8 @@
     "date": "2026-12-14",
     "endDate": "2026-12-14",
     "dateText": "",
-    "schedule": "",
-    "place": "",
+    "schedule": "20h",
+    "place": "Hôtel de ville",
     "city": "Essey-lès-Nancy",
     "free": true,
     "reservation": false,
@@ -273,24 +105,171 @@
     "source": "essey"
   },
   {
-    "uuid": "essey-noel-des-enfants-asceens",
-    "title": "Noël des enfants ascéens",
+    "uuid": "essey-et-vous-quest-ce-que-vous-faites-pour-votre-sante-mentale-et-celle-des-autres",
+    "title": "Et vous, qu'est-ce que vous faites pour votre santé mentale et celle des autres ?",
     "category": "autre",
     "catLabel": "Autre",
     "catEmoji": "📌",
     "subcats": [
-      "Vie culturelle"
+      "Santé"
+    ],
+    "date": "2026-12-15",
+    "endDate": "2026-12-15",
+    "dateText": "",
+    "schedule": "19h à 21h",
+    "place": "Maison des Associations",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/reunion-publique-AdobeStock_165807958.jpeg?itok=k9OvDbKv",
+    "url": "https://www.esseylesnancy.fr/agenda/et-vous-quest-ce-que-vous-faites-pour-votre-sante-mentale-et-celle-des-autres",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-atelier-sante-intime-tout-savoir-sur-les-regles-et-les-protections-periodiques",
+    "title": "Atelier santé intime : tout savoir sur les règles et les protections périodiques",
+    "category": "activite",
+    "catLabel": "Activités & ateliers",
+    "catEmoji": "🎨",
+    "subcats": [
+      "Santé"
+    ],
+    "date": "2026-12-16",
+    "endDate": "2026-12-16",
+    "dateText": "",
+    "schedule": "14h à 16h",
+    "place": "Espace Pierre de Lune",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_501726947.jpeg?itok=S497Fwpz",
+    "url": "https://www.esseylesnancy.fr/agenda/atelier-sante-intime-tout-savoir-sur-les-regles-et-les-protections-periodiques",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-essey-fete-noel",
+    "title": "Essey fête Noël !",
+    "category": "festival",
+    "catLabel": "Festivals",
+    "catEmoji": "🎪",
+    "subcats": [
+      "Jeunesse"
     ],
     "date": "2026-12-21",
     "endDate": "2026-12-21",
+    "dateText": "",
+    "schedule": "14h30 à 22h",
+    "place": "Salle Maringer",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_303802675.jpeg?itok=lxGdFBgv",
+    "url": "https://www.esseylesnancy.fr/agenda/essey-fete-noel",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-soiree-dansante-de-la-saint-sylvestre",
+    "title": "Soirée dansante de la Saint-Sylvestre",
+    "category": "activite",
+    "catLabel": "Activités & ateliers",
+    "catEmoji": "🎨",
+    "subcats": [
+      "Vie associative"
+    ],
+    "date": "2026-12-31",
+    "endDate": "2026-12-31",
+    "dateText": "",
+    "schedule": "20h30",
+    "place": "Salle Maringer",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_211614039.jpeg?itok=f5AMiagQ",
+    "url": "https://www.esseylesnancy.fr/agenda/soiree-dansante-de-la-saint-sylvestre",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-reunion-du-comite-animal-dans-la-ville",
+    "title": "Réunion du comité \"Animal dans la Ville\"",
+    "category": "autre",
+    "catLabel": "Autre",
+    "catEmoji": "📌",
+    "subcats": [
+      "Animal dans la ville"
+    ],
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "dateText": "",
+    "schedule": "10h à 12h",
+    "place": "Maison des Associations",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_2210203603.jpeg?itok=4bhJwkpY",
+    "url": "https://www.esseylesnancy.fr/agenda/reunion-du-comite-animal-dans-la-ville",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-voyages-seniors-2027-reunion-dinformation",
+    "title": "Voyages seniors 2027 : réunion d'information",
+    "category": "autre",
+    "catLabel": "Autre",
+    "catEmoji": "📌",
+    "subcats": [
+      "Seniors"
+    ],
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "dateText": "",
+    "schedule": "15h à 16h30",
+    "place": "Salle Maringer",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_1505224367.jpeg?itok=ntYVmYy9",
+    "url": "https://www.esseylesnancy.fr/agenda/voyages-seniors-2027-reunion-dinformation",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-voyages-seniors-2027-journee-dinscription",
+    "title": "Voyages seniors 2027 : journée d'inscription",
+    "category": "activite",
+    "catLabel": "Activités & ateliers",
+    "catEmoji": "🎨",
+    "subcats": [
+      "Seniors"
+    ],
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "dateText": "",
+    "schedule": "9h à 16h",
+    "place": "Salle Maringer",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_1505224367.jpeg?itok=ntYVmYy9",
+    "url": "https://www.esseylesnancy.fr/agenda/voyages-seniors-2027-journee-dinscription",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-balade-canine-loppidum",
+    "title": "Balade canine à l'Oppidum",
+    "category": "autre",
+    "catLabel": "Autre",
+    "catEmoji": "📌",
+    "subcats": [
+      "Animal dans la ville"
+    ],
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
     "dateText": "",
     "schedule": "",
     "place": "",
     "city": "Essey-lès-Nancy",
     "free": true,
     "reservation": false,
-    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_276524013.jpeg?itok=YLG00cmb",
-    "url": "https://www.esseylesnancy.fr/agenda/noel-des-enfants-asceens",
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_117308640_0.jpeg?itok=uFh-n6Uc",
+    "url": "https://www.esseylesnancy.fr/agenda/balade-canine-loppidum",
     "source": "essey"
   },
   {
@@ -312,6 +291,48 @@
     "reservation": false,
     "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_151441052.jpeg?itok=3JzCGUgn",
     "url": "https://www.esseylesnancy.fr/agenda/apres-midi-jeux-intergenerationnel-0",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-la-chandeleur-un-apres-midi-pour-se-retrouver-et-partager",
+    "title": "La Chandeleur : un après-midi pour se retrouver et partager !",
+    "category": "autre",
+    "catLabel": "Autre",
+    "catEmoji": "📌",
+    "subcats": [
+      "Solidarité"
+    ],
+    "date": "2027-02-03",
+    "endDate": "2027-02-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_189173547.jpeg?itok=0JTeDBE7",
+    "url": "https://www.esseylesnancy.fr/agenda/la-chandeleur-un-apres-midi-pour-se-retrouver-et-partager",
+    "source": "essey"
+  },
+  {
+    "uuid": "essey-foulees-de-loppidum-16e-edition",
+    "title": "Foulées de l’Oppidum : 16e édition",
+    "category": "autre",
+    "catLabel": "Autre",
+    "catEmoji": "📌",
+    "subcats": [
+      "Manifestation sportive"
+    ],
+    "date": "2027-06-12",
+    "endDate": "2027-06-12",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Essey-lès-Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/2027-site_web-01.jpg?itok=saUMwIVW",
+    "url": "https://www.esseylesnancy.fr/agenda/foulees-de-loppidum-16e-edition",
     "source": "essey"
   }
 ]

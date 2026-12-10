@@ -1,86 +1,21 @@
 [
   {
-    "uuid": "lud-stephan-eicher",
-    "title": "Stéphan Eicher",
+    "uuid": "lud-braderie-de-fin-dannee",
+    "title": "Braderie de fin d année",
     "category": "autre",
     "catLabel": "Autre",
     "catEmoji": "📌",
-    "subcats": [
-      "Chaudeau"
-    ],
-    "date": "2026-11-18",
-    "endDate": "2026-11-18",
+    "subcats": [],
+    "date": "2027-12-01",
+    "endDate": "2027-12-01",
     "dateText": "",
     "schedule": "",
-    "place": "Médiathèque",
+    "place": "12",
     "city": "Ludres",
     "free": false,
     "reservation": false,
-    "image": "https://www.ludres.com/wp-content/uploads/2026/03/20261119-Stephan-Eicher_WEB.jpg",
-    "url": "https://www.ludres.com/liste-evenements/stephan-eicher/",
-    "source": "ludres"
-  },
-  {
-    "uuid": "lud-coups-de-coeur-cafe-4",
-    "title": "Coups de cœur café",
-    "category": "autre",
-    "catLabel": "Autre",
-    "catEmoji": "📌",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-11-18",
-    "endDate": "2026-11-18",
-    "dateText": "",
-    "schedule": "",
-    "place": "Médiathèque",
-    "city": "Ludres",
-    "free": false,
-    "reservation": false,
-    "image": null,
-    "url": "https://www.ludres.com/liste-evenements/coups-de-coeur-cafe-4/",
-    "source": "ludres"
-  },
-  {
-    "uuid": "lud-heure-du-conte-grands",
-    "title": "Heure du conte – Grands",
-    "category": "autre",
-    "catLabel": "Autre",
-    "catEmoji": "📌",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-11-26",
-    "endDate": "2026-11-26",
-    "dateText": "",
-    "schedule": "",
-    "place": "Médiathèque",
-    "city": "Ludres",
-    "free": false,
-    "reservation": false,
-    "image": null,
-    "url": "https://www.ludres.com/liste-evenements/heure-du-conte-grands/",
-    "source": "ludres"
-  },
-  {
-    "uuid": "lud-exposition-sur-la-grotte-chauvet",
-    "title": "Exposition sur la grotte Chauvet",
-    "category": "exposition",
-    "catLabel": "Expositions",
-    "catEmoji": "🖼️",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2027-10-20",
-    "endDate": "2027-10-20",
-    "dateText": "",
-    "schedule": "",
-    "place": "14",
-    "city": "Ludres",
-    "free": false,
-    "reservation": false,
-    "image": "https://www.ludres.com/wp-content/uploads/2026/10/grotte-chauvet.jpg",
-    "url": "https://www.ludres.com/liste-evenements/exposition-sur-la-grotte-chauvet/",
+    "image": "https://www.ludres.com/wp-content/uploads/2025/11/vente-documents.jpg",
+    "url": "https://www.ludres.com/liste-evenements/braderie-de-fin-dannee/",
     "source": "ludres"
   }
 ]

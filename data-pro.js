@@ -3,13 +3,9 @@
 // Sources : agendas publics des réseaux d'affaires, de la CCI, du MEDEF 54 et
 // du Centre Prouvé (voir pro-sources.js / pro-scrape.js).
 // Régénérer : node pro-scrape.js && node update-pro.js
-// Généré le : 2026-11-12 — 19 événement(s) à venir.
+// Généré le : 2026-12-10 — 10 événement(s) à venir.
 
 const CATEGORIES = {
-  "emploi": {
-    "label": "Emploi & recrutement",
-    "emoji": "💼"
-  },
   "petit-dej": {
     "label": "Petits-déjeuners & déjeuners",
     "emoji": "☕"
@@ -18,6 +14,10 @@ const CATEGORIES = {
     "label": "Salons & congrès",
     "emoji": "🏛️"
   },
+  "formation": {
+    "label": "Ateliers & formations",
+    "emoji": "🛠️"
+  },
   "afterwork": {
     "label": "Afterworks & networking",
     "emoji": "🥂"
@@ -25,14 +25,10 @@ const CATEGORIES = {
   "conference": {
     "label": "Conférences & tables rondes",
     "emoji": "🎤"
-  },
-  "formation": {
-    "label": "Ateliers & formations",
-    "emoji": "🛠️"
   }
 };
 
-const GENERATED_AT = "2026-11-12";
+const GENERATED_AT = "2026-12-10";
 
 const RESEAUX = [
   {
@@ -85,7 +81,7 @@ const RESEAUX = [
     "frequency": "Plusieurs rendez-vous par mois",
     "membersOnly": false,
     "scrape": true,
-    "count": 7
+    "count": 1
   },
   {
     "key": "cci",
@@ -111,7 +107,7 @@ const RESEAUX = [
     "frequency": "Selon le calendrier des congrès",
     "membersOnly": false,
     "scrape": true,
-    "count": 7
+    "count": 5
   },
   {
     "key": "sluc-business",
@@ -189,380 +185,11 @@ const RESEAUX = [
     "frequency": "Une vingtaine d'événements par saison",
     "membersOnly": true,
     "scrape": false,
-    "count": 1
+    "count": 0
   }
 ];
 
 const EVENTS = [
-  {
-    "uuid": "pro-prouve-geologia",
-    "title": "Géologia",
-    "category": "emploi",
-    "subcats": [
-      "Centre Prouvé & Parc Expo",
-      "Gratuit",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-12",
-    "endDate": "2026-11-12",
-    "dateText": "Jeudi 12 novembre 2026",
-    "schedule": "",
-    "place": "Centre Prouvé",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "https://www.destination-nancy.com/app/uploads/iris-images/25973/geologia-800x500-f50_50.webp",
-    "url": "https://www.destination-nancy.com/temps-fort/geologia/",
-    "source": "prouve",
-    "addedAt": "2026-09-28",
-    "network": "prouve",
-    "organizer": "Centre Prouvé & Parc Expo",
-    "membersOnly": false,
-    "price": "Gratuit",
-    "description": "1er forum national de rencontres entre étudiants et entreprises des géosciences, le salon Géologia est un lieu d’information, de discussions et de recrutement. Localisation"
-  },
-  {
-    "uuid": "pro-medef54-petit-dejeuner-facturation-electronique-1",
-    "title": "Petit-déjeuner : Facturation Electronique",
-    "category": "petit-dej",
-    "subcats": [
-      "MEDEF Meurthe-et-Moselle",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-12",
-    "endDate": "2026-11-12",
-    "dateText": "Jeudi 12 novembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.medef-meurthe-moselle.fr/uploads/media/node/0002/06/e08ed1c1230e255ae4458b7459ee73a805ab7145.jpeg",
-    "url": "https://erpmedef54-exh8a6h7gnfqd9gx.francecentral-01.azurewebsites.net/inscription/135",
-    "source": "medef54",
-    "addedAt": "2026-10-29",
-    "network": "medef54",
-    "organizer": "MEDEF Meurthe-et-Moselle",
-    "membersOnly": false,
-    "price": "",
-    "description": "Premier bilan quelques mois après le lancement Quelques mois après l'entrée en vigueur de la réforme de la facturation électronique, où en sont les entreprises ? Quels sont les premiers retours d'expérience, les difficultés rencontrées et les prochaines échéances à anticiper ?"
-  },
-  {
-    "uuid": "pro-prouve-20e-cnaag",
-    "title": "20e CNAAG",
-    "category": "salon",
-    "subcats": [
-      "Centre Prouvé & Parc Expo",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-17",
-    "endDate": "2026-11-18",
-    "dateText": "Du 17 au 18 novembre 2026",
-    "schedule": "",
-    "place": "Centre Prouvé",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.destination-nancy.com/app/uploads/iris-images/25718/cnaag-800x500-f50_50.webp",
-    "url": "https://www.destination-nancy.com/temps-fort/20e-cnaag/",
-    "source": "prouve",
-    "addedAt": "2026-09-28",
-    "network": "prouve",
-    "organizer": "Centre Prouvé & Parc Expo",
-    "membersOnly": false,
-    "price": "",
-    "description": "Le Congrès National de l’Animation et de l’Accompagnement en Gérontologie fête ses 20 ans. Localisation"
-  },
-  {
-    "uuid": "pro-adjan-2026-11-17-workshop-equicoaching",
-    "title": "8/9 ADJAN avec Workshop Equicoaching",
-    "category": "petit-dej",
-    "subcats": [
-      "Le 8/9 d'ADJAN",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-17",
-    "endDate": "2026-11-17",
-    "dateText": "Mardi 17 novembre 2026",
-    "schedule": "8h00–9h00",
-    "place": "Éperon de Nancy, Villers-lès-Nancy",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://adjan.fr/wp-content/uploads/2026/10/7.png",
-    "url": "https://2ed8yt.share-eu1.hsforms.com/2i3X8dmXOQ-abQhQf-Zc7mg",
-    "source": "adjan",
-    "addedAt": "2026-10-13",
-    "network": "adjan",
-    "organizer": "Le 8/9 d'ADJAN",
-    "membersOnly": false,
-    "price": "",
-    "description": "Petit-déjeuner de dirigeants du réseau 8/9 d'ADJAN, de 8h à 9h, avec Workshop Equicoaching comme intervenant."
-  },
-  {
-    "uuid": "pro-audacieux-afterwork-les-audacieux-pala-v-2026-11-18",
-    "title": "Afterwork Les Audacieux – Pala V",
-    "category": "afterwork",
-    "subcats": [
-      "Les Audacieux Nancy",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-18",
-    "endDate": "2026-11-18",
-    "dateText": "Mercredi 18 novembre 2026",
-    "schedule": "19h00",
-    "place": "5 Bis Rue du Mouzon, 54520 Laxou",
-    "city": "Laxou",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-pro/pro-audacieux-afterwork-les-audacieux-pala-v-2026-11-18-2026-7wjjqh.svg",
-    "url": "https://adsum.social/e/afterwork-les-audacieux-pala-v",
-    "source": "audacieux",
-    "addedAt": "2026-10-28",
-    "network": "audacieux",
-    "organizer": "Les Audacieux Nancy",
-    "membersOnly": false,
-    "price": "",
-    "description": "Le déroulement de la soirée : 19h00 – Accueil des participants. 19h45 – Mot de bienvenue et présentation de Pala V. 20h00 – Networking libre : discussions, partages d’expériences et échanges de cartes de visite et échanges autour d’un verre et d’un moment convivial. Tu as envie de rencontrer des entrepreneurs et commerciaux de la métropole nancéienne ? De développer son réseau professionnel ? Partager des idées, des conseils et des opportunités ? Que tu sois déjà membre ou nouveau curieux, cet afterwork est ouvert à tous les esprits audacieux qui souhaitent élargir leur réseau ! 🧠 Les membres",
-    "autoPoster": true
-  },
-  {
-    "uuid": "pro-medef54-afterwork-nis2-une-obligation-des-opportunites",
-    "title": "Afterwork NIS2 : Une obligation, des opportunités",
-    "category": "afterwork",
-    "subcats": [
-      "MEDEF Meurthe-et-Moselle",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-19",
-    "endDate": "2026-11-19",
-    "dateText": "Jeudi 19 novembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.medef-meurthe-moselle.fr/uploads/media/node/0002/09/20516201294b5c1fef8277c810356c7f73a468d0.png",
-    "url": "https://erpmedef54-exh8a6h7gnfqd9gx.francecentral-01.azurewebsites.net/inscription/137",
-    "source": "medef54",
-    "addedAt": "2026-11-07",
-    "network": "medef54",
-    "organizer": "MEDEF Meurthe-et-Moselle",
-    "membersOnly": false,
-    "price": "",
-    "description": "La cybersécurité n'est plus seulement une question technique. C'est devenu un enjeu stratégique pour les entreprises. Avec la directive européenne NIS2, les exigences en matière de cybersécurité se renforcent. De nombreuses entreprises sont directement concernées, tandis que d'autres peuvent être impactées par les nouvelles attentes de leurs clients et donneurs d'ordre."
-  },
-  {
-    "uuid": "pro-medef54-afterwork-ne-quittez-pas-lia-vous-repond",
-    "title": "Afterwork : Ne quittez pas… l’IA vous répond",
-    "category": "afterwork",
-    "subcats": [
-      "MEDEF Meurthe-et-Moselle",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-24",
-    "endDate": "2026-11-24",
-    "dateText": "Mardi 24 novembre 2026",
-    "schedule": "",
-    "place": "vos clients tout en préservant le temps de vos équipes ? Le MEDEF et TERANIS vou",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.medef-meurthe-moselle.fr/uploads/media/node/0002/06/662810239ca174f175354724d0b513a0e25c627e.jpeg",
-    "url": "https://erpmedef54-exh8a6h7gnfqd9gx.francecentral-01.azurewebsites.net/inscription/156",
-    "source": "medef54",
-    "addedAt": "2026-10-29",
-    "network": "medef54",
-    "organizer": "MEDEF Meurthe-et-Moselle",
-    "membersOnly": false,
-    "price": "",
-    "description": "Découvrez comment l’intelligence artificielle peut faire évoluer l’accueil téléphonique et la relation client. Un téléphone qui sonne pendant un rendez-vous. Un accueil déjà occupé. Une demande qui arrive après la fermeture. Comment mieux répondre à vos clients tout en préservant le temps de vos équipes ?"
-  },
-  {
-    "uuid": "pro-medef54-soiree-des-nouveaux-adherents-1",
-    "title": "Soirée des nouveaux adhérents",
-    "category": "afterwork",
-    "subcats": [
-      "MEDEF Meurthe-et-Moselle",
-      "réservé aux membres"
-    ],
-    "date": "2026-11-25",
-    "endDate": "2026-11-25",
-    "dateText": "Mercredi 25 novembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Laxou",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.medef-meurthe-moselle.fr/uploads/media/node/0002/08/ef375cbdba3de70bee0eb02f066ad683d99890d7.jpg",
-    "url": "https://www.medef-meurthe-moselle.fr/evenement/soiree-des-nouveaux-adherents-1",
-    "source": "medef54",
-    "addedAt": "2026-11-07",
-    "network": "medef54",
-    "organizer": "MEDEF Meurthe-et-Moselle",
-    "membersOnly": true,
-    "price": "",
-    "description": "Un temps d'échanges pour découvrir les services aux adhérents et le réseaux MEDEF. Lieu : Les Domaines qui Montent, 413 Avenue de Boufflers, Laxou."
-  },
-  {
-    "uuid": "pro-prouve-foncier-economique-moins-dhectares-plus-de-strategie",
-    "title": "Foncier économique : moins d’hectares, plus de stratégie",
-    "category": "salon",
-    "subcats": [
-      "Centre Prouvé & Parc Expo",
-      "Gratuit",
-      "ouvert à tous"
-    ],
-    "date": "2026-11-26",
-    "endDate": "2026-11-26",
-    "dateText": "Jeudi 26 novembre 2026",
-    "schedule": "",
-    "place": "Centre Prouvé",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "https://www.destination-nancy.com/app/uploads/iris-images/28220/lorrup-800x500-f50_50.webp",
-    "url": "https://www.destination-nancy.com/temps-fort/foncier-economique-moins-dhectares-plus-de-strategie/",
-    "source": "prouve",
-    "addedAt": "2026-11-11",
-    "network": "prouve",
-    "organizer": "Centre Prouvé & Parc Expo",
-    "membersOnly": false,
-    "price": "Gratuit",
-    "description": "ZAN, contraintes environnementales, marché de l’immobilier d’entreprise : une matinée pour comprendre ce que le nouveau cadre foncier change concrètement dans la capacité du territoire à accueillir des entreprises — et identifier les premières marges de manœuvre pour agir."
-  },
-  {
-    "uuid": "pro-vhb-family-business-2026-11-26-ptit-dej-mercato-emploi",
-    "title": "P'tit déj Mercato de l'emploi",
-    "category": "petit-dej",
-    "subcats": [
-      "Villers Handball, Family Business",
-      "réservé aux membres"
-    ],
-    "date": "2026-11-26",
-    "endDate": "2026-11-26",
-    "dateText": "Jeudi 26 novembre 2026",
-    "schedule": "8h30-10h30",
-    "place": "Le Café Foy, 1 place Stanislas",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "affiches-pro/pro-vhb-family-business-2026-11-26-ptit-dej-mercato-emploi-2-hzdxm6.svg",
-    "url": "https://villers-handball.com/accueil/family-business/les-evenements/",
-    "source": "vhb-family-business",
-    "addedAt": "2026-10-29",
-    "network": "vhb-family-business",
-    "organizer": "Villers Handball, Family Business",
-    "membersOnly": true,
-    "price": "",
-    "description": "Petit-déjeuner du Family Business du Villers Handball avec Mercato de l'emploi : découverte d'un nouvel outil, puis échanges conviviaux. 20 places.",
-    "autoPoster": true
-  },
-  {
-    "uuid": "pro-adjan-2026-12-01-vincent-gerard",
-    "title": "8/9 ADJAN avec Vincent Gérard",
-    "category": "petit-dej",
-    "subcats": [
-      "Le 8/9 d'ADJAN",
-      "ouvert à tous"
-    ],
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "dateText": "Mardi 1 décembre 2026",
-    "schedule": "8h00–9h00",
-    "place": "Campanile Nancy Centre Gare, Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://adjan.fr/wp-content/uploads/2026/10/11.png",
-    "url": "https://2ed8yt.share-eu1.hsforms.com/2i3X8dmXOQ-abQhQf-Zc7mg",
-    "source": "adjan",
-    "addedAt": "2026-10-06",
-    "network": "adjan",
-    "organizer": "Le 8/9 d'ADJAN",
-    "membersOnly": false,
-    "price": "",
-    "description": "Petit-déjeuner de dirigeants du réseau 8/9 d'ADJAN, de 8h à 9h, avec Vincent GÉRARD comme intervenant."
-  },
-  {
-    "uuid": "pro-medef54-soiree-decryptages-4-diner-debat",
-    "title": "Soirée Décryptages #4 - Dîner - Débat",
-    "category": "conference",
-    "subcats": [
-      "MEDEF Meurthe-et-Moselle",
-      "50 €",
-      "ouvert à tous"
-    ],
-    "date": "2026-12-02",
-    "endDate": "2026-12-02",
-    "dateText": "Mercredi 2 décembre 2026",
-    "schedule": "18h30",
-    "place": "18h30",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.medef-meurthe-moselle.fr/uploads/media/node/0002/08/338f6b41694a2b7c20548c77b35852022caf4b9d.png",
-    "url": "https://erpmedef54-exh8a6h7gnfqd9gx.francecentral-01.azurewebsites.net/inscription/158",
-    "source": "medef54",
-    "addedAt": "2026-11-07",
-    "network": "medef54",
-    "organizer": "MEDEF Meurthe-et-Moselle",
-    "membersOnly": false,
-    "price": "50 €",
-    "description": "Participez à la dernière soirée Décryptages de l'année ! Dans un contexte économique et géopolitique particulièrement complexe, et si nous prenions le temps de nous retrouver, de prendre du recul et de partager un moment convivial ?"
-  },
-  {
-    "uuid": "pro-medef54-petit-dejeuner-protegez-le-patrimoine-numerique-de-votre-entreprise",
-    "title": "Petit-déjeuner : Protégez le patrimoine numérique de votre entreprise",
-    "category": "petit-dej",
-    "subcats": [
-      "MEDEF Meurthe-et-Moselle",
-      "ouvert à tous"
-    ],
-    "date": "2026-12-03",
-    "endDate": "2026-12-03",
-    "dateText": "Jeudi 3 décembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.medef-meurthe-moselle.fr/uploads/media/node/0002/09/1794d5afa92870e0c8c21abd015a1e6f13f3bac0.png",
-    "url": "https://erpmedef54-exh8a6h7gnfqd9gx.francecentral-01.azurewebsites.net/inscription/138",
-    "source": "medef54",
-    "addedAt": "2026-11-07",
-    "network": "medef54",
-    "organizer": "MEDEF Meurthe-et-Moselle",
-    "membersOnly": false,
-    "price": "",
-    "description": "Données clients, contrats, savoir-faire : votre entreprise possède un patrimoine numérique essentiel à son activité. Savez-vous où il se trouve et qui en garde la maîtrise ? Si une personne clé ou votre prestataire informatique devenait indisponible demain, pourriez-vous continuer à travailler ?"
-  },
-  {
-    "uuid": "pro-prouve-congres-preuves-pratiques",
-    "title": "Congrès Preuves & Pratiques",
-    "category": "salon",
-    "subcats": [
-      "Centre Prouvé & Parc Expo",
-      "ouvert à tous"
-    ],
-    "date": "2026-12-05",
-    "endDate": "2026-12-05",
-    "dateText": "Samedi 5 décembre 2026",
-    "schedule": "",
-    "place": "Centre Prouvé",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.destination-nancy.com/app/uploads/iris-images/26177/preuves-pratiques-800x500-f50_50.webp",
-    "url": "https://www.destination-nancy.com/temps-fort/congres-preuves-pratiques/",
-    "source": "prouve",
-    "addedAt": "2026-09-28",
-    "network": "prouve",
-    "organizer": "Centre Prouvé & Parc Expo",
-    "membersOnly": false,
-    "price": "",
-    "description": "Un congrès réunissant des professionnels de santé autour de différentes thématiques de médecine générale. Localisation"
-  },
   {
     "uuid": "pro-medef54-petit-dejeuner-preservez-votre-capital-sante-et-celui-de-vos-salaries",
     "title": "Petit-déjeuner : Préservez votre capital santé et celui de vos salariés",
@@ -644,30 +271,163 @@ const EVENTS = [
     "description": "Le Forum de l’Etudiant masters, mastères spécialisés et MBA, en France et à l’international à Nancy revient pour sa 2e édition le samedi 12 décembre 2026 au Centre Prouvé ! Un rendez-vous incontournable pour aider les jeunes à construire leur projet de poursuite d’études après un bac+3 et les guider parmi la diversité des formations,…"
   },
   {
-    "uuid": "pro-adjan-2026-12-15-michael-jones",
-    "title": "8/9 ADJAN avec Michael Jones",
+    "uuid": "pro-audacieux-afterwork-de-noel-les-audacieux-madelein-2026-12-16",
+    "title": "Afterwork de Noel les Audacieux – Madeleine",
+    "category": "afterwork",
+    "subcats": [
+      "Les Audacieux Nancy",
+      "30€",
+      "ouvert à tous"
+    ],
+    "date": "2026-12-16",
+    "endDate": "2026-12-16",
+    "dateText": "Mercredi 16 décembre 2026",
+    "schedule": "19h00",
+    "place": "24 rue héré, Nancy",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "affiches-pro/pro-audacieux-afterwork-de-noel-les-audacieux-madelein-2026--iu8xgm.svg",
+    "url": "https://adsum.social/e/afterwork-les-auadacieux-madeleine-nancy",
+    "source": "audacieux",
+    "addedAt": "2026-11-19",
+    "network": "audacieux",
+    "organizer": "Les Audacieux Nancy",
+    "membersOnly": false,
+    "price": "30€",
+    "description": "🗓️ Mercredi 16 décembre à 19h 📍Madeleine Nancy 🎟️ Entrée 30€ Limité à 30 places !! 🎄 Le dress code du soir ? Votre plus beau pull de Noël ! On compte sur vous pour jouer le jeu ! Le déroulement de la soirée : 19h00 – Accueil des participants. 19h45 – Mot de bienvenue et présentation de Madeleine. Menu de Noël : – Kir lorrain, vin blanc ou vin rouge – Jus d'orange aux nuances de fleurs d'oranger, nectar de mirabelle. **** – Mini pâté lorrain Sucette de saumon gravelax, chantilly à l'aneth – Macaron figue & foie gras – Croq' cheddar & jambon de dinde – Chou chèvre et fines herbes – Burger br",
+    "autoPoster": true
+  },
+  {
+    "uuid": "pro-prouve-les-rencontres-de-lelectrification-de-leconomie",
+    "title": "Les rencontres de l’électrification de l’économie",
+    "category": "salon",
+    "subcats": [
+      "Centre Prouvé & Parc Expo",
+      "Gratuit",
+      "ouvert à tous"
+    ],
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "dateText": "Jeudi 14 janvier 2027",
+    "schedule": "",
+    "place": "Centre Prouvé",
+    "city": "Nancy",
+    "free": true,
+    "reservation": true,
+    "image": "https://www.destination-nancy.com/app/uploads/iris-images/28890/lorrup-3-800x500-f50_50.webp",
+    "url": "https://www.destination-nancy.com/temps-fort/les-rencontres-de-lelectrification-de-leconomie/",
+    "source": "prouve",
+    "addedAt": "2026-12-04",
+    "network": "prouve",
+    "organizer": "Centre Prouvé & Parc Expo",
+    "membersOnly": false,
+    "price": "Gratuit",
+    "description": "Une matinée construite comme un système : un cap, trois secteurs, un fil rouge — puis le temps des rencontres. Localisation"
+  },
+  {
+    "uuid": "pro-adjan-2027-01-19-jerome-thoule",
+    "title": "8/9 ADJAN avec Jérôme Thoule",
     "category": "petit-dej",
     "subcats": [
       "Le 8/9 d'ADJAN",
       "ouvert à tous"
     ],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "Mardi 15 décembre 2026",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "dateText": "Mardi 19 janvier 2027",
     "schedule": "8h00–9h00",
-    "place": "Espace ACORIS, Nancy",
+    "place": "Campanile Nancy Centre Gare, Nancy",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "https://adjan.fr/wp-content/uploads/2026/11/Card-evenement-site-1.png",
+    "image": "https://adjan.fr/wp-content/uploads/2026/11/Card-evenement-site-7.png",
     "url": "https://2ed8yt.share-eu1.hsforms.com/2i3X8dmXOQ-abQhQf-Zc7mg",
     "source": "adjan",
-    "addedAt": "2026-11-05",
+    "addedAt": "2026-11-18",
     "network": "adjan",
     "organizer": "Le 8/9 d'ADJAN",
     "membersOnly": false,
     "price": "",
-    "description": "Petit-déjeuner de dirigeants du réseau 8/9 d'ADJAN, de 8h à 9h, avec Michael JONES comme intervenant."
+    "description": "Petit-déjeuner de dirigeants du réseau 8/9 d'ADJAN, de 8h à 9h, avec Jérôme THOULE comme intervenant."
+  },
+  {
+    "uuid": "pro-adjan-2027-02-02-workshop-obligations",
+    "title": "8/9 ADJAN avec Workshop - Obligations",
+    "category": "petit-dej",
+    "subcats": [
+      "Le 8/9 d'ADJAN",
+      "ouvert à tous"
+    ],
+    "date": "2027-02-02",
+    "endDate": "2027-02-02",
+    "dateText": "Mardi 2 février 2027",
+    "schedule": "8h00–9h00",
+    "place": "Campanile Nancy Centre Gare, Nancy",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "https://adjan.fr/wp-content/uploads/2026/12/Card-evenement-site.png",
+    "url": "https://2ed8yt.share-eu1.hsforms.com/2i3X8dmXOQ-abQhQf-Zc7mg",
+    "source": "adjan",
+    "addedAt": "2026-12-05",
+    "network": "adjan",
+    "organizer": "Le 8/9 d'ADJAN",
+    "membersOnly": false,
+    "price": "",
+    "description": "Petit-déjeuner de dirigeants du réseau 8/9 d'ADJAN, de 8h à 9h, avec Workshop - Obligations comme intervenant."
+  },
+  {
+    "uuid": "pro-prouve-seminaire-de-genetique-clinique",
+    "title": "Séminaire de génétique clinique",
+    "category": "conference",
+    "subcats": [
+      "Centre Prouvé & Parc Expo",
+      "ouvert à tous"
+    ],
+    "date": "2027-02-04",
+    "endDate": "2027-02-05",
+    "dateText": "Du 4 au 5 février 2027",
+    "schedule": "",
+    "place": "Centre Prouvé",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "https://www.destination-nancy.com/app/uploads/iris-images/28584/seminaire-genetique-800x500-f50_50.webp",
+    "url": "https://www.destination-nancy.com/temps-fort/seminaire-de-genetique-clinique/",
+    "source": "prouve",
+    "addedAt": "2026-11-25",
+    "network": "prouve",
+    "organizer": "Centre Prouvé & Parc Expo",
+    "membersOnly": false,
+    "price": "",
+    "description": "Pendant deux jours, la 35e édition du Séminaire de Génétique Clinique réunit à Nancy les spécialistes français du diagnostic des maladies rares. Médecins généticiens, biologistes, conseillers en génétique et jeunes chercheurs y confrontent leurs observations les plus complexes. C’est de cette mise en commun que naissent l’identification de nouvelles maladies génétiques et, pour des familles…"
+  },
+  {
+    "uuid": "pro-adjan-2027-03-16-denis-brogniart",
+    "title": "8/9 ADJAN avec Denis Brogniart",
+    "category": "petit-dej",
+    "subcats": [
+      "Le 8/9 d'ADJAN",
+      "ouvert à tous"
+    ],
+    "date": "2027-03-16",
+    "endDate": "2027-03-16",
+    "dateText": "Mardi 16 mars 2027",
+    "schedule": "8h00–9h00",
+    "place": "À confirmer",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "https://adjan.fr/wp-content/uploads/2026/11/Card-evenement-site-10.png",
+    "url": "https://2ed8yt.share-eu1.hsforms.com/2i3X8dmXOQ-abQhQf-Zc7mg",
+    "source": "adjan",
+    "addedAt": "2026-11-20",
+    "network": "adjan",
+    "organizer": "Le 8/9 d'ADJAN",
+    "membersOnly": false,
+    "price": "",
+    "description": "Petit-déjeuner de dirigeants du réseau 8/9 d'ADJAN, de 8h à 9h, avec Denis BROGNIART comme intervenant."
   },
   {
     "uuid": "pro-prouve-le-salon-du-brasseur",
