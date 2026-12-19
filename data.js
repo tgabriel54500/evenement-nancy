@@ -2,7 +2,7 @@
 // Source : agenda officiel de la Ville de Nancy (https://www.nancy.fr/agenda)
 // API    : https://agenda-integration.grandnancy.eu/api/vdn/events
 // Régénérer : node update-events.js
-// Généré le : 2026-12-10 — 1057 événements à venir.
+// Généré le : 2026-12-19 — 885 événements à venir.
 
 const CATEGORIES = {
   "festival": {
@@ -47,7 +47,7 @@ const CATEGORIES = {
   }
 };
 
-const GENERATED_AT = "2026-12-10";
+const GENERATED_AT = "2026-12-19";
 
 const EVENTS = [
   {
@@ -69,8 +69,7 @@ const EVENTS = [
     "image": "images/c/d1c91eb57b85c35d0132.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5a2d205c-32d9-11ee-b26b-07c04d2871b3",
     "altUrls": [
-      "https://www.villerslesnancy.fr/agenda/evenement/repair-cafe",
-      "https://www.alentoor.fr/luneville/agenda/5880189-repair-cafe"
+      "https://www.villerslesnancy.fr/agenda/evenement/repair-cafe"
     ],
     "addedAt": "2026-05-24",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5a2d205c-32d9-11ee-b26b-07c04d2871b3/0/1-1_M_64cd15a97d61e.jpeg"
@@ -211,11 +210,8 @@ const EVENTS = [
     "image": "images/c/04ef75954ef09a073f1b.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=a2bcbfd8-b825-11f1-8569-457311a8d2c1",
     "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=8929959a-ab8d-11f1-9684-b55d88d9ffbb",
-      "https://www.nancy.fr/agenda/details-agenda?uuid=69079d86-ee61-11f1-990f-59d47ac578ae",
       "https://www.destination-nancy.com/fete-manifestation/exposition-letrange-cas-de-monsieur-galle/",
       "https://www.destination-nancy.com/fete-manifestation/visite-contee-exposition-letrange-cas-de-monsieur-galle/",
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-entre-midi-le-rendez-vous-de-la-conservation-letrange-cas-de-monsieur-galle/",
       "https://www.destination-nancy.com/fete-manifestation/visite-guidee-lsf-exposition-letrange-cas-de-monsieur-galle/",
       "https://www.alentoor.fr/nancy/agenda/6309266-exposition-l-etrange-cas-de-monsieur-galle"
     ],
@@ -289,14 +285,13 @@ const EVENTS = [
     "image": "images/c/3a5438b9e46611dcef87.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=69f09b06-bbec-11f0-ac60-cf57dab508c6",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/les-fetes-de-la-saint-nicolas/",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-fetes-de-saint-nicolas-2026-alo-rico-magie-musique-et-eclats-de-rire/"
+      "https://www.destination-nancy.com/fete-manifestation/les-fetes-de-la-saint-nicolas/"
     ],
     "addedAt": "2026-11-14",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/69f09b06-bbec-11f0-ac60-cf57dab508c6/0/ORIGINE_M_6af6ebb9e8951.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/69f09b06-bbec-11f0-ac60-cf57dab508c6/0/ORIGINE_M_6af6ebb9e8951.jpeg"
   },
   {
     "uuid": "3487d3b4-be33-11f0-9a2e-e9558300a8cf",
@@ -346,124 +341,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/71118a5e-bce4-11f1-873b-d570f88599b9/0/1-1_M_6abd2cb4f133d.jpeg"
   },
   {
-    "uuid": "e1b4595a-cb92-11f1-9bbf-ffc9d5ed8e61",
-    "title": "Visites contées de l'exposition \"L'étrange cas de monsieur Gallé\"",
-    "category": "jeune-public",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "Dimanche 22 novembre, 20 décembre et 10 janvier de 10h30 à 11h30",
-    "schedule": "10h30 - 11h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/0fb61f112ee9f14c01fa.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e1b4595a-cb92-11f1-9bbf-ffc9d5ed8e61",
-    "addedAt": "2026-11-27",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e1b4595a-cb92-11f1-9bbf-ffc9d5ed8e61/0/1-1_M_6ae8a05caa98d.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "7bc99c10-e337-11f1-9ebb-b56d91062669",
-    "title": "L'espoir d'une France sans sida",
-    "category": "exposition",
-    "subcats": [
-      "Santé"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-11",
-    "dateText": "Du 2 au 11 décembre 2026",
-    "schedule": "10h à 18h",
-    "place": "Médiathèque Manufacture",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/56291219c03f90e91b67.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=7bc99c10-e337-11f1-9ebb-b56d91062669",
-    "altUrls": [
-      "https://www.alentoor.fr/nancy/agenda/6517379-exposition-l-espoir-d-une-france-sans-sida"
-    ],
-    "addedAt": "2026-11-19",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/7bc99c10-e337-11f1-9ebb-b56d91062669/0/ORIGINE_M_6afd783e83062.jpeg"
-  },
-  {
-    "uuid": "61853f06-c89a-11f1-a25f-6f7464c2d2e5",
-    "title": "Al-Andalus",
-    "category": "exposition",
-    "subcats": [
-      "Exposition"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-16",
-    "dateText": "Du 3 novembre au 16 décembre 2026",
-    "schedule": "de 08h à 19h",
-    "place": "Bibliothèque universitaire Lettres, Sciences humaines et sociales",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/0c7f2a7e9992f94b370d.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=61853f06-c89a-11f1-a25f-6f7464c2d2e5",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/exposition-al-andalus/",
-      "https://nancy.curieux.net/agenda/evenement/exposition-al-andalus",
-      "https://www.alentoor.fr/nancy/agenda/6438283-exposition-al-andalus"
-    ],
-    "addedAt": "2026-10-16",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/61853f06-c89a-11f1-a25f-6f7464c2d2e5/0/ORIGINE_M_6ad0d1c149463.jpeg"
-  },
-  {
-    "uuid": "93120e5e-c0bc-11f1-9217-13c86ed659c3",
-    "title": "Made in Italy",
-    "category": "exposition",
-    "subcats": [
-      "Exposition"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-17",
-    "dateText": "Du 9 novembre au 17 décembre 2026",
-    "schedule": "de 08h à 19h",
-    "place": "Bibliothèque universitaire Lettres, Sciences humaines et sociales",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/87009cf37d1ec95a4c43.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=93120e5e-c0bc-11f1-9217-13c86ed659c3",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/exposition-made-in-italy-le-secteur-automobile/",
-      "https://www.alentoor.fr/nancy/agenda/6419172-exposition-made-in-italy-le-secteur-automobile"
-    ],
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/93120e5e-c0bc-11f1-9217-13c86ed659c3/0/ORIGINE_M_6ac39f25f2f9b.jpeg"
-  },
-  {
-    "uuid": "2a17359e-d9eb-11f1-93e2-017b582638eb",
-    "title": "Exposition de photographes amateurs et amatrices - Permis de Rêver",
-    "category": "exposition",
-    "subcats": [
-      "Exposition"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-18",
-    "dateText": "Du 20 novembre au 18 décembre 2026",
-    "schedule": "de 09h à 17h",
-    "place": "MJC Desforges",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/1d103bbe36dacdcde898.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2a17359e-d9eb-11f1-93e2-017b582638eb",
-    "altUrls": [
-      "https://www.alentoor.fr/nancy/agenda/6531243-exposition-exposition-de-photographes-amateurs-et-amatrices-permis-de-rever"
-    ],
-    "addedAt": "2026-11-07",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2a17359e-d9eb-11f1-93e2-017b582638eb/0/ORIGINE_M_6aeddebb3e9e2.jpeg"
-  },
-  {
     "uuid": "d11e8f76-d78f-11f1-bc34-07c381ec84f3",
     "title": "Zoé Thouron - PoPoP et les Fleurs",
     "category": "exposition",
@@ -481,8 +358,6 @@ const EVENTS = [
     "image": "images/c/55f664cd2fadace6eb97.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d11e8f76-d78f-11f1-bc34-07c381ec84f3",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/exposition-zoe-thouron/",
-      "https://www.alentoor.fr/nancy/agenda/6476244-exposition-zoe-thouron",
       "https://www.alentoor.fr/nancy/agenda/6491898-exposition-zoe-thouron-popop-et-les-fleurs"
     ],
     "addedAt": "2026-11-04",
@@ -557,103 +432,6 @@ const EVENTS = [
     ],
     "addedAt": "2026-11-06",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/56213d72-d8f8-11f1-ab38-9f6865dc1733/0/ORIGINE_M_6b043e126e467.jpeg"
-  },
-  {
-    "uuid": "6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "title": "L’instant d’art : le néo-classicisme",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "14h30 - 15h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7a46e4c58ef96cd82f7f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-neo-classicisme/"
-    ],
-    "serieUuid": "6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4/0/1-1_M_6ac3a0ab828e0.jpeg"
-  },
-  {
-    "uuid": "6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4-j2",
-    "title": "L’instant d’art : le néo-classicisme",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "14h30 - 15h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7a46e4c58ef96cd82f7f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-neo-classicisme/"
-    ],
-    "serieUuid": "6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4/0/1-1_M_6ac3a0ab828e0.jpeg"
-  },
-  {
-    "uuid": "6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4-j3",
-    "title": "L’instant d’art : le néo-classicisme",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "14h30 - 15h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7a46e4c58ef96cd82f7f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-neo-classicisme/"
-    ],
-    "serieUuid": "6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6fef1e8e-c0bd-11f1-bc11-1b690f6aefe4/0/1-1_M_6ac3a0ab828e0.jpeg"
-  },
-  {
-    "uuid": "94789b7c-7b9e-11f1-a9b0-e30d34a0c250",
-    "title": "Au secours la réalité",
-    "category": "spectacle",
-    "subcats": [
-      "Théâtre"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-17",
-    "dateText": "Du 9 au 17 décembre 2026",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/305c3cb5632a263a3142.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=94789b7c-7b9e-11f1-a9b0-e30d34a0c250",
-    "altUrls": [
-      "https://nancy.curieux.net/agenda/evenement/au-secours-la-realite",
-      "https://www.alentoor.fr/nancy/agenda/6226351-au-secours-la-realite",
-      "https://www.alentoor.fr/nancy/agenda/6533354-theatre-au-secours-la-realite"
-    ],
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/94789b7c-7b9e-11f1-a9b0-e30d34a0c250/0/ORIGINE_M_6a4fa98d34c82.jpeg"
   },
   {
     "uuid": "07df46f0-d69a-11f1-8744-9d3f49fd14b5",
@@ -750,84 +528,6 @@ const EVENTS = [
     ],
     "addedAt": "2026-11-05",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9444685c-d85f-11f1-94e6-9dbd4371aa4c/0/1-1_M_6aeb506ce81ae.jpeg"
-  },
-  {
-    "uuid": "d774cf4e-deaa-11f1-85cf-8f218b18fb92",
-    "title": "Entre midi : le rendez-vous de la conservation. « Se souvenir de 1477 au cœur de Nancy »",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "Jeudi 10 décembre de 12h30 à 13h30",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/4ff5def1d5dc89215bd8.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d774cf4e-deaa-11f1-85cf-8f218b18fb92",
-    "altUrls": [
-      "https://www.alentoor.fr/nancy/agenda/6500334-visite-guidee-entre-midi-le-rendez-vous-de-la-conservation-se-souvenir-de-1477-au-c-ur-de-nancy"
-    ],
-    "addedAt": "2026-11-12",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d774cf4e-deaa-11f1-85cf-8f218b18fb92/0/1-1_M_6af5d691d15c2.jpeg"
-  },
-  {
-    "uuid": "e798ebc2-ab5f-11f1-8b79-d36bffaba1ce",
-    "title": "Le Paris de l’Opéra - Soirée de Remise des Distinctions du Conservatoire",
-    "category": "musique-classique",
-    "subcats": [
-      "Concert d'orchestre"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "Jeudi 10 décembre 2026 - 20h",
-    "schedule": "20h",
-    "place": "Salle Poirel",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/56e39c7a34632c59a8d5.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e798ebc2-ab5f-11f1-8b79-d36bffaba1ce",
-    "altUrls": [
-      "https://www.alentoor.fr/nancy/agenda/6372392-concert-le-paris-de-l-opera-soiree-de-remise-des-distinctions-du-conservatoire"
-    ],
-    "addedAt": "2026-09-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e798ebc2-ab5f-11f1-8b79-d36bffaba1ce/0/1-1_M_6a9fc892b51bc.jpeg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "5e71e59a-ee55-11f1-a52a-71d8128dc43d",
-    "title": "Les Fantômatiques attaquent",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Culture",
-      "Musiques actuelles"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "Jeudi 10 décembre 2026",
-    "schedule": "de 20h30 à 22h30",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/e4f65a993e3c5115e320.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5e71e59a-ee55-11f1-a52a-71d8128dc43d",
-    "altUrls": [
-      "https://www.alentoor.fr/nancy/agenda/6531222-concert-les-fantomatiques-attaquent",
-      "https://lautrecanalnancy.fr/agenda/les-fantomatiques-attaquent"
-    ],
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e71e59a-ee55-11f1-a52a-71d8128dc43d/0/ORIGINE_M_6b101ed8f3db2.jpeg",
-    "tags": [
-      "fun"
-    ]
   },
   {
     "uuid": "a0ec67a4-df6b-11f1-b320-710c9c6d8e4c",
@@ -1180,12 +880,7 @@ const EVENTS = [
     "image": "images/c/e957f1eb6583b39622a7.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=388a8442-eefd-11f1-a018-7935a354d5a8",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/marche-de-noel-gare-a-lart/",
-      "https://www.alentoor.fr/pont-a-mousson/agenda/6524802-marche-de-noel",
-      "https://www.alentoor.fr/pont-a-mousson/agenda/6469403-marche-de-noel-place-duroc",
-      "https://www.alentoor.fr/luneville/agenda/6431737-marche-de-noel",
-      "https://www.alentoor.fr/pont-a-mousson/agenda/5932600-marche-de-noel-du-grinch",
-      "https://www.facebook.com/events/1443085487892519/"
+      "https://www.lorraineaucoeur.com/evt-42434/gare-a-l-art-a-nancy/meurthe-et-moselle-nancy/marche-de-noel-fetes-saint-nicolas-2026"
     ],
     "addedAt": "2026-12-04",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/388a8442-eefd-11f1-a018-7935a354d5a8/0/ORIGINE_M_6b11397029882.jpeg"
@@ -1208,1791 +903,47 @@ const EVENTS = [
     "image": "images/c/248d14a9fcd47b39c0e0.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=a51caf66-34b6-11f0-a963-c7dff802c131",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9490d2ac-ff1a-11ef-a62e-d1fdbe6f36a9",
+      "https://www.nancy.fr/agenda/details-agenda?uuid=602ab35a-e714-11f1-b718-292df9d67cc9",
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-les-petites-histoires-de-science/",
       "https://www.destination-nancy.com/fete-manifestation/visite-guidee-les-petites-histoires-de-science-usine-en-ruine-ou-patrimoine/",
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-les-petites-histoires-de-science-lindustrie-siderurgique-et-le-cinema/",
       "https://www.alentoor.fr/jarville-la-malgrange/agenda/6230853-ateliers-stages-de-loisirs-les-petites-histoires-de-science",
       "https://www.alentoor.fr/jarville-la-malgrange/agenda/6488818-visite-guidee-les-petites-histoires-de-science-usine-en-ruine-ou-patrimoine"
     ],
     "addedAt": "2026-09-23",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a51caf66-34b6-11f0-a963-c7dff802c131/0/1-1_M_682b34c6a4e76.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "dn-25024",
-    "title": "En Attendant Pichon - Lancement - Programmation Artistique - Collectif Décembre",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-31",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/00ebb7bd9e6e50dc486f.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/en-attendant-pichon-lancement-programmation-artistique-collectif-decembre/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019154/ac10590a3b4e9cce-800x520.webp"
-  },
-  {
-    "uuid": "al-6309272",
-    "title": "Exposition - Vivant-Mort - Emilie Salquèbre",
-    "category": "exposition",
-    "subcats": [
-      "Exposition - Photographie"
     ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "Ccam / Scène Nationale de Vandoeuvre",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/00204e6272565ce27c79.jpg",
-    "url": "https://www.alentoor.fr/vandoeuvre-les-nancy/agenda/6309272-exposition-vivant-mort-emilie-salquebre",
-    "source": "alentoor",
-    "description": "En 1935, le physicien Erwin Schrödinger imagine une expérience de pensée restée célèbre : un chat enfermé dans une boîte. Tant qu'on ne l'ouvre pas, le chat est simultanément vivant et mort : deux états qui coexistent, une réalité suspendue dans l'incertitude. Émilie Salquèbre photographie l'instant d'avant ou l'instant d'après. Le lit défait qui garde encore la forme d'un corps, la maison abandonnée qui résiste encore, le geste suspendu entre ce qui vient d'arriver et ce qui va disparaître. Pho",
-    "street": "Esplanade Jack Ralite, rue de Parme",
-    "postalCode": "54500",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/exposition-vivant-mort-emilie-salquebre/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Exposition/Photographie/Lorraine/Meurthe-et-moselle/Vandoeuvre-les-nancy/2026/09/18/Vivant-mort-emilie-salquebre"
-    ],
-    "addedAt": "2026-09-17",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020162/b8578ce54ebd97a6-800x520.webp"
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a51caf66-34b6-11f0-a963-c7dff802c131/0/1-1_M_682b34c6a4e76.jpeg"
   },
   {
-    "uuid": "dn-24662",
-    "title": "Théâtre La Voyageuse - Atelier Théâtre - Ados",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-06-09",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/be8b6f2f3fc7ab1fd4bb.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/theatre-la-voyageuse-atelier-theatre-ados/",
-    "source": "destination-nancy",
-    "addedAt": "2026-09-24",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019356/ca177e26802b057e-800x520.webp"
-  },
-  {
-    "uuid": "dn-24663",
-    "title": "Théâtre La Voyageuse - Atelier Théâtre - Enfant",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-06-23",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d838daac24e833d9d88a.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/theatre-la-voyageuse-atelier-theatre-enfant/",
-    "source": "destination-nancy",
-    "addedAt": "2026-09-24",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019400/ca177e26802b057e-800x520.webp"
-  },
-  {
-    "uuid": "al-6534648",
-    "title": "Collecte de jouets de Noël 2026",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-15",
-    "dateText": "",
-    "schedule": "",
-    "place": "29 boulevard d'Austrasie",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/483573b7528f9c722919.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6534648-collecte-de-jouets-de-noel-2026",
-    "source": "alentoor",
-    "description": "L’association organise une collecte de jouets.\nChaque jouet, sera offert à un enfant en situation de handicap ou à l’aide sociale à l’enfance.\n\nJouets neufs pour tous les âges (De 0 à 18 ans)\nJouets, Hi/Fi pour les jeunes, parfums etc.\n\nPossibilité de dépôt sur place ou d'envoi postal.\n\nNoël est un moment unique, nous avons à cœur d’offrir un sourire, un jouet à chaque enfant.\nNous prenons des jouets d’occasion tout au long de l’année, nous avons à cœur d’offrir des jouets neufs.\n\nNos lutins de",
-    "street": "29 boulevard d'Austrasie",
-    "postalCode": "54000",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/collecte-de-jouets-de-noel-2026/"
-    ],
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/32/ea/32ea30b5ee0c1dad52918db34d40988a740b0c988fb3775701187dc61ac66eb7-large.jpg"
-  },
-  {
-    "uuid": "dn-22277",
-    "title": "Visite Guidée - Centre historique - PMR",
+    "uuid": "fb-1699317378651467",
+    "title": "Visite du centre historique & patrimoine UNESCO",
     "category": "activite",
     "subcats": [
       "Visite guidée"
     ],
     "date": "2026-12-10",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
+    "endDate": "2026-12-26",
+    "dateText": "21 déc. à 14:30",
+    "schedule": "14h30",
+    "place": "Ville de Nancy",
     "city": "Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/43d64b5878348ef4842f.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/visite-guidee-centre-historique-pmr/",
-    "source": "destination-nancy",
+    "image": "images/fb/1699317378651467.jpg",
+    "url": "https://www.facebook.com/events/1699317378651467/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
     "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-centre-historique-pmr/",
       "https://www.destination-nancy.com/fete-manifestation/visite-guidee-centre-historique/",
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-centre-historique-et-patrimoine-unesco-de-nancy-la-madeleine/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Randonnee-balade-visite-guidee-orientation/Visites-guidees/Lorraine/Meurthe-et-moselle/Nancy/2026/02/14/Visite-guidee-du-centre-historique-de-nancy"
     ],
-    "addedAt": "2026-10-12",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737016881/bb4ee0d59c6b2f79-800x520.webp"
-  },
-  {
-    "uuid": "al-6497580",
-    "title": "Opération \"Accrochez un vœu ! \"",
-    "category": "musique-classique",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-02",
-    "dateText": "",
-    "schedule": "",
-    "place": "Destination - Office de Tourisme",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d3dfa11ed7f1c6a3e422.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6497580-operation-accrochez-un-v-u",
-    "source": "alentoor",
-    "description": "L’Office de Tourisme Métropolitain de DESTINATION NANCY met un peu de magie dans l’air en célébrant les fêtes de Saint-Nicolas et de Noël dans son espace éphémère, avec des nouveautés d'exception à ne pas manquer :\nLe lancement d'une collection de boules de Noël conçues exclusivement pour DESTINATION NANCY, reflets du savoir-faire de nos artisans locaux. Cette année, découvrez la boule « Papillote », proposée par le CERFAV avec un clin d’œil à une technique verrière développée par Émile Gallé, e",
-    "street": "Place Stanislas",
-    "postalCode": "54000",
-    "fetchedAt": "2026-11-19",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/operation-accrochez-un-voeu/"
-    ],
-    "addedAt": "2026-11-19",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020648/2f293a6ddfb155f3-800x520.webp"
-  },
-  {
-    "uuid": "lac-42360",
-    "title": "La fin dun monde ? Regards sur la désindustrialisation",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-03-20",
-    "dateText": "Du 19 novembre 2026 au 20 mars 2027",
-    "schedule": "",
-    "place": "2 rue Jean-Baptiste Thiéry Solet",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/4df660027aa1eac05a03.jpg",
-    "url": "https://www.lorraineaucoeur.com/evt-42360/la-fin-d-un-monde-regards-sur-la-desindustrialisation/meurthe-et-moselle-nancy/exposition",
-    "source": "lorraineaucoeur",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/exposition-la-fin-dun-monde-regards-sur-la-desindustrialisation-en-meurthe-et-moselle/",
-      "https://www.alentoor.fr/nancy/agenda/6500286-exposition-la-fin-d-un-monde-regards-sur-la-desindustrialisation-en-meurthe-et-moselle"
-    ],
-    "addedAt": "2026-11-21",
-    "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42360_min.jpg"
-  },
-  {
-    "uuid": "al-6487156",
-    "title": "Le Grand Village de Saint-Nicolas",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-27",
-    "dateText": "",
-    "schedule": "",
-    "place": "Place Charles III",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/7deaab0705980bb77a21.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6487156-le-grand-village-de-saint-nicolas",
-    "source": "alentoor",
-    "description": "Le Grand Village de Saint-Nicolas : là où la magie prend vie…\nChaque hiver, il y a ce moment où Nancy commence doucement à changer de visage.\n\nLes lumières s’installent, les chalets prennent place, les premières gourmandises apparaissent… et la place Charles III se transforme pour accueillir le Grand Village de Saint-Nicolas.\n\nLes Vitrines de Nancy donnent rendez-vous aux petits comme aux grands pour retrouver tout ce qui fait le charme de cette période : des chalets, des artisans, des commerçan",
-    "street": "Place Charles III",
-    "postalCode": "54000",
-    "fetchedAt": "2026-11-26",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/le-grand-village-de-saint-nicolas/"
-    ],
-    "addedAt": "2026-12-06",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737013358/bd914a57a5c47491-800x520.webp",
-    "tags": [
-      "incontournable",
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6497594",
-    "title": "Le Hameau Gourmand de Saint-Nicolas",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-02",
-    "dateText": "",
-    "schedule": "",
-    "place": "Place Vaudémont",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d4e8881a8dc8dacf3955.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6497594-le-hameau-gourmand-de-saint-nicolas",
-    "source": "alentoor",
-    "description": "C’est ce qui s’appelle avoir plus d’un délice dans son chalet !\n\nPorté par l’association Le Grenier de Callot, ce village gourmand réunit sept échoppes tenues par les commerçants du quartier. De quoi picorer des spécialités, transformer l’apéro en repas et l’afterwork en début de soirée. Le week-end, les animations mettent aussi le terroir à l’honneur.\n\nÀ table !\n\nType de public : Tout public\nAnimaux acceptés : Oui",
-    "street": "Place Vaudémont",
-    "postalCode": "54000",
-    "fetchedAt": "2026-11-26",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/le-hameau-gourmand-de-saint-nicolas/"
-    ],
-    "addedAt": "2026-11-26",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737012050/fa4838605971fd4b-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "dn-28434",
-    "title": "Le Trio Gagnant - Le Village du Gouverneur",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/4ffb9cb5b7c4ff44e271.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/le-trio-gagnant-le-village-du-gouverneur/",
-    "source": "destination-nancy",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/le-trio-gagnant-le-village-de-la-patinoire/"
-    ],
-    "addedAt": "2026-11-18",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020827/fa4838605971fd4b-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "dn-28435",
-    "title": "Le Trio Gagnant - Le Village de la Grande Roue",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/90cab628cb98be9c80e7.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/le-trio-gagnant-le-village-de-la-grande-roue/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020828/fa4838605971fd4b-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "dn-28437",
-    "title": "Saint-Nicolas 2026 - Parcours Artistique - Chemins de Traverse",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d44bfc98b54c28ea5849.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/saint-nicolas-2026-parcours-artistique-chemins-de-traverse/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020844/fa4838605971fd4b-800x520.webp"
-  },
-  {
-    "uuid": "al-6497605",
-    "title": "Le Hameau Gourmand de la Craffe",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "Porte de la Craffe",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/7ef65a2d221b8a7ead18.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6497605-le-hameau-gourmand-de-la-craffe",
-    "source": "alentoor",
-    "description": "Les festivités, ça creuse. Et ça donne soif !\nImaginé par le gérant du Vivier, de Carte Blanche et des Tentations, le Hameau de la Craffe soigne les appétits comme les oreilles¿: cuisine généreuse, boissons\nrégionales et concerts chaque semaine.\n\nUne halte pour reprendre des forces, lever son verre et se laisser embarquer par la musique.\n\nType de public : Tout public",
-    "street": "Grande rue",
-    "postalCode": "54000",
-    "fetchedAt": "2026-11-26",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/le-hameau-gourmand-de-la-craffe/"
-    ],
-    "addedAt": "2026-11-26",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737018337/fa4838605971fd4b-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6497581",
-    "title": "Le Hameau des Fondues Festives",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "Place Saint-Epvre",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c926656085c996aedba8.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6497581-le-hameau-des-fondues-festives",
-    "source": "alentoor",
-    "description": "Cette année, le village du Petit Bodiem et du Speakeasy prend des airs de conte hivernal peuplé de créatures mystérieuses… Le repaire de choix pour\nse détendre, papoter et savourer de généreuses fondues au fromage et autres joyeusetés culinaires hivernales.\n\nUn conseil ¿: gardez une petite place pour le dessert, la version chocolatée risque d’en faire succomber plus d’un !\n\nType de public : Tout public",
-    "street": "Place Saint-Epvre",
-    "postalCode": "54000",
-    "fetchedAt": "2026-11-26",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/le-hameau-des-fondues-festives/"
-    ],
-    "addedAt": "2026-11-26",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737018335/fa4838605971fd4b-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6514960",
-    "title": "Ateliers mobiles d'auto-réparation vélo - Cyclo'Minus  - Marché couvert Vandoeuvre",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "",
-    "place": "Marché couvert à Vandœuvre-lès-Nancy",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/8d4e80b4ee5e97be3487.jpg",
-    "url": "https://www.alentoor.fr/vandoeuvre-les-nancy/agenda/6514960-ateliers-mobiles-d-auto-reparation-velo-cyclo-minus-marche-couvert-vandoeuvre",
-    "source": "alentoor",
-    "description": "Atelier-vélo d'auto-réparation associatif, participatif & solidaire\n\nType de public : Tout public",
-    "street": "24 avenue du charmois",
-    "postalCode": "54500",
-    "fetchedAt": "2026-12-03",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-mobiles-dauto-reparation-velo-cyclominus-marche-couvert-vandoeuvre/"
-    ],
-    "addedAt": "2026-12-03",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020886/6d47f90667716247-800x520.webp"
-  },
-  {
-    "uuid": "al-6517431",
-    "title": "Ateliers, stages de loisirs - l'Atelier Vélo de Maxéville",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-03-27",
-    "dateText": "",
-    "schedule": "",
-    "place": "Atelier Vélo de Maxéville",
-    "city": "Maxéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b04443ab5bc34d5ffad3.jpg",
-    "url": "https://www.alentoor.fr/maxeville/agenda/6517431-ateliers-stages-de-loisirs-l-atelier-velo-de-maxeville",
-    "source": "alentoor",
-    "description": "L'Atelier Vélo de Maxéville est un espace communautaire et participatif dédié à la réparation, à l'entretien et au réemploi de tous types de vélos.\n\nType de public : Tout public",
-    "street": "Rue de la République à Maxéville",
-    "postalCode": "54320",
-    "fetchedAt": "2026-12-03",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-latelier-velo-de-maxeville/"
-    ],
-    "addedAt": "2026-12-03",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020891/e6e354ba0cefa6ef-800x520.webp"
-  },
-  {
-    "uuid": "al-6517439",
-    "title": "Visite - Plantes de Noël et de la Saint-Nicolas",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "100 rue du jardin-botanique",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9c822b42675885378655.jpg",
-    "url": "https://www.alentoor.fr/villers-les-nancy/agenda/6517439-visite-plantes-de-noel-et-de-la-saint-nicolas",
-    "source": "alentoor",
-    "description": "A l’occasion des Fêtes de la Saint-Nicolas, le Jardin botanique Jean-Marie Pelt propose des visites guidées dans les serres tropicales sur le thème des Plantes de noël et des fêtes de la Saint-Nicolas.\nUne découverte de plantes aux parfums envoûtants pour éveiller vos papilles et vous faire voyager aux quatre coins du monde : chocolat, épices et bien d'autres encore.\nAccompagnées d’un médiateur scientifique, ces visites sensorielles permettront une plongée dans l’ambiance chaleureuse et exotique",
-    "street": "100 rue du jardin-botanique",
-    "postalCode": "54600",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-plantes-de-noel-et-de-la-saint-nicolas/"
-    ],
-    "addedAt": "2026-12-10",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020897/d63aabdcada48aec-800x520.webp"
-  },
-  {
-    "uuid": "cx-les-debhordeurs-laboratoire-de-recherche",
-    "title": "Les débhordeurs : laboratoire de recherche",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-06-04",
-    "dateText": "Du vendredi 4 décembre 2026 au vendredi 4 juin 2027",
-    "schedule": "",
-    "place": "La Manufacture",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/54fee63ffba109486e2f.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/les-debhordeurs-laboratoire-de-recherche",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-les-debhordeurs-laboratoire-de-recherche/"
-    ],
-    "addedAt": "2026-12-05",
-    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f6764cfee8-les-debhordeurs-laboratoire-de-recherche.jpg",
-    "tags": [
-      "atypique"
-    ]
-  },
-  {
-    "uuid": "cx-pop-up-boutique-ephemere-ceramique-3",
-    "title": "POP UP boutique éphémère céramique",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-13",
-    "dateText": "Du vendredi 4 décembre 2026 au dimanche 13 décembre 2026",
-    "schedule": "",
-    "place": "Galerie Les Volets Bleus",
-    "city": "Liverdun",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/946deabc42e66c45ef17.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/pop-up-boutique-ephemere-ceramique-3",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.alentoor.fr/liverdun/agenda/6506617-pop-up-boutique-ephemere-ceramique"
-    ],
-    "addedAt": "2026-11-22",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6aff6565801be-pop-up-boutique-ephemere-ceramique.jpg",
-    "tags": [
-      "atypique"
-    ]
-  },
-  {
-    "uuid": "cx-expo-de-noewell-a-l-atel-franc-volo",
-    "title": "Expo de NöweLL à l'Atel FRANC VOLO",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-13",
-    "dateText": "Du samedi 5 décembre 2026 au dimanche 13 décembre 2026",
-    "schedule": "",
-    "place": "33 rue Isabey",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b410ff43f1f89700ac27.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/expo-de-noewell-a-l-atel-franc-volo",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.lorraineaucoeur.com/evt-42374/expo-de-nowell-a-l-atel-nancy/meurthe-et-moselle-nancy/exposition"
-    ],
-    "addedAt": "2026-11-22",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6b00e86c22b22-expo-de-noewell-a-l-atel-franc-volo.jpg"
-  },
-  {
-    "uuid": "cx-cours-d-oenologie-chez-vache-burger",
-    "title": "Cours d'œnologie chez Vache Burger",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "Le jeudi 10 décembre 2026",
-    "schedule": "",
-    "place": "Vache Burger",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/28e90a4a77a302521e0b.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/cours-d-oenologie-chez-vache-burger",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.alentoor.fr/nancy/agenda/6510190-atelier-cours-d-nologie-vache-burger"
-    ],
-    "addedAt": "2026-11-29",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6b0487c0b8c58-cours-d-oenologie-chez-vache-burger.jpg"
-  },
-  {
-    "uuid": "cx-atelier-d-ecriture-39",
-    "title": "atelier d'ecriture",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-06-21",
-    "dateText": "Du lundi 7 septembre 2026 au lundi 21 juin 2027",
-    "schedule": "",
-    "place": "La MJC Desforges",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/a740933a97ccb263aee3.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/atelier-d-ecriture-39",
-    "source": "curieux-net",
-    "addedAt": "2026-11-13",
-    "imageSource": "https://www.curieux.net/img/e/2026/09/6a9b0af7b0fe2-atelier-d-ecriture.jpg"
-  },
-  {
-    "uuid": "cx-ateliers-mensuels-apprendre-a-resister-contre-le-patriarcat-avec-le-theatre-de-l-opprime",
-    "title": "Ateliers mensuels \"Apprendre à RESISTER (contre le patriarcat)\" avec le théâtre de l'opprimé",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-06-18",
-    "dateText": "Du jeudi 1 octobre 2026 au vendredi 18 juin 2027",
-    "schedule": "",
-    "place": "Nancy Metz et Epinal",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d8ee134c843d3b51edcf.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/ateliers-mensuels-apprendre-a-resister-contre-le-patriarcat-avec-le-theatre-de-l-opprime",
-    "source": "curieux-net",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://www.curieux.net/img/e/2026/09/6aabe9b162388-ateliers-mensuels-apprendre-a-resister-contre-le-patriarcat-avec-le-theatre-de-l-opprime.png"
-  },
-  {
-    "uuid": "cx-soiree-cabaret-conte",
-    "title": "Soirée Cabaret Conte",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "Le jeudi 10 décembre 2026",
-    "schedule": "",
-    "place": "La MJC Étoile",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/a5befc1c9015de24e69e.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/soiree-cabaret-conte",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.alentoor.fr/vandoeuvre-les-nancy/agenda/6493741-spectacle-soiree-cabaret-conte-atelier-contes-en-chantier",
-      "https://www.facebook.com/events/2596355414163315/"
-    ],
-    "addedAt": "2026-11-13",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6af38a9cd4729-soiree-cabaret-conte.jpg"
-  },
-  {
-    "uuid": "vdv-5364",
-    "title": "Inscriptions « Vand’sport et Eveil sportif »",
-    "category": "jeune-public",
-    "subcats": [
-      "Sport"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2027-06-23",
-    "dateText": "Du 3 septembre 2026 au 23 juin 2027",
-    "schedule": "",
-    "place": "",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/5d20a1c0c1e35cc39790.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/inscriptions-vandsport-et-eveil-sportif/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-08-18",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2021/03/insc_bouge_mercredis.jpg"
-  },
-  {
-    "uuid": "vdv-29825",
-    "title": "Conférence “Le mix énergétique de demain”",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "18h30",
-    "place": "Ferme du Charmois",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/conference-le-mix-energetique-de-demain/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-17",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vln-591",
-    "title": "Exposition de JYM FACTORY",
-    "category": "exposition",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "Galerie Mme de Graffigny",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9ae733f749e1c5ddd989.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/exposition-de-jym-factory",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-08-28",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/260918_EXPO_JYM_FACTORY__c__Jym_Factory.jpg"
-  },
-  {
-    "uuid": "vln-569",
-    "title": "Permanences - Avec vous pour vos droits",
-    "category": "citoyennete",
-    "subcats": [
-      "Citoyenneté",
-      "Solidarité",
-      "Sénior",
-      "Culture",
-      "Sport"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-15",
-    "dateText": "",
-    "schedule": "15h30 > 17h30",
-    "place": "Clairlieu",
-    "city": "Villers-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d88d7604c91bc7c34a6e.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/permanences-avec-vous-pour-vos-droits",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-09-09",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/user_upload/image-from-rawpixel-id-391823-jpeg.jpg"
-  },
-  {
-    "uuid": "vln-602",
-    "title": "Conférence de Dominique BAGUET : La chanoinesse Isabelle de Ludres",
-    "category": "conference",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "15h",
-    "place": "MJC Jean Savine",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/64541e003779093225fb.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/conference-de-dominique-baguet-la-chanoinesse-isabelle-de-ludres",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-09-22",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/Portrait_de_Madame_Marie-Elisabeth_de_Ludres.jpg"
-  },
-  {
-    "uuid": "al-6255337",
-    "title": "Marché bi-hebdomadaire de Toul",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-30",
-    "dateText": "",
-    "schedule": "",
-    "place": "rue Jeanne d'Arc",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/a137b38c68ed1ffd9490.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6255337-marche-bi-hebdomadaire-de-toul",
-    "source": "alentoor",
-    "description": "Au coeur du coeur du centre-ville de Toul, vivez l'ambiance conviviale du marché bi-hebdomadaire qui anime la cité touloise chaque mercredi et vendredi matin !\n\nDe 8h à 12h30, sur la Place des Trois Évêchés et la rue Jeanne d'Arc, flânez entre les étals colorés et gourmands : fruits et légumes frais, spécialités locales, produits du terroir, textiles et bien d'autres à découvrir.\n\nUn moment de vie locale qui rythme la semaine et anime le centre-ville toulois.\n\nType de public : Tout public",
-    "street": "rue Jeanne d'Arc",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-11",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/84/a2/84a2609ac82ce4edb9efbd787c835713e25f26674dc67d5be83c81b312f1d65c-large.jpg"
-  },
-  {
-    "uuid": "al-6255315",
-    "title": "Marché campagnard - Toul",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-26",
-    "dateText": "",
-    "schedule": "",
-    "place": "rue Gambetta",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/f9a5f0bd13d67eaa254f.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6255315-marche-campagnard-toul",
-    "source": "alentoor",
-    "description": "Tous les samedis matin, retrouvez le marché campagnard sur la rue Gambetta à Toul.\n\nCe rendez-vous hebdomadaire, de 8h30 à 12h, réunit des producteurs locaux tels que des éleveurs, maraîchers, apiculteurs, fromagers ... qui proposent directement leurs produits du terroir lorrain. C'est l'occasion de découvrir des saveurs locales, de saison, et de soutenir l'agriculture de proximité dans une ambiance conviviale au coeur de la ville.\n\nType de public : Tout public",
-    "street": "rue Gambetta",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-07-22",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/1e/be/1ebe5d9074d20c835340ed42388fe978ed6625990b703f2429168b4f03d41702-large.jpg"
-  },
-  {
-    "uuid": "al-6333886",
-    "title": "Apéro-Dessin - Hocus Printus à l'Atelier",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-03-23",
-    "dateText": "",
-    "schedule": "",
-    "place": "Espace Dedon - l'Atelier",
-    "city": "Toul",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/bf22479dc8e89215c32b.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6333886-apero-dessin-hocus-printus-a-l-atelier",
-    "source": "alentoor",
-    "description": "Deux mardis par mois, on se retrouve à la Brasserie Cheval.\nOn dessine, on papote et on boit un petit coup.\n\nOn dessine pendant une heure sur un thème surprise. 6 dessins de 10 minutes (en lien avec le thème), chrono lancé mais triche fortement autorisée !\nSupports visuels fournis pour dessiner d'après référence si besoin.\n\nAucun niveau requis ! Pour les adultes et les enfants de plus de 12 ans accompagnés.\n\nRéservation conseillée auprès d'Hocus Printus - limité à 20 personnes\n\nMatériel de dessi",
-    "street": "146 rue Pierre-Aimé Bouge",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-09-07",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/d1/df/d1df3da76917324bae9389988562a42249e3ae9925252ef12c0fadc6aac8d82d-large.jpg"
-  },
-  {
-    "uuid": "al-6349658",
-    "title": "Exposition – Terres d’Ar(t)gile",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "Abbaye des Prémontrés",
-    "city": "Pont-à-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/b15e2a9b037f113366f9.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6349658-exposition-terres-d-ar-t-gile",
-    "source": "alentoor",
-    "description": "Découvrez l’exposition dédiée à la richesse de la céramique du Grand Est !\nDe Lunéville à Saint-Clément, en passant par Sarreguemines, Niderviller, Badonviller ou Toul-Bellevue, plongez dans l’histoire d’un savoir-faire emblématique de notre territoire.\n\nDécouvrez également la création céramique contemporaine à travers les œuvres de 15 artistes, céramistes reconnus ou émergents, qui explorent la matière, le geste, les formes et les techniques avec créativité et modernité. Une exposition où patri",
-    "street": "9 rue Saint Martin",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-09-25",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/16/f0/16f04512fbc030c2dd5a616833ee8f44c6bdf28acd9b55f46175c4f287891168-large.jpg"
-  },
-  {
-    "uuid": "al-4891328",
-    "title": "Brocante – Salle des ventes Sni",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-03-07",
-    "dateText": "",
-    "schedule": "",
-    "place": "24 rue Thibaut II",
-    "city": "Pont-à-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/81600b4f64b667106d6f.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/4891328-brocante-salle-des-ventes-sni",
-    "source": "alentoor",
-    "description": "La recyclerie SNI vous ouvre ses portes pour ses brocantes de décembre, de 14h à 18h.\n\nVente spéciale :\n- Foire aux jouets et jeux\n- Service de table pour vos fêtes\n- Décoration de tables\n\nType de public : Tout public",
-    "street": "24 rue Thibaut II",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-02",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/65/f1/65f1d03517b8cfecdf01fcf4a9bfc237853e1bb649776afb5dad03d794762872-large.jpg"
-  },
-  {
-    "uuid": "al-6376080",
-    "title": "Conférences de l'Université de la Culture Permanente",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-19",
-    "dateText": "",
-    "schedule": "",
-    "place": "Abbaye des Prémontrés",
-    "city": "Pont-à-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/1717fd8c13462c819b66.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6376080-conferences-de-l-universite-de-la-culture-permanente",
-    "source": "alentoor",
-    "description": "Toute l’année, l’Université de la Culture Permanente organise des conférences qui ont lieu chaque mardi à 14h30 à l’amphithéâtre de l’Abbaye des Prémontrés. Avec des thématiques diverses et variées, ces conférences sont aussi l’occasion de rencontrer des spécialistes.\n\nLes conférences sont accessibles sur abonnement à la saison\n\nProgramme des conférences :\n\n29/09/2026 : « Asmara, ville des années 1930, architecture coloniale fasciste » par Jean-Pierre FABERT, Docteur en linguistique\n06/10/2026 :",
-    "street": "9 rue Saint Martin",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-09-25",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/ec/14/ec14d71eb865decb08c7f02ba5130e95fba7d0c2f54c2c455073d7702769127c-large.jpg"
-  },
-  {
-    "uuid": "al-6259272",
-    "title": "Bébés lecteurs - \"Je ne veux pas prêter !\"",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "",
-    "place": "7 impasse St Germain",
-    "city": "Delme",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/7e47a057478c09393057.jpg",
-    "url": "https://www.alentoor.fr/delme/agenda/6259272-bebes-lecteurs-je-ne-veux-pas-preter",
-    "source": "alentoor",
-    "description": "Clac la tortue vous fera passer un moment tout doux avec ses amis. Au programme, des lectures et des comptines !\n\n(Animation gratuite, 0-4 ans, sur inscription)\n\nType de public : Jeune public\nAnimaux acceptés : Non",
-    "street": "7 impasse saint germain",
-    "postalCode": "57590",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/ef/f4/eff4af4992d3584838d4de6c4550705b2729ba87c4c24e7242c07fb24e024cf9-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6259238",
-    "title": "Matinée des tout-petits \"Citrouilles d'Halloween\"",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "",
-    "place": "7 impasse St Germain",
-    "city": "Delme",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/2eecc9715426b12ff0fc.jpg",
-    "url": "https://www.alentoor.fr/delme/agenda/6259238-matinee-des-tout-petits-citrouilles-d-halloween",
-    "source": "alentoor",
-    "description": "La médiathèque intercommunale et le RPE (Relais Petite Enfance) de la Communauté de communes du Saulnois proposent une animation avec un atelier créatif, des comptines et des lectures. Pour les familles ET les assistants maternels.\n\n(Animation gratuite, 0-4 ans, sur inscription)\n\nType de public : Jeune public\nAnimaux acceptés : Non",
-    "street": "7 impasse saint germain",
-    "postalCode": "57590",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/97/f3/97f35a801eae497f4eb6f2093ca83872a1228de06db0668136db5821e5c849b5-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6530613",
-    "title": "Exposition - Exposition Arts Plastiques",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-05",
-    "dateText": "",
-    "schedule": "",
-    "place": "Hôtel de Ville",
-    "city": "Tomblaine",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/1bc0bac87f221fab0982.jpg",
-    "url": "https://www.alentoor.fr/tomblaine/agenda/6530613-exposition-exposition-arts-plastiques",
-    "source": "alentoor",
-    "description": "Exposition de l'artiste Romain Gary au sein du tout nouveau Salon Marianne de l'Hôtel de Ville de Tomblaine.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "Place Goethe",
-    "postalCode": "54510",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/cc/97/cc9768a7c41af68542833adaac85f12c073289181ef96628d22a96a1c74e7ae8-large.jpg"
-  },
-  {
-    "uuid": "al-6405020",
-    "title": "Exposition - le chat déambule",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-03-07",
-    "dateText": "",
-    "schedule": "",
-    "place": "Place Philippe Leroy",
-    "city": "Vic-sur-Seille",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d006b89136eae39164f0.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6405020-exposition-le-chat-deambule",
-    "source": "alentoor",
-    "description": "Exposition monumentale Place Philippe Leroy et Parc Mesny (15 statues) - Exposition de toiles, dessins et sérigraphies dans la Salle du Tribunal - Boutique.\n\nExposition en ville gratuite. Exposition dans la Salle du Tribunal payante. Renseignements auprès de l'Office de Tourisme.\n\nType de public : Tout public",
-    "street": "Place Philippe Leroy",
-    "postalCode": "57630",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/1a/e9/1ae9ef8a04e14ee82b66f100afb32225f791efb3bfbf082ba286fb4761645468-large.jpg"
-  },
-  {
-    "uuid": "al-5909019",
-    "title": "Visites immersives des appartements ducaux !",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "5 place de la 2ème Dc",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c38bf5c441aa00849af2.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/5909019-visites-immersives-des-appartements-ducaux",
-    "source": "alentoor",
-    "description": "À partir du 25 février 2026, le château de Lunéville vous propose une visite immersive des appartements ducaux !\nAux restitutions numériques s’ajoutent la possibilité de voir les différents espaces à 360° à travers des casques VR. Entre chambre d’apparat, antichambres, table volante et appartement des bains, la visite immersive vous plonge dans le quotidien des ducs et duchesses de Lorraine !\n« Si les murs pouvaient parler » Durée de la visite : 20 à 30 minutes. Tarifs : 4€ (en plus du prix du b",
-    "street": "5 place de la 2ème Dc",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-09-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/60/4d/604de7ffb25afa5fca39e5f6c9fb77409dbbc90f4b38754c7ba20760255c2043-large.jpg"
-  },
-  {
-    "uuid": "al-6430461",
-    "title": "L’hiver au château",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Espaces Restaurés",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/262efb53e651ec93f90e.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6430461-l-hiver-au-chateau",
-    "source": "alentoor",
-    "description": "Pour affronter les frimas de l’hiver, l’équipe du château vous propose une nouvelle visite de ses espaces avec comme fil conducteur, la surprise et l’émerveillement. Un spectacle visuel accessible à petits et grands. plus d'informations à venir.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "Place de la 2ème Dc",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-15",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/25/c5/25c52fdea1bde15c56e3dbf784c1e7dbe49e19ca06b64b01e4720afd10cc9c69-large.jpg"
-  },
-  {
-    "uuid": "al-6140583",
-    "title": "Exposition - Regards croisés autour de Paul Emile Colin",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Château de Lunéville - Communs Nord",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/93323bd015d874233598.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6140583-exposition-regards-croises-autour-de-paul-emile-colin",
-    "source": "alentoor",
-    "description": "En résonance avec l’exposition Paul-Émile Colin (1867-1949), cette seconde exposition présente des travaux des étudiants des ateliers Images imprimées de l’École nationale supérieure d’art et de design de Nancy (ENSAD). Leurs propositions, en regard avec le travail de Paul-Émile Colin, reflètent la variété et le dynamisme des ateliers dans les écoles d’art aujourd’hui. Exposition comprise dans le billet d'entrée du château.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "Place de la 2ème Dc",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-09-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/79/25/792571da637fffd18837ded3da0a1ff92d7008f0acd32844c2df1163cf8de338-large.jpg"
-  },
-  {
-    "uuid": "al-6431796",
-    "title": "Patinoire de Noël",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-31",
-    "dateText": "",
-    "schedule": "",
-    "place": "Bains douches municipaux",
-    "city": "Lunéville",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/8f16632e7e17cf50bbb9.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6431796-patinoire-de-noel",
-    "source": "alentoor",
-    "description": "Pour les enfants et les familles. Détails des horaires à venir. 3€ la location des patins.\nA NOTER\n> séances pour les scolaires du 4 au 18 déc\n> fermeture les lundis 7, 14 déc et le vendredi 25\n\nType de public : Tout public\nAnimaux acceptés : Oui",
-    "street": "Place Léoplod",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-17",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/14/d5/14d55e6ce2063f906818a3fec16096935753e6c93e7eb85b69a91e05ba81a4ff-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6041089",
-    "title": "Programme animations Hôtel Abbatial",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-21",
-    "dateText": "",
-    "schedule": "",
-    "place": "Hôtel Abbatial",
-    "city": "Lunéville",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/bfda1ac03705a2d76266.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6041089-programme-animations-hotel-abbatial",
-    "source": "alentoor",
-    "description": "Dans le cadre de l’exposition \" Louis XVI l' inconnu de Versailles”, qui se tient jusqu’au 28 février 2027 à l’Hôtel abbatial. Retrouvez une série de conférences et d'animations tout au long de l'année en lien avec la thématique de l' exposition. droit d'entrée 3 euros et toutes les conférences sont à 17h sauf exception !\nPour plus d'information contacter l'hôtel abbatial.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "1 place Saint Remy",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-09-05",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/87/2c/872c2b6d5f7db10f8572bcae0a9dd5ec8b477304890866f182f247dd383bac8b-large.jpg"
-  },
-  {
-    "uuid": "al-6474009",
-    "title": "Programme des animations théâtre de Lunéville 2026-2027",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-02-19",
-    "dateText": "",
-    "schedule": "",
-    "place": "Théâtre de Lunéville",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/aeae0cd1798e36123125.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6474009-programme-des-animations-theatre-de-luneville-2026-2027",
-    "source": "alentoor",
-    "description": "Découvrez le programmes des animations du Théâtre de Lunéville pour 2026-2027.\nContacter le théâtre pour plus d'informations.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "37 rue de lorraine",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-11-05",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/f8/1b/f81b8e8453aa9fe1b1bc77f4ff1cd95152f09939865ce21b2c61450536986d62-large.jpg"
-  },
-  {
-    "uuid": "al-5873522",
-    "title": "Exposition - ‘Louis XVI, l’inconnu de Versailles‘",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-03-07",
-    "dateText": "",
-    "schedule": "",
-    "place": "Hôtel Abbatial",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/74bcb24b095feb338716.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/5873522-exposition-louis-xvi-l-inconnu-de-versailles",
-    "source": "alentoor",
-    "description": "Du berceau à l’échafaud, focus sur Louis XVI, sacré à Reims en 1775, guillotiné en janvier 1793. Mais connaît-on vraiment bien ce souverain, dont les caricatures et clichés souvent malveillants n’ont cessé de circuler depuis plus de 2 siècles ? Entrée 3 euros.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "1 place Saint Remy",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/9a/f6/9af67cd4d4640e2537b5bc7c69781f7aa2a282f26cb6cbe973501bd6d3bf5c21-large.jpg"
-  },
-  {
-    "uuid": "al-6446418",
-    "title": "Les p'tits marchés du Saintois",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Benney",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/40330a7bf4a7aa05e070.jpg",
-    "url": "https://www.alentoor.fr/benney/agenda/6446418-les-p-tits-marches-du-saintois",
-    "source": "alentoor",
-    "description": "Marché de producteurs :\nPain, miel, légumes, tisanes, pâte à tartiner, conserves, pâtes, bières, créations en tissus, charcuterie, canard, savons et soins, bijoux, bougies, affûtage de vos lames ...\nRestauration et buvette\n\n- Le 9 décembre à Benney\n- Le 16 décembre à Dommarie\n\nType de public : Tout public\nAnimaux acceptés : Oui",
-    "street": "",
-    "postalCode": "54740",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-23",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/1c/5f/1c5f851e98ec2a8770149bc40e22721a440d6c2ac6d57866f1bfae45ce8aaf62-large.jpg"
-  },
-  {
-    "uuid": "al-6520521",
-    "title": "Illuminations de l'église de Bruley",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "Église de Bruley",
-    "city": "Bruley",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c77a09d84df009cf7b2d.jpg",
-    "url": "https://www.alentoor.fr/bruley/agenda/6520521-illuminations-de-l-eglise-de-bruley",
-    "source": "alentoor",
-    "description": "Les vitraux de l'église de Bruley s'illuminent à la nuit tombée\n\nJusqu'au 3 janvier 2027, l'église de Bruley dévoile ses vitraux sous un nouvel éclairage. Chaque jour, de 17h30 à minuit, cette mise en lumière permet d'admirer leurs couleurs et leurs détails depuis l'exterieur de l'édifice.\n\nUne découverte originale, à apprécier au fil d'un petit cheminement autour de l'église, accessible librement. Le parcours n'étant pas éclairé au sol, lampe de poche ou fonction torche du téléphone en main, la",
-    "street": "rue du chêne",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/8a/66/8a6670a66713e9348e2031bb227d075a88dac9eb70cbc3d22a672e7e2b8f4c77-large.jpg"
-  },
-  {
-    "uuid": "al-6228406",
-    "title": "Exposition - Marie-Anne Collot",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-09",
-    "dateText": "",
-    "schedule": "",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/81f3fc059f5361f13ef9.jpg",
-    "url": "https://www.alentoor.fr/nancy/agenda/6228406-exposition-marie-anne-collot",
-    "source": "alentoor",
-    "description": "En plein siècle des Lumières, Marie-Anne Collot (1748-1821) est une des rares femmes artistes à avoir fait une carrière internationale. Reconnue par ses contemporains comme une des sculptrices les plus douée de son temps, «phénomène», «prodige», son nom reste pourtant injustement oublié aujourd'hui. Cette exposition-dossier, mettant en lumière certaines des plus belles pièces de l'artiste conservées dans les collections publiques françaises, retracera par l'image les grandes étapes de sa prodigi",
-    "street": "3 place Stanislas",
-    "postalCode": "54000",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-27",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/32/30/323082768f13366c7acaa6ef93d990b7b973974665ba3ce4deb746e8532fff44-large.jpg"
-  },
-  {
-    "uuid": "al-6504678",
-    "title": "Marché de Noël gourmand",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-24",
-    "dateText": "",
-    "schedule": "",
-    "place": "parvis de la collégiale Saint-Gengoult",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/439ea6ea113535b69da9.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6504678-marche-de-noel-gourmand",
-    "source": "alentoor",
-    "description": "Vivez la magie de Noël à Toul ! Entre artisanat, gastronomie et animations familiales, le marché de Noël se déploie en plusieurs espaces, tous unis par la même féerie.\n\nDans le Quartier Gourmand de Toul, autour du parvis de la collégiale Saint-Gengoult, les saveurs locales sont à l’honneur ! Les producteurs et artisans du goût vous accueillent dans leurs chalets pour vous faire (re)découvrir les trésors gourmands du Toulois et de la Lorraine.\nVins des Côtes de Toul, miels, confitures, charcuteri",
-    "street": "Place du Couarail",
-    "postalCode": "54200",
-    "fetchedAt": "2026-11-26",
-    "altUrls": [
-      "https://www.alentoor.fr/toul/agenda/6504699-marche-de-noel-artisanal-gourmand"
-    ],
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/bf/d5/bfd59a2e7b8647f6f8e5a5c6d673c3c34da33f7e1d392367e2fc11cb13310702-large.jpg"
-  },
-  {
-    "uuid": "al-6504683",
-    "title": "Village de Noël et son carrousel",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "Parking Carnot",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/4467cfd9a636eb674076.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6504683-village-de-noel-et-son-carrousel",
-    "source": "alentoor",
-    "description": "Vivez la magie de Noël à Toul ! Entre artisanat, gastronomie et animations familiales, le marché de Noël se déploie en plusieurs espaces, tous unis par la même féerie.\n\nVivez la magie des fêtes en famille au Village de Noël de Toul, un lieu féérique où petits et grands retrouvent l’esprit de Noël dans une ambiance joyeuse et lumineuse.\nDécoré spécialement pour l’occasion, le village rassemble tout ce qu’il faut pour faire rêver les enfants : un carrousel étincelant pour tournoyer sous les guirla",
-    "street": "Place Pierre Schmidt",
-    "postalCode": "54200",
-    "fetchedAt": "2026-11-26",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/76/55/765557aa4a5f50f429169f2e45b9eb42c378dae3264bf15f05a47f9608c8eca0-large.jpg",
-    "tags": [
-      "fun",
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6504718",
-    "title": "Le Cloître Enchanté - Illuminations féériques",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-24",
-    "dateText": "",
-    "schedule": "",
-    "place": "Cloître de la collégiale Saint-Gengoult",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/6b51c7b20c4b84789d8b.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6504718-le-cloitre-enchante-illuminations-feeriques",
-    "source": "alentoor",
-    "description": "Le cloître de la collégiale Saint-Gengoult s'illumine encore cette année pour Noël. Petits et grands sont invités au voyage le temps des fêtes, dans les régions froides du Pôle.\nPeut-être y verrez-vous un ours polaire ?\n\nLes Vitrines Touloises vous invitent à découvrir leurs différents stands et animations :\n- vente de boules de Noël à accrocher dans le grand sapin installé dans le cloître même\n- vente de lampions\n- rallye des énigmes dans la ville, à partir d'un livret jeu : \"A la recherche des",
-    "street": "Place du Marché",
-    "postalCode": "54200",
-    "fetchedAt": "2026-11-26",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c3/96/c3965a1b7caa234f6466b441eb63e829b52c48c98de2432a155a26b32344e1b1-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6517420",
-    "title": "Spectacle - la Voix du Blizzard",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Médiathèque les Remp'Arts - Salle Pèlerin",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/74c7b2730de70d8a0933.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6517420-spectacle-la-voix-du-blizzard",
-    "source": "alentoor",
-    "description": "La Voix du Blizzard - Histoire glacées du Grand Nord\n\nEt si le vent avait des histoires à nous raconter ?\nÀ l'est du Soleil et à l'ouest de la Lune s'étend un mystérieux pays recouvert de neige, où les vents traversent les plaines, murmurent aux voyageurs et transportent avec eux mille et une légendes.\n\nAvec \"La Voix du Blizzard\", petits et grands sont invités à embarquer pour un voyage imaginaire au coeur des paysages glacés du Grand Nord. Au fil des contes traditionnels inuits et scandinaves,",
-    "street": "9 rue de Hamm",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "serieUuid": "al-6517420",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/18/82/1882f4de478c5f4ccca97f164a763281dada3eff8fa8e4afbf64752566544adc-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6517420-j2",
-    "title": "Spectacle - la Voix du Blizzard",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "Médiathèque les Remp'Arts - Salle Pèlerin",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/74c7b2730de70d8a0933.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6517420-spectacle-la-voix-du-blizzard",
-    "source": "alentoor",
-    "description": "La Voix du Blizzard - Histoire glacées du Grand Nord\n\nEt si le vent avait des histoires à nous raconter ?\nÀ l'est du Soleil et à l'ouest de la Lune s'étend un mystérieux pays recouvert de neige, où les vents traversent les plaines, murmurent aux voyageurs et transportent avec eux mille et une légendes.\n\nAvec \"La Voix du Blizzard\", petits et grands sont invités à embarquer pour un voyage imaginaire au coeur des paysages glacés du Grand Nord. Au fil des contes traditionnels inuits et scandinaves,",
-    "street": "9 rue de Hamm",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "serieUuid": "al-6517420",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/18/82/1882f4de478c5f4ccca97f164a763281dada3eff8fa8e4afbf64752566544adc-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6517420-j3",
-    "title": "Spectacle - la Voix du Blizzard",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "Médiathèque les Remp'Arts - Salle Pèlerin",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/74c7b2730de70d8a0933.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6517420-spectacle-la-voix-du-blizzard",
-    "source": "alentoor",
-    "description": "La Voix du Blizzard - Histoire glacées du Grand Nord\n\nEt si le vent avait des histoires à nous raconter ?\nÀ l'est du Soleil et à l'ouest de la Lune s'étend un mystérieux pays recouvert de neige, où les vents traversent les plaines, murmurent aux voyageurs et transportent avec eux mille et une légendes.\n\nAvec \"La Voix du Blizzard\", petits et grands sont invités à embarquer pour un voyage imaginaire au coeur des paysages glacés du Grand Nord. Au fil des contes traditionnels inuits et scandinaves,",
-    "street": "9 rue de Hamm",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "serieUuid": "al-6517420",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/18/82/1882f4de478c5f4ccca97f164a763281dada3eff8fa8e4afbf64752566544adc-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "lac-42354",
-    "title": "Marchés de Noël Nancy",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "Du 20 novembre 2026 au 3 janvier 2027",
-    "schedule": "",
-    "place": "Cloître de la collégiale Saint-Gengoult",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42354_min.jpg",
-    "url": "https://www.lorraineaucoeur.com/evt-42354/marches-de-noel-nancy/meurthe-et-moselle-nancy/marche-de-noel-fetes-saint-nicolas-2026",
-    "source": "lorraineaucoeur",
-    "altUrls": [
-      "https://www.alentoor.fr/toul/agenda/6504693-marches-de-noel-des-createurs-producteurs-locaux"
-    ],
-    "addedAt": "2026-11-17",
-    "fallbackImage": "affiches-auto/lac-42354-2026-12-10-12l1hs7.svg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "al-6517358",
-    "title": "Animations du marché de Noël de Toul",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-27",
-    "dateText": "",
-    "schedule": "",
-    "place": "Place du Couarail",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/3a5f8c97389fc7b9cc3a.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6517358-animations-du-marche-de-noel-de-toul",
-    "source": "alentoor",
-    "description": "Le marché de Noël s'anime au rythme des fêtes ! Tout au long de l'événement, laissez-vous porter par une programmation riche en rendez-vous musicaux et démonstrations artisanes. Concerts, musiques rythmées, chants de Noël et autres surprises viendront ponctuer vos visites et faire vivre la magie de Noël au coeur de la ville. De beaux moments de partage et de convivialité à découvrir au fil des jours !\n\nSamedi 5 : Sing'Groove - déambulation\n\nSamedi 12 et Dimanche 13 : sculpture sur pierre, par le",
-    "street": "Place du Couarail",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "altUrls": [
-      "https://www.alentoor.fr/toul/agenda/6517366-tour-en-caleche-du-marche-de-noel-toul"
-    ],
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/e3/37/e3376aaf0254a40188a878e96af8b141464af3e4f91cd6033270965cd2212b34-large.jpg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "al-6493760",
-    "title": "Concours de Nouvelles",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-31",
-    "dateText": "",
-    "schedule": "",
-    "place": "1 rue de Quimper",
-    "city": "Liverdun",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/369258f417fe544f3981.jpg",
-    "url": "https://www.alentoor.fr/liverdun/agenda/6493760-concours-de-nouvelles",
-    "source": "alentoor",
-    "description": "Quatrième édition du Concours de Nouvelles \" De boucle en boucle, au fil des mots\" organisé par l'association Le Chant des Sons, du 1er novembre 2026 au 31 janvier 2027. La ville de Liverdun et sa médiathèque sont partenaires de ce concours.\nLe thème de cette année est \"L'entre-deux\". Espace indéfini aux multiples facettes, trouble, impalpable, zone de questionnement, de tiraillement aussi, de pas de côté, de parenthèse, de liberté. Pour ne citer que quelques exemples: entre le jour et la nuit,",
-    "street": "1 rue de Quimper",
-    "postalCode": "54460",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c7/26/c726f330cee6a1df5446c54df16b2c80b9a0cca503f161eb125714e7d01337d1-large.jpg"
-  },
-  {
-    "uuid": "al-6487116",
-    "title": "Exposition Inspiration \"Petits jardins, mandalas et bijoux en frivolité\" en fête pour Noël",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "Dans la Cave",
-    "city": "Liverdun",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/a06c45a44ededcae09bc.jpg",
-    "url": "https://www.alentoor.fr/liverdun/agenda/6487116-exposition-inspiration-petits-jardins-mandalas-et-bijoux-en-frivolite-en-fete-pour-noel",
-    "source": "alentoor",
-    "description": "Marie-Pierre, Sylvie et Pascale vous accueillent dans un monde de transparence et de lumière. Mandalas et petits jardins favorisent la sérénité pour ceux qui les contempleront et les bijoux en frivolité vous habilleront de délicatesse et légèreté. Chaque pièce exposée est unique. Des idées de cadeaux originaux pour Noël....\n\nType de public : Tout public",
-    "street": "6 rue Porte-Haute",
-    "postalCode": "54460",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/94/ec/94ec9d232ad8f5a1d06fcf45a981e1db6017f17d898682de6fa54b230c123362-large.jpg"
-  },
-  {
-    "uuid": "al-6469377",
-    "title": "Démonstrations de Verre Soufflé",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-20",
-    "dateText": "",
-    "schedule": "",
-    "place": "Atelier du Souffle de Vie",
-    "city": "Sainte-Geneviève",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/8cad24fad94fbd80361a.jpg",
-    "url": "https://www.alentoor.fr/sainte-genevieve-54/agenda/6469377-demonstrations-de-verre-souffle",
-    "source": "alentoor",
-    "description": "Entrez dans la Magie de Noël à l'atelier de verre soufflé !\nSon équipe vous propose d'assister à la fabrication en direct d'objets en verre soufflé à la canne et sculptés.\n\nL'espace atelier offre aux visiteurs une belle expérience de découverte, pour assister à la magie du verre soufflé.\n\nLaissez-vous émerveiller et découvrez les nouveautés de cette année dans la partie boutique !\n\nEntrée libre\n\nType de public : Tout public\nAnimaux acceptés : Oui",
-    "street": "29 rue du Commandant Montlebert",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/82/36/823658c53d3d7b17fd8654b9b2cef74ccd6e9f9e99030a3b617e697276b8d329-large.jpg",
-    "tags": [
-      "atypique"
-    ]
-  },
-  {
-    "uuid": "al-6409738",
-    "title": "Exposition – Yves Faucheur : Entre peinture et scène, une œuvre en mouvement",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-02-28",
-    "dateText": "",
-    "schedule": "",
-    "place": "Musée « au fil du Papier »",
-    "city": "Pont-à-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/fd5f13fcfdccd70c3005.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6409738-exposition-yves-faucheur-entre-peinture-et-scene-une-uvre-en-mouvement",
-    "source": "alentoor",
-    "description": "Yves Faucheur - Entre peinture et scène, une œuvre en mouvement\n\nDu 10 octobre au 28 février 2027, le musée municipal « Au fil du Papier » de Pont-à-Mousson consacre une exposition à Yves Faucheur (1924-1985), artiste mussipontain dont le parcours s’est construit à la croisée de la peinture et du théâtre.\n\nFormé à Paris auprès d’André Lhote, puis marqué par sa rencontre avec Fernand Léger, Yves Faucheur développe dès l’après-guerre une œuvre caractérisée par une construction rigoureuse, une plac",
-    "street": "13 rue Magot de Rogéville",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-10-27",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/58/2f/582f1cb2dc7736df9e2ae9078728cab02bc307c127ddee5dd05d82a3d98b5161-large.jpg"
-  },
-  {
-    "uuid": "al-6455126",
-    "title": "Masterclass Franck Agulhon",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Centre Culturel Pablo Picasso",
-    "city": "Blénod-lès-Pont-À-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/227538562fe9ce52bda3.jpg",
-    "url": "https://www.alentoor.fr/blenod-les-pont-a-mousson/agenda/6455126-masterclass-franck-agulhon",
-    "source": "alentoor",
-    "description": "Musicien incontournable de la scène jazz française, Franck Agulhon multiplie les collaborations prestigieuses et les projets marqués par une approche aussi personnelle que créative. Il est également professeur au Music Academy International ainsi qu'au Conservatoire National Supérieur de Musique de Paris.\n\nSes masterclass régulières sont ouvertes aux batteurs de tout niveau.\n\nType de public : Tout public",
-    "street": "Centre Culturel Pablo Picasso",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/20/61/20618b31af41f77139a603d3fb1cd1e2c1696f166c0b87f1e31ef8f080296830-large.jpg"
-  },
-  {
-    "uuid": "al-6489937",
-    "title": "Noël à la Ferme",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-09",
-    "dateText": "",
-    "schedule": "",
-    "place": "Ferme du Friscaty",
-    "city": "Morville-sur-Seille",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/a3e43997bcaad106b6c1.jpg",
-    "url": "https://www.alentoor.fr/morville-sur-seille/agenda/6489937-noel-a-la-ferme",
-    "source": "alentoor",
-    "description": "Immersion au sein de l'exploitation agricole céréalière. Découvrez la ferme et ses animaux!\n \nVenez découvrir la magie de Noël à la ferme et recevez des chocolats distribués par les animaux ! \n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "1 impasse le Frsicaty",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/4a/ea/4aeaadf96c6b4a7125bc71c83fd7bc815cb35667e5c8cfb17de9d52e8f12b753-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-3456541",
-    "title": "Marché hebdomadaire",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-26",
-    "dateText": "",
-    "schedule": "",
-    "place": "Place du Général de Gaulle",
-    "city": "Delme",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/2b47321c1c45cd01995e.jpg",
-    "url": "https://www.alentoor.fr/delme/agenda/3456541-marche-hebdomadaire",
-    "source": "alentoor",
-    "description": "Marché hebdomadaire, une vingtaine d'exposants avec des produits locaux.\n\nType de public : Tout public\nAnimaux acceptés : Oui",
-    "street": "Place du Général de Gaulle",
-    "postalCode": "57590",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-10-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/f1/b0/f1b06f1e0397badadec3ce16e5498789438de6bcf94cf4d605c3e504f45a0f00-large.jpg"
-  },
-  {
-    "uuid": "al-6502445",
-    "title": "Le comptoir de Noël de Vic-sur-Seille",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Office de Tourisme du Pays du Saulnois, BiT de Vic",
-    "city": "Vic-sur-Seille",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/11251731e54b0027f585.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6502445-le-comptoir-de-noel-de-vic-sur-seille",
-    "source": "alentoor",
-    "description": "Bienvenue au Comptoir de Noël !\n\nLa période de Noël est arrivée, et avec elle, le Comptoir de Noël ouvre ses portes pour vous accueillir dans une ambiance chaleureuse.\n\nÀ la recherche d'un cadeau qui capture l'essence même de notre belle région ? Ne cherchez pas plus loin ! En tant qu'office de tourisme dédié à la valorisation de notre région, nous sommes ravis de vous faire découvrir le Comptoir de Noël, une boutique d'inspirations locales et de trésors originaux.\n\nTrouvez des cadeaux authentiq",
-    "street": "place Philippe Leroy",
-    "postalCode": "57630",
-    "fetchedAt": "2026-11-26",
-    "serieUuid": "al-6502445",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/8b/45/8b45b4988d5d100d719617e04d9316bb880c8996ff7f97348ad2ac2915efc5f3-large.jpg"
-  },
-  {
-    "uuid": "al-6502445-j2",
-    "title": "Le comptoir de Noël de Vic-sur-Seille",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "Office de Tourisme du Pays du Saulnois, BiT de Vic",
-    "city": "Vic-sur-Seille",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/11251731e54b0027f585.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6502445-le-comptoir-de-noel-de-vic-sur-seille",
-    "source": "alentoor",
-    "description": "Bienvenue au Comptoir de Noël !\n\nLa période de Noël est arrivée, et avec elle, le Comptoir de Noël ouvre ses portes pour vous accueillir dans une ambiance chaleureuse.\n\nÀ la recherche d'un cadeau qui capture l'essence même de notre belle région ? Ne cherchez pas plus loin ! En tant qu'office de tourisme dédié à la valorisation de notre région, nous sommes ravis de vous faire découvrir le Comptoir de Noël, une boutique d'inspirations locales et de trésors originaux.\n\nTrouvez des cadeaux authentiq",
-    "street": "place Philippe Leroy",
-    "postalCode": "57630",
-    "fetchedAt": "2026-11-26",
-    "serieUuid": "al-6502445",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/8b/45/8b45b4988d5d100d719617e04d9316bb880c8996ff7f97348ad2ac2915efc5f3-large.jpg"
-  },
-  {
-    "uuid": "al-6502445-j3",
-    "title": "Le comptoir de Noël de Vic-sur-Seille",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "Office de Tourisme du Pays du Saulnois, BiT de Vic",
-    "city": "Vic-sur-Seille",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/11251731e54b0027f585.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6502445-le-comptoir-de-noel-de-vic-sur-seille",
-    "source": "alentoor",
-    "description": "Bienvenue au Comptoir de Noël !\n\nLa période de Noël est arrivée, et avec elle, le Comptoir de Noël ouvre ses portes pour vous accueillir dans une ambiance chaleureuse.\n\nÀ la recherche d'un cadeau qui capture l'essence même de notre belle région ? Ne cherchez pas plus loin ! En tant qu'office de tourisme dédié à la valorisation de notre région, nous sommes ravis de vous faire découvrir le Comptoir de Noël, une boutique d'inspirations locales et de trésors originaux.\n\nTrouvez des cadeaux authentiq",
-    "street": "place Philippe Leroy",
-    "postalCode": "57630",
-    "fetchedAt": "2026-11-26",
-    "serieUuid": "al-6502445",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/8b/45/8b45b4988d5d100d719617e04d9316bb880c8996ff7f97348ad2ac2915efc5f3-large.jpg"
-  },
-  {
-    "uuid": "al-6502445-j4",
-    "title": "Le comptoir de Noël de Vic-sur-Seille",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "Office de Tourisme du Pays du Saulnois, BiT de Vic",
-    "city": "Vic-sur-Seille",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/11251731e54b0027f585.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6502445-le-comptoir-de-noel-de-vic-sur-seille",
-    "source": "alentoor",
-    "description": "Bienvenue au Comptoir de Noël !\n\nLa période de Noël est arrivée, et avec elle, le Comptoir de Noël ouvre ses portes pour vous accueillir dans une ambiance chaleureuse.\n\nÀ la recherche d'un cadeau qui capture l'essence même de notre belle région ? Ne cherchez pas plus loin ! En tant qu'office de tourisme dédié à la valorisation de notre région, nous sommes ravis de vous faire découvrir le Comptoir de Noël, une boutique d'inspirations locales et de trésors originaux.\n\nTrouvez des cadeaux authentiq",
-    "street": "place Philippe Leroy",
-    "postalCode": "57630",
-    "fetchedAt": "2026-11-26",
-    "serieUuid": "al-6502445",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/8b/45/8b45b4988d5d100d719617e04d9316bb880c8996ff7f97348ad2ac2915efc5f3-large.jpg"
-  },
-  {
-    "uuid": "al-6497589",
-    "title": "Noël à Lunéville",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-26",
-    "dateText": "",
-    "schedule": "",
-    "place": "centre ville Lunéville",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/0db26d0faf16dc12bfd5.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6497589-noel-a-luneville",
-    "source": "alentoor",
-    "description": "Retrouvez le programme des animations des fêtes de Saint Nicolas et Noël à Lunéville.\n\nType de public : Tout public\nAnimaux acceptés : Oui",
-    "street": "Place Léopold",
-    "postalCode": "54300",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/0c/e5/0ce5ea3706a13ef3cc63d717084b5d3e1bb57e5602f576d542baa4d790ac6524-large.jpg"
-  },
-  {
-    "uuid": "al-6512405",
-    "title": "Crèche de Noël géante",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "église sainte Jeanne d'Arc",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/19053255ab27f6b1fd73.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6512405-creche-de-noel-geante",
-    "source": "alentoor",
-    "description": "L’association des Amis de Sainte-Jeanne-d’Arc vous invite à admirer une crèche géante installée dans l’église pour célébrer la fin d’année. C’est une belle occasion de venir en famille, pendant les heures les plus claires de la journée, pour admirer également les superbes vitraux de l’église. Ces derniers, représentant 28 scènes sur une surface de 400 m2 , racontent la vie de Jeanne d’Arc comme un véritable livre d’images. Les membres de l’association seront ravis d’accueillir les visiteurs et,",
-    "street": "27b quai de Strasbourg",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/3f/b9/3fb93cee685721a7057cb6038f129721ee5dc60d880baa42ea90f272d6e111b9-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6493762",
-    "title": "Danse - Life is a party, and I’m the piñata - Rémi Richaud",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "de 19h30 à 20h30",
-    "place": "Ccam",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/1ce50106fb5279a7fa4f.jpg",
-    "url": "https://www.alentoor.fr/vandoeuvre-les-nancy/agenda/6493762-danse-life-is-a-party-and-i-m-the-pinata-remi-richaud",
-    "source": "alentoor",
-    "description": "DANSE / DYSTOPIE / NO FUTURE\n\nBlade Runner, Black Mirror, Le Meilleur des mondes et tous leurs cousins anxiogènes… Les scénaristes appellent ça de la science-fiction. Les doomers — ces gens convaincus que le monde est sur le point de s’effondrer — appellent ça un documentaire. Plutôt que d’en rajouter une couche, les deux danseurs de cette pièce s’emparent de ces ambiances dystopiques et oppressantes pour chercher autre chose : l’instant du rebond, le point de bascule, l’endroit précis où l’ango",
-    "street": "3 rue de Parme",
-    "postalCode": "54500",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c3/c8/c3c8243d02df68d13cb725eadf4b8d899c93aa74d40a9689a31b49af42afabf4-large.jpg"
-  },
-  {
-    "uuid": "al-6495786",
-    "title": "Le Noël du Chat Botté",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-20",
-    "dateText": "",
-    "schedule": "",
-    "place": "Halle de la ferme équestre du Ménil Saint-Michel",
-    "city": "Flavigny-sur-Moselle",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/2893040a9bd2a8ab43c1.jpg",
-    "url": "https://www.alentoor.fr/flavigny-sur-moselle/agenda/6495786-le-noel-du-chat-botte",
-    "source": "alentoor",
-    "description": "Nous sommes quelques jours avant Noël, dans le royaume de France. Le roi prépare les grandes festivités de Noël au château. Les villages sont décorés, les marchés s'animent, les enfants attendent les cadeaux. Mais cette année, quelque chose ne tourne pas rond.\nUne terrible menace plane sur le royaume : le mystérieux Ogre de l'Hiver, un personnage puissant et maléfique, a décidé de voler la magie de Noël. Son objectif : s'emparer de l'Étoile de Noël, un objet magique qui illumine le royaume et pe",
-    "street": "Halle de la ferme équestre du Ménil Saint-Michel",
-    "postalCode": "54630",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/3d/5c/3d5c2a256f84ac9c64087e028c5f8ee48a99ee838909c4d156d5efeb0f7f09c9-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "icn-1235",
-    "title": "DÉFILÉ DE SAINT-NICOLAS : « LÉGENDES ET CHIMÈRES » ET FEU D'ARTIFICE À HEILLECOURT",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "18:00",
-    "place": "Heillecourt, France",
-    "city": "",
-    "free": false,
-    "reservation": false,
-    "image": "https://www.ici-c-nancy.fr/images/icagenda/thumbs/themes/ic_medium_w300h300q100_saintnicolas-heillecourt.png",
-    "url": "https://www.ici-c-nancy.fr/agenda/1235-defile-de-saint-nicolas-legendes-et-chimeres-et-feu-dartifice-a-heillecourt/2026-12-10-18-00.html",
-    "source": "ici-c-nancy",
-    "addedAt": "2026-12-09",
-    "fallbackImage": "affiches-auto/icn-1235-2026-12-10-zajysg.svg",
-    "tags": [
-      "incontournable"
-    ]
+    "addedAt": "2026-12-10"
   },
   {
     "uuid": "erp-2025-11-20-wrapping-bonbon-laurence-jenkell",
@@ -3016,255 +967,6 @@ const EVENTS = [
     "autoPoster": true
   },
   {
-    "uuid": "lac-42351",
-    "title": "Son et Lumière Saint-Nicolas Nancy",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2027-01-03",
-    "dateText": "Du 20 novembre 2026 au 3 janvier 2027",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/c65700e47754f7874d62.jpg",
-    "url": "https://www.lorraineaucoeur.com/evt-42351/son-et-lumiere-saint-nicolas-nancy/meurthe-et-moselle-nancy/marche-de-noel-fetes-saint-nicolas-2026",
-    "source": "lorraineaucoeur",
-    "addedAt": "2026-12-07",
-    "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42351_min.png",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "fb-1542986690081689",
-    "title": "RAINBOW FESTIVAL NANCY 2026- OFFICIAL EVENT",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "10 déc. - 14 déc.",
-    "schedule": "",
-    "place": "Salle des fêtes de Gentilly",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1542986690081689.jpg",
-    "url": "https://www.facebook.com/events/1542986690081689/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-09-16"
-  },
-  {
-    "uuid": "fb-2431439337350181",
-    "title": "Kizomba Rainbow Festival Nancy 2026 Officiel",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "10 déc. - 14 déc.",
-    "schedule": "",
-    "place": "Salle de fêtes de Gentilly",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2431439337350181.jpg",
-    "url": "https://www.facebook.com/events/2431439337350181/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-09-16"
-  },
-  {
-    "uuid": "fb-4177656469198467",
-    "title": "Atelier crochet 🧶 L'Apéro du 10 décembre",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "10 déc. à 19:10",
-    "schedule": "19h10",
-    "place": "10 boulevard Tolstoi",
-    "city": "Tomblaine",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/4177656469198467.jpg",
-    "url": "https://www.facebook.com/events/4177656469198467/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "essey-repair-cafe-du-10-decembre",
-    "title": "Repair Café du 10 décembre",
-    "category": "conference",
-    "subcats": [
-      "Vie associative"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "17h à 20h",
-    "place": "Foyer Foch",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c537ac73e024e2fc9517.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/repair-cafe-du-10-decembre",
-    "source": "essey",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/repair_cafe_new_1.jpg?itok=WozypZi1"
-  },
-  {
-    "uuid": "lx-cinema",
-    "title": "CINEMA",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Salle Louis Pergaud",
-    "city": "Laxou",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d72d46a34c63064294eb.jpg",
-    "url": "https://www.laxou.fr/fr/agenda/cinema_-d.html",
-    "source": "laxou",
-    "addedAt": "2026-12-04",
-    "imageSource": "https://www.laxou.fr/globalflexit/images/img_base/agendas/10/1200_630_7_lx-noelernest-101226-page-0001.jpg"
-  },
-  {
-    "uuid": "lx-cine-seniors-6",
-    "title": "Ciné-seniors",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "Salle Louis Pergaud",
-    "city": "Laxou",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/6e65ffd99bcf89bcd299.jpg",
-    "url": "https://www.laxou.fr/fr/agenda/cine-seniors-6_-d.html",
-    "source": "laxou",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.laxou.fr/globalflexit/images/img_base/agendas/295/1200_630_7_cindec2026.jpg"
-  },
-  {
-    "uuid": "594af168-f24e-11f1-bac7-0bccf35d323e",
-    "title": "C'est pas moi j'ai rien fait",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Vendredi 11 décembre 2026",
-    "schedule": "de 18h30 à 19h15",
-    "place": "MJC Bazin",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/ad64a72b9e0d12d6a834.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=594af168-f24e-11f1-bac7-0bccf35d323e",
-    "altUrls": [
-      "https://nancy.curieux.net/agenda/evenement/c-est-pas-moi-j-ai-rien-fait-3"
-    ],
-    "addedAt": "2026-12-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/594af168-f24e-11f1-bac7-0bccf35d323e/0/ORIGINE_M_6b16c90e8360e.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "a4d796b2-ecd7-11f1-b1a4-8bcfd1160b26",
-    "title": "Isha & Limsa d'Aulnay + Sti + Bogdan",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Culture",
-      "Musiques actuelles",
-      "Rap"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Vendredi 11 décembre 2026",
-    "schedule": "de 20h30 à 23h30",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/5e57339b7489656c1184.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=a4d796b2-ecd7-11f1-b1a4-8bcfd1160b26",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-isha-limsa-daulnay-sti-bogdan/",
-      "https://nancy.curieux.net/agenda/evenement/isha-limsa-d-aulnay",
-      "https://lautrecanalnancy.fr/agenda/isha-limsa-d-aulnay-sti-bogdan",
-      "https://www.facebook.com/events/1636991177751901/"
-    ],
-    "addedAt": "2026-12-01",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a4d796b2-ecd7-11f1-b1a4-8bcfd1160b26/0/ORIGINE_M_6b0d9e6b593af.jpeg"
-  },
-  {
-    "uuid": "b9468806-d6b6-11f1-b408-d155943d4691",
-    "title": "Le cannabis thérapeutique",
-    "category": "conference",
-    "subcats": [
-      "Conférence - Rencontre"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Vendredi 11 décembre",
-    "schedule": "à 14h30",
-    "place": "Jardin botanique Jean-Marie Pelt",
-    "city": "Villers-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/15dcfca8a6a51f6107a3.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=b9468806-d6b6-11f1-b408-d155943d4691",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conference-le-cannabis-therapeutique/",
-      "https://www.alentoor.fr/villers-les-nancy/agenda/6491887-conference-le-cannabis-therapeutique"
-    ],
-    "addedAt": "2026-11-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b9468806-d6b6-11f1-b408-d155943d4691/0/1-1_M_6ae88023409e2.jpeg"
-  },
-  {
-    "uuid": "600d608c-d866-11f1-be05-0ba8ded0058b",
-    "title": "Les afterworks de la Ludo",
-    "category": "activite",
-    "subcats": [
-      "Activité - Animation"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Vendredi 11 décembre 2026",
-    "schedule": "à 18h30",
-    "place": "Ludothèque Saint-Nicolas",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b13b3e6b2578acbdf796.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=600d608c-d866-11f1-be05-0ba8ded0058b",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-les-afterworks-de-la-ludo/"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/600d608c-d866-11f1-be05-0ba8ded0058b/0/1-1_M_6aeb53574b232.jpeg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
     "uuid": "e9d2b6c6-bcd4-11f1-baed-6fbf5091284f",
     "title": "Atelier de sophrologie \"Promenade dans un jardin imaginaire\"",
     "category": "activite",
@@ -3282,1110 +984,10 @@ const EVENTS = [
     "image": "images/c/664183792e5814f267d6.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e9d2b6c6-bcd4-11f1-baed-6fbf5091284f",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-de-sophrologie-promenade-dans-un-jardin-imaginaire/"
+      "https://www.destination-nancy.com/fete-manifestation/atelier-de-sophrologie-promenade-dans-un-jardin-imaginaire/"
     ],
     "addedAt": "2026-10-02",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e9d2b6c6-bcd4-11f1-baed-6fbf5091284f/0/1-1_M_6abd128b2f21e.jpeg"
-  },
-  {
-    "uuid": "cx-l-etre-ange-robert",
-    "title": "L'être-Ange Robert",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Le vendredi 11 décembre 2026",
-    "schedule": "",
-    "place": "Théâtre La Voyageuse",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d3133ee56de58556cb89.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/l-etre-ange-robert",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-slam-de-poesie-letre-ange-robert/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Autres-spectacles/Lorraine/Meurthe-et-moselle/Nancy/2026/12/11/L-etre-ange-robert",
-      "https://www.lorraineaucoeur.com/evt-42415/theatre-slam-poesie-l-etre-ange-robert-a-nancy/meurthe-et-moselle-nancy/theatre"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b0fdf9b835c5-l-etre-ange-robert.jpg"
-  },
-  {
-    "uuid": "al-6530063",
-    "title": "Scène d'Humour Dinatoire - Clou's Up",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "de 20h à 23h30",
-    "place": "Kiosque de Jarville",
-    "city": "Jarville-la-Malgrange",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/5c31dac008c8240ab466.jpg",
-    "url": "https://www.alentoor.fr/jarville-la-malgrange/agenda/6530063-scene-d-humour-dinatoire-clou-s-up",
-    "source": "alentoor",
-    "description": "Depuis 2013, Le Clou's Up est la scène d'humour dinatoire de la métropole de Nancy. C'est une scène accessible d'humoristes du grand est. De l'animation sur et en dehors de la scène avec de la musique, une pause gourmande et un verre d'accueil compris.    \n\nUn mini marché des artisans est mis en place.\n\nDétails des tarifs et prévente en ligne.\n\nType de public : Public adulte\nAnimaux acceptés : Non",
-    "street": "15 rue du Maréchal Foch",
-    "postalCode": "54140",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/scene-dhumour-dinatoire-clous-up/"
-    ],
-    "addedAt": "2026-12-10",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020969/f85c18efdbf9b6ee-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "cx-rev-a-sons-1",
-    "title": "Rêv à sons",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Le vendredi 11 décembre 2026",
-    "schedule": "",
-    "place": "La MJC Bazin",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/a5ec622706ffc58a3a3e.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/rev-a-sons-1",
-    "source": "curieux-net",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b16b58e82e7b-rev-a-sons.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "cx-cours-d-oenologie-special-noel",
-    "title": "Cours d'œnologie spécial Noël",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "Le vendredi 11 décembre 2026",
-    "schedule": "",
-    "place": "Espace du Château",
-    "city": "Norroy-lès-Pont-À-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/dbaeaab405b9dd06c8f7.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/cours-d-oenologie-special-noel",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.alentoor.fr/norroy-les-pont-a-mousson/agenda/6510208-cours-d-nologie-special-noel"
-    ],
-    "addedAt": "2026-11-29",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6b0489c8edeb8-cours-d-oenologie-special-noel.jpg"
-  },
-  {
-    "uuid": "vdv-28403",
-    "title": "Récital de piano",
-    "category": "autre",
-    "subcats": [
-      "Famille"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Auditorium Nicole Clément",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/recital-piano/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-06",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29286",
-    "title": "Conférence sur les champignons",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "18h",
-    "place": "Château du Charmois",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/conference-sur-les-champignons/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-09-04",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29733",
-    "title": "Projection Opéra Platée",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Médiathèque",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/projection-opera-platee/",
-    "source": "vandoeuvre",
-    "altUrls": [
-      "https://www.alentoor.fr/pont-a-mousson/agenda/6455124-projection-platee-opera"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vln-518",
-    "title": "5e étage",
-    "category": "activite",
-    "subcats": [
-      "Culture",
-      "Théâtre contemporain"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-19",
-    "dateText": "Du 11 au 19 décembre 2026",
-    "schedule": "20h",
-    "place": "Caveau de la Roële",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/93979e431ae189d85134.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/5e-etage",
-    "source": "villers-les-nancy",
-    "altUrls": [
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Villers-les-nancy/2026/12/11/Cinquieme-etage"
-    ],
-    "addedAt": "2026-10-13",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/0123_THEATRE__c__Gallica_Bnf.jpeg"
-  },
-  {
-    "uuid": "vln-618",
-    "title": "Sécurité routière seniors : conduisez en toute sérénité à Villers-lès-Nancy !",
-    "category": "citoyennete",
-    "subcats": [
-      "Sénior"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-21",
-    "dateText": "Du 11 au 21 décembre 2026",
-    "schedule": "9h à 12h",
-    "place": "Résidence autonomie Paul Adam",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/24568a7a697b9b0d8f5d.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/securite-routiere-seniors-conduisez-en-toute-serenite-a-villers-les-nancy",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/Affiche_VILLERS.png"
-  },
-  {
-    "uuid": "vln-356",
-    "title": "Concours des maisons décorées de Noël",
-    "category": "activite",
-    "subcats": [
-      "Environnement"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "Jusqu'à 20h",
-    "place": "",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/095b877a819f3ac1c532.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/concours-des-maisons-decorees-de-noel",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-12-02",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/user_upload/Maisons_decorees_de_Noel__1_.jpg"
-  },
-  {
-    "uuid": "al-6528492",
-    "title": "Run & Beer - Brasserie Cheval",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "18h15",
-    "place": "L'Atelier - Espace Dedon",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/31ba729e59b204f6f079.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6528492-run-beer-brasserie-cheval",
-    "source": "alentoor",
-    "description": "RUN & BEER : C'EST REPARTI !\n\nTu te souviens de notre première session Run & Beer ?\nEh bien... on remet ça ! Version Noël cette fois ci ;)\n\nLe principe est toujours aussi simple:\n18h15 : Rendez-vous à la brasserie pour se retrouver et faire un petit briefing avant le départ.\n18h30 : C'est parti pour une petite sortie running aux alentours de la brasserie !\n\nAu programme:\nEnviron 8 km\nUne allure cible de 6'30/km environ\nOn transpire un peu mais on parle beaucoup\n\nDans ton sac pense à prendre :\nUn",
-    "street": "146 rue Pierre-Aimé Bouge",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/d0/a3/d0a31889d83ed40456f6d695d053c3b4b4285acf23de72c3343128e331c5e34b-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6534659",
-    "title": "Marché gourmand et feu d'artifice",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "de 18h à 21h30",
-    "place": "",
-    "city": "Liverdun",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/2d97438f3482c8ff4dfd.jpg",
-    "url": "https://www.alentoor.fr/liverdun/agenda/6534659-marche-gourmand-et-feu-d-artifice",
-    "source": "alentoor",
-    "description": "Dans une ambiance de fêtes, venez découvrir de bons produits locaux pour préparer vos repas de fin d’année. Les producteurs présents sont tous fabricants ou éleveurs dans les environs de Liverdun et proposent des gammes originales ou traditionnelles pour cuisiner selon vos envies. Laissez-vous guider par votre curiosité et votre gourmandise pour vous restaurer sur place.\nLa Halle Lerebourg se transforme en marché gourmand nocturne de fêtes, venez nous rejoindre ! La soirée se terminera en beauté",
-    "street": "",
-    "postalCode": "54460",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/e3/dc/e3dc90e7f3c43ec375b5d1daed5e9d284ffdc441a9c4f9f5f30c41ec28782ea1-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6459989",
-    "title": "Concert de Noël – Chœurs et Harmonie",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "20h15",
-    "place": "Eglise Saint Sébastien",
-    "city": "Dieulouard",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/1b50b40cd36e199bd093.jpg",
-    "url": "https://www.alentoor.fr/dieulouard/agenda/6459989-concert-de-noel-ch-urs-et-harmonie",
-    "source": "alentoor",
-    "description": "40 musiciens de la Société Musicale de Pagny partageront la scène avec quatre chorales venues de Toul, Pagny-sur-Moselle, Dieulouard et Pont-à-Mousson : Chantemai, Les Amis du Chant, Mussi-Chœur et Pagnyphonie.\n\nQuatre dates, quatre lieux, pour vous transporter au cœur de l'ambiance de Noël\n\nType de public : Tout public",
-    "street": "Rue Saint Laurent",
-    "postalCode": "54380",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-11-05",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/3e/91/3e919b94826e8749c310b2dd5c09d14455834acff5765702dd48d1becbcc9df9-large.jpg"
-  },
-  {
-    "uuid": "al-6534661",
-    "title": "Zumba noël party",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "Gymnase la Barollière",
-    "city": "Lunéville",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/3c67987c05dcf4317237.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6534661-zumba-noel-party",
-    "source": "alentoor",
-    "description": "Par les Zumbettes by Anne-So.\nDès 18h marché de Noël (accessible jusqu’à 22h), démonstration de l’école de danse Klein et stand photo du Père Noël.\nDe 20h à 22h zumba party avec Aude et Yannick de Lun’Anym en chanson (à partir de 20h45). Restauration tout au long de la soirée.\nEntrée adultes avec zumba : 10€\nEntrée enfants avec zumba : 5€\nUne partie des fonds sera reversée à l’association Leucémie Espoir 57\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "6 rue de la Barollière",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/90/a0/90a06004ac304244df843216650cf8638a5bd77bfcc371b36d588257d66fa6d4-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6485765",
-    "title": "Soirée Cabaret Conte par l’atelier Contes en chantier",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "20h30",
-    "place": "mjc Etoile",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/365affd6ff0efb94289b.jpg",
-    "url": "https://www.alentoor.fr/vandoeuvre-les-nancy/agenda/6485765-soiree-cabaret-conte-par-l-atelier-contes-en-chantier",
-    "source": "alentoor",
-    "description": "Une soirée à la lueur des histoires…\nPoussez la porte de la MJC étoile, et prenez place autour d’une table, parmi quelques douceurs. Allumez une bougie…\nUn conteur s’approche et vous entraîne au cœur d’une histoire. Quand les derniers mots s’envolent, la flamme est soufflée … mais rien n’empêche de la rallumer pour un autre conte.",
-    "street": "12 rue d'Amsterdam",
-    "postalCode": "54500",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/d1/61/d1612b18f74a47fcce70dd8c4912312de23fa43f95b43671dc0f9f09fc9c75ac-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6534673",
-    "title": "Atelier dessous de verre en marqueterie bois, près de Nancy",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2027-02-13",
-    "dateText": "Du 11 décembre 2026 au 13 février 2027",
-    "schedule": "",
-    "place": "17 route nationale 57",
-    "city": "Bainville-aux-Miroirs",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/3ddcaaf2db1ef43dc248.jpg",
-    "url": "https://www.alentoor.fr/bainville-aux-miroirs/agenda/6534673-atelier-dessous-de-verre-en-marqueterie-bois-pres-de-nancy",
-    "source": "alentoor",
-    "description": "Découvrez la marqueterie de bois et initiez-vous à un savoir-faire artisanal le temps d'un atelier de 4 heures, près de Nancy.**\n\nAu cours de cet atelier, vous découvrirez les principes de la marqueterie et apprendrez à jouer avec les nuances, les veinages et les couleurs naturelles des différentes essences de bois.\nGuidé(e) pas à pas, vous réaliserez votre propre composition en assemblant de fines pièces de bois pour créer deux dessous de verre uniques.\n\nDe la découverte des matériaux aux geste",
-    "street": "17 route nationale 57",
-    "postalCode": "54290",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/1f/3d/1f3dd80a305eb3dec9e8dd9b3331d2ed952e451c61c7a2d241410964f408ae7b-large.jpg"
-  },
-  {
-    "uuid": "al-6514961",
-    "title": "Noël Malin - Marché de Noël de la seconde main",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "Espace Dedon - l'Atelier",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c99833dbbc9d090cb2fc.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6514961-noel-malin-marche-de-noel-de-la-seconde-main",
-    "source": "alentoor",
-    "description": "La Communauté de communes Terres Touloises, le Conseil départemental 54 et les partenaires de l'économie circulaire coorganisent Noël Malin, un marché de la seconde main et de la réparation qui compte une vingtaine d'exposants.\n\nVenez retrouver des professionnels engagés dans le réemploi des objets ; qui sont contrôlés, nettoyés et vendus à prix abordables. L'École de la 2ème chance réalise les paquets cadeaux.\n\nUne belle occasion de :\n- s'équiper et de se faire plaisir à prix raisonnable,\n- tro",
-    "street": "146 rue Pierre-Aimé Bouge",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "serieUuid": "al-6514961",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/fa/40/fa40cd2dbb774ac7a1ce0368f592bceb20bb9b95b3c36524325acbddab4a42ab-large.jpg"
-  },
-  {
-    "uuid": "al-6514961-j2",
-    "title": "Noël Malin - Marché de Noël de la seconde main",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "Espace Dedon - l'Atelier",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c99833dbbc9d090cb2fc.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6514961-noel-malin-marche-de-noel-de-la-seconde-main",
-    "source": "alentoor",
-    "description": "La Communauté de communes Terres Touloises, le Conseil départemental 54 et les partenaires de l'économie circulaire coorganisent Noël Malin, un marché de la seconde main et de la réparation qui compte une vingtaine d'exposants.\n\nVenez retrouver des professionnels engagés dans le réemploi des objets ; qui sont contrôlés, nettoyés et vendus à prix abordables. L'École de la 2ème chance réalise les paquets cadeaux.\n\nUne belle occasion de :\n- s'équiper et de se faire plaisir à prix raisonnable,\n- tro",
-    "street": "146 rue Pierre-Aimé Bouge",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "serieUuid": "al-6514961",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/fa/40/fa40cd2dbb774ac7a1ce0368f592bceb20bb9b95b3c36524325acbddab4a42ab-large.jpg"
-  },
-  {
-    "uuid": "al-6510168",
-    "title": "Spectacle \"Cendrillon\" - Théâtre du Héron",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-19",
-    "dateText": "Du 11 au 19 décembre 2026",
-    "schedule": "",
-    "place": "Théâtre du Héron",
-    "city": "Domèvre-en-Haye",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/878f8ef4fcb9817dea6a.jpg",
-    "url": "https://www.alentoor.fr/domevre-en-haye/agenda/6510168-spectacle-cendrillon-theatre-du-heron",
-    "source": "alentoor",
-    "description": "Du conte de Charles Perrault, Joël Pommerat a gardé le motif : une jeune orpheline, une méchante belle-mère, deux affreuses belles-soeurs, un roi, un prince, une fée et un bal fastueux. Mais l'intelligence de ce texte repose sur la capacité de son auteur à utiliser une trame connue de tous pour nous raconter une toute autre histoire.\n\nLa pièce parle d'amour, certes, mais pas celui qu'un prince charmant offrirait au premier coup d'oeil.\n\nL'amour dont il est question ici est celui qui unit une mèr",
-    "street": "2 place de l'Église",
-    "postalCode": "54385",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c4/b1/c4b137be0375d9923715ead4808658faa85cb11764383e48f6b79e8cef5e0449-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6231415",
-    "title": "Théâtre – le Père Noël est une Ordure",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "Espace saint Laurent",
-    "city": "Pont-à-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/added506b0607d332c11.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6231415-theatre-le-pere-noel-est-une-ordure",
-    "source": "alentoor",
-    "description": "SAISON EN PARALLÈLE – Le Père Noël est une Ordure\n\nMise en scène par Dragana SMILJANIC\n\nLa veille de Noël, quelques bénévoles de Détresse Amitié s'acharnent à tendre la main et briser le mur du silence. Leurs efforts prennent tout leur sens : les détresses affluent et les destins se croisent dans une nuit à la fois chaotique et profondément humaine.\n\nPierre tente un plan de séduction... mais la présence envahissante de Zézette et Félix pourrait tout compromettre. Thérèse lutte pour avouer son am",
-    "street": "25 rue Philippe de Gueldre",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-09-24",
-    "imageSource": "https://www.alentoor.fr/assets/img/event/default/exposition-medium.jpg"
-  },
-  {
-    "uuid": "al-6455145",
-    "title": "Concert de Noël",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "20h30",
-    "place": "Musée Départemental Georges de la Tour",
-    "city": "Vic-sur-Seille",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/f7a56cf7e220bbb7c23c.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6455145-concert-de-noel",
-    "source": "alentoor",
-    "description": "Venez écouter les plus beaux airs de Noëls, interprétés par Christophe Durant au clavier, Mathieu Reinert à la trompette et la soprano Mary Lee Jacquier. Une belle soirée qui s'achèvera par la dégustation d'un jus de pomme aux épices de Noël.\n\n10€ par adulte , 7€ par enfant, gratuit -12 ans\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "Place Jeanne d'Arc",
-    "postalCode": "57630",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/3c/a6/3ca611e73e446203ca510fa57daeecc3f366308db4510c760a9dd04cebdaff23-large.jpg"
-  },
-  {
-    "uuid": "al-6500337",
-    "title": "Le roi du Game",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-15",
-    "dateText": "Du 11 au 15 décembre 2026",
-    "schedule": "",
-    "place": "2 rue Poincaré",
-    "city": "Château-Salins",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/2695e44193b0cffbd36b.jpg",
-    "url": "https://www.alentoor.fr/chateau-salins/agenda/6500337-le-roi-du-game",
-    "source": "alentoor",
-    "description": "Alexandre est prêt à tout pour renouer avec sa fille. Quitte à infiltrer une équipe de bras cassés dans un univers de jeu médiéval-fantastique. Cette quête improbable pourrait bien le ramener à ses propres rêves oubliés...\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "2 rue Poincaré",
-    "postalCode": "57170",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/d8/15/d8159ce2a53da95af95c87629fe3b2f428b38ec365f3147007d40d6246dc3c43-large.jpg"
-  },
-  {
-    "uuid": "al-6520479",
-    "title": "Marché de Noël de Domgermain",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "18h",
-    "place": "Salle des fêtes",
-    "city": "Domgermain",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/5041f6d45d13c4851a87.jpg",
-    "url": "https://www.alentoor.fr/domgermain/agenda/6520479-marche-de-noel-de-domgermain",
-    "source": "alentoor",
-    "description": "L'APE CHODOM vous convie à son deuxième marché de Noël !\n\nL'ouverture du Marché sera assurée par la Chorale de Noël des enfants du RPI de Domgermain/Choloy-Ménillot.\n\nVous pourrez par la suite découvrir les stands des différents artisans présents, participer à la tombola de l'APE autour d'une crêpe et d'une boisson chaude pour plus de convivialité !\n\nSi vous êtes sages, vous pourrez peut-être croiser le Père Noël !\n\nLes bénéfices de ce marché (buvette, petite restauration et tombola) permettront",
-    "street": "Place du city stade",
-    "postalCode": "54119",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/8a/20/8a2019ebfb0838461c8476ba7d7201514d23871317ca6711c23e26b9136b87b7-large.jpg"
-  },
-  {
-    "uuid": "icn-1276",
-    "title": "DÉFILÉ DE LA SAINT-NICOLAS ET FEU D'ARTIFICE À FLÉVILLE-DEVANT-NANCY",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "18:00",
-    "place": "Fléville-devant-Nancy, France",
-    "city": "",
-    "free": false,
-    "reservation": false,
-    "image": "https://www.ici-c-nancy.fr/images/icagenda/thumbs/themes/ic_medium_w300h300q100_fleville-saintnicolas.jpg",
-    "url": "https://www.ici-c-nancy.fr/agenda/1276-defile-de-la-saint-nicolas-a-fleville-devant-nancy/2026-12-11-18-00.html",
-    "source": "ici-c-nancy",
-    "addedAt": "2026-12-10",
-    "fallbackImage": "affiches-auto/icn-1276-2026-12-11-i0o2tg.svg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "icn-1288",
-    "title": "ASNL-CLERMONT",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "20:00",
-    "place": "Stade Marcel Picot",
-    "city": "Tomblaine",
-    "free": false,
-    "reservation": false,
-    "image": "https://www.ici-c-nancy.fr/images/icagenda/thumbs/themes/ic_medium_w300h300q100_asnl-clermont.jpg",
-    "url": "https://www.ici-c-nancy.fr/agenda/1288-asnl-clermont/2026-12-11-20-00.html",
-    "source": "ici-c-nancy",
-    "addedAt": "2026-12-10",
-    "fallbackImage": "affiches-auto/icn-1288-2026-12-11-hfotc3.svg"
-  },
-  {
-    "uuid": "lac-42373",
-    "title": "Arts au Féminin à Houdemont",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-13",
-    "dateText": "Du 11 au 13 décembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Houdemont",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/941e36dc275bfd77a166.jpg",
-    "url": "https://www.lorraineaucoeur.com/evt-42373/arts-au-feminin-a-houdemont/meurthe-et-moselle-houdemont/exposition",
-    "source": "lorraineaucoeur",
-    "addedAt": "2026-11-24",
-    "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42373_min.jpg"
-  },
-  {
-    "uuid": "lcn-marche-bio-et-local-29",
-    "title": "Marché bio et local",
-    "category": "activite",
-    "subcats": [
-      "Rendez-vous",
-      "Halle ouverte"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/6d4468ddb3f62b80b6e7.jpg",
-    "url": "https://lautrecanalnancy.fr/agenda/marche-bio-et-local-29",
-    "source": "autre-canal",
-    "addedAt": "2026-10-31",
-    "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/20251020_valentine_laurent_-_marche_bio_clautre_canal_web9.jpg?itok=FfuhOcZ3"
-  },
-  {
-    "uuid": "fb-2680201652438804",
-    "title": "Vendredi découverte Cidrerie Reillon",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "11 déc. à 20:00",
-    "schedule": "20h",
-    "place": "21 avenue du Général Leclerc",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-auto/fb-2680201652438804-2026-12-11-d5i1ql.svg",
-    "url": "https://www.facebook.com/events/2680201652438804/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "autoPoster": true,
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-986785043923331",
-    "title": "CHRISTMAS PARTY 🎅🏻",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "11 déc. à 17:00",
-    "schedule": "17h",
-    "place": "10 bis rue du capitaine caillon",
-    "city": "Neuves-Maisons",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/986785043923331.jpg",
-    "url": "https://www.facebook.com/events/986785043923331/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1392944152453272",
-    "title": "Soirée Choucroute",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "11 déc. à 19:00",
-    "schedule": "19h",
-    "place": "Centre d’affaire – ZI Clairs Chênes",
-    "city": "Chavigny",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1392944152453272.jpg",
-    "url": "https://www.facebook.com/events/1392944152453272/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1792049115410311",
-    "title": "Le Clou's Up, Saison 14, spécial \"St Nicolas ou Père Noël, c'est qui le patron ?\"",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "11 déc. à 19:30",
-    "schedule": "19h30",
-    "place": "Le Kiosque",
-    "city": "Jarville-la-Malgrange",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1792049115410311.jpg",
-    "url": "https://www.facebook.com/events/1792049115410311/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "5995dd28-8448-11f1-a83c-2f7589ee22e0",
-    "title": "Aime-moi... Si tu peux !",
-    "category": "spectacle",
-    "subcats": [
-      "Humour",
-      "Spectacle - Humour"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 20h30 à 21h45",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/c818e19794496ff9fa0e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5995dd28-8448-11f1-a83c-2f7589ee22e0",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/comedie-aime-moi-si-tu-peux/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Humour/Lorraine/Meurthe-et-moselle/Nancy/2026/12/12/Aime-moi-si-tu-peux"
-    ],
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5995dd28-8448-11f1-a83c-2f7589ee22e0/0/ORIGINE_M_6a5e325a2da27.jpeg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "c1d3a6d4-ecd7-11f1-bc99-49473e7b52cf",
-    "title": "Benighted + Necroscum",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Culture",
-      "Musiques actuelles",
-      "Metal"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 20h30 à 23h30",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/1bc07431b0818637c17b.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=c1d3a6d4-ecd7-11f1-bc99-49473e7b52cf",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-benighted-necroscum/",
-      "https://lautrecanalnancy.fr/agenda/benighted-necroscum"
-    ],
-    "addedAt": "2026-12-01",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/c1d3a6d4-ecd7-11f1-bc99-49473e7b52cf/0/ORIGINE_M_6b0d9e9bf042b.jpeg"
-  },
-  {
-    "uuid": "a5b1d248-d867-11f1-92bb-a34cd0791758",
-    "title": "Fresque de l'alimentation",
-    "category": "activite",
-    "subcats": [
-      "Activité - Animation"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "à 14h",
-    "place": "Médiathèque Haut-du-Lièvre",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/e4b7f4e7bbb74c2a122a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=a5b1d248-d867-11f1-92bb-a34cd0791758",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-fresque-de-lalimentation/"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a5b1d248-d867-11f1-92bb-a34cd0791758/0/1-1_M_6aeb58641fc31.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "a6d604aa-a2bb-11f1-8e7a-f9c4fd3240e8",
-    "title": "LA GRANDE SOIRÉE 80’s 90’s 2000",
-    "category": "activite",
-    "subcats": [
-      "Danse"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 18h à 23h59",
-    "place": "Parc Expo Nancy",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/460cfd1a3a8898377087.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=a6d604aa-a2bb-11f1-8e7a-f9c4fd3240e8",
-    "addedAt": "2026-08-29",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a6d604aa-a2bb-11f1-8e7a-f9c4fd3240e8/0/ORIGINE_M_6a9148b2bd600.jpeg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "3c61cf0c-d86a-11f1-893e-931952e7307e",
-    "title": "Madame Guitare",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "à 11h",
-    "place": "Ludothèque Saint-Nicolas",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b8d96032b6f92b6805cf.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c61cf0c-d86a-11f1-893e-931952e7307e",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/atelier-musical-madame-guitare/"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c61cf0c-d86a-11f1-893e-931952e7307e/0/1-1_M_6aeb596ca520d.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "208840d4-d867-11f1-8c2c-733288b531ec",
-    "title": "Place à Wilfried et Marie Fort",
-    "category": "conference",
-    "subcats": [
-      "Activité - Animation"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 15h à 17h",
-    "place": "Ludothèque Saint-Nicolas",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/107c41f59a3a1db889e1.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=208840d4-d867-11f1-8c2c-733288b531ec",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conference-place-a-wilfried-et-marie-fort/"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/208840d4-d867-11f1-8c2c-733288b531ec/0/1-1_M_6aeb54290b472.jpeg"
-  },
-  {
-    "uuid": "7777b50e-f24e-11f1-9bd5-9ff804626434",
-    "title": "Rêv à sons",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle",
-      "Jeune public"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "à 11h et 15h",
-    "place": "MJC Bazin",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/8032b15fea47b95bb349.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=7777b50e-f24e-11f1-9bd5-9ff804626434",
-    "altUrls": [
-      "https://nancy.curieux.net/agenda/evenement/rev-a-sons"
-    ],
-    "addedAt": "2026-12-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/7777b50e-f24e-11f1-9bd5-9ff804626434/0/ORIGINE_M_6b16c94124592.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "bc29cf30-e1d6-11f1-9f18-5542adfab5d5",
-    "title": "Saint Nicolas dans les quartiers : Boudonville",
-    "category": "activite",
-    "subcats": [
-      "Animation"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 11h30 à 22h",
-    "place": "",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/82788d0ac0addc197502.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=bc29cf30-e1d6-11f1-9f18-5542adfab5d5",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-saint-nicolas-dans-les-quartiers-boudonville/"
-    ],
-    "addedAt": "2026-11-17",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/bc29cf30-e1d6-11f1-9f18-5542adfab5d5/0/ORIGINE_M_6afb288b954bb.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "0170d85e-be37-11f1-840b-e137e7291be1",
-    "title": "Saint Nicolas dans les quartiers : Centre-ville/Charles III",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle",
-      "Jeune public"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 15h à 17h",
-    "place": "",
-    "city": "",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/adf9a72fae73e70a5bf3.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0170d85e-be37-11f1-840b-e137e7291be1",
-    "addedAt": "2026-10-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0170d85e-be37-11f1-840b-e137e7291be1/0/ORIGINE_M_6abf641044513.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "498cc5e2-c159-11f1-bbc7-e94e1fc3dd84",
-    "title": "Saint Nicolas dans les quartiers : Mon Désert",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "de 15h à 17h",
-    "place": "",
-    "city": "",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/4268925c3dabc0c00a9a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=498cc5e2-c159-11f1-bbc7-e94e1fc3dd84",
-    "addedAt": "2026-10-07",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/498cc5e2-c159-11f1-bbc7-e94e1fc3dd84/0/1-1_M_6ac4b3200db37.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "439fe908-a0e4-11ef-a241-bb63b0998306",
-    "title": "Saint-Nicolas sur l'eau",
-    "category": "spectacle",
-    "subcats": [
-      "Evénement"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Samedi 12 décembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/fde07a661dbf3c5a9d84.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=439fe908-a0e4-11ef-a241-bb63b0998306",
-    "addedAt": "2026-11-14",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/439fe908-a0e4-11ef-a241-bb63b0998306/0/ORIGINE_M_67333566c9c62.jpeg"
-  },
-  {
-    "uuid": "063cb09e-8447-11f1-994b-c5e5135ab172",
-    "title": "Atelier mensuel avec Anne Barbot",
-    "category": "activite",
-    "subcats": [
-      "Théâtre",
-      "Atelier / jeux"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 13h à 19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/463a7e0df2772badd9f9.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=063cb09e-8447-11f1-994b-c5e5135ab172",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-anne-barbot/"
-    ],
-    "serieUuid": "063cb09e-8447-11f1-994b-c5e5135ab172",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/063cb09e-8447-11f1-994b-c5e5135ab172/0/ORIGINE_M_6a5e3020cb8e4.jpeg"
-  },
-  {
-    "uuid": "063cb09e-8447-11f1-994b-c5e5135ab172-j2",
-    "title": "Atelier mensuel avec Anne Barbot",
-    "category": "activite",
-    "subcats": [
-      "Théâtre",
-      "Atelier / jeux"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "de 13h à 19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/463a7e0df2772badd9f9.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=063cb09e-8447-11f1-994b-c5e5135ab172",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-anne-barbot/"
-    ],
-    "serieUuid": "063cb09e-8447-11f1-994b-c5e5135ab172",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/063cb09e-8447-11f1-994b-c5e5135ab172/0/ORIGINE_M_6a5e3020cb8e4.jpeg"
-  },
-  {
-    "uuid": "fb-1787552769124862",
-    "title": "MAGAZINZIN 2026",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Art",
-      "Brocante / marché",
-      "Evénement"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "115 rue Gabriel Mouilleron",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/fb/1787552769124862.jpg",
-    "url": "https://www.facebook.com/events/1787552769124862/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=1b5264e8-ef08-11f1-b791-93f0f59d6ab3",
-      "https://www.destination-nancy.com/fete-manifestation/festival-magazinzin/"
-    ],
-    "serieUuid": "fb-1787552769124862",
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1787552769124862-j2",
-    "title": "MAGAZINZIN 2026",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Art",
-      "Brocante / marché",
-      "Evénement"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "115 rue Gabriel Mouilleron",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/fb/1787552769124862.jpg",
-    "url": "https://www.facebook.com/events/1787552769124862/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=1b5264e8-ef08-11f1-b791-93f0f59d6ab3",
-      "https://www.destination-nancy.com/fete-manifestation/festival-magazinzin/"
-    ],
-    "serieUuid": "fb-1787552769124862",
-    "addedAt": "2026-12-10"
   },
   {
     "uuid": "369d4f82-eeff-11f1-9ea3-b38090926556",
@@ -4400,14 +1002,14 @@ const EVENTS = [
     "endDate": "2026-12-20",
     "dateText": "Weekends des 12, 13 et 20, 21 décembre 2026",
     "schedule": "de 14h à 23h",
-    "place": "",
+    "place": "Nancy, France",
     "city": "Nancy",
     "free": true,
     "reservation": false,
     "image": "images/c/88cfb2e75ce1e8408a5b.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=369d4f82-eeff-11f1-9ea3-b38090926556",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/marche-lart-et-la-maniere-2/"
+      "https://www.ici-c-nancy.fr/agenda/1289-lart-et-la-maniere-deux-week-ends-de-creation-et-de-convivialite-a-la-mjc-des-3-maisons/2026-12-19-23-08.html"
     ],
     "addedAt": "2026-12-04",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/369d4f82-eeff-11f1-9ea3-b38090926556/0/ORIGINE_M_6b113c3ad747c.jpeg"
@@ -4437,1161 +1039,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c8f8a68-dd11-11f1-a043-0d5dacd6ba8a/0/1-1_M_6b0ee8a1be223.jpeg"
   },
   {
-    "uuid": "dn-27374",
-    "title": "Spectacle, représentation - Saint Nicolas au Club Saint Nicolas",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/5bd7033318412a64b728.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-saint-nicolas-au-club-saint-nicolas/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-17",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020519/0a82f1f5c7863ec0-800x520.webp",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6476324",
-    "title": "Festival - Saint-Nicolas à Ludres",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 17h à 20h",
-    "place": "Place Ferri de Ludre",
-    "city": "Ludres",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b17a17f085d46402d58d.jpg",
-    "url": "https://www.alentoor.fr/ludres/agenda/6476324-festival-saint-nicolas-a-ludres",
-    "source": "alentoor",
-    "description": "Ludres renoue avec la magie de la Saint-Nicolas.\n\nType de public : Tout public",
-    "street": "Place Ferri de Ludre",
-    "postalCode": "54710",
-    "fetchedAt": "2026-11-26",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/festival-saint-nicolas-a-ludres/"
-    ],
-    "addedAt": "2026-11-26",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020715/f302280c5357c718-800x520.webp",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "dn-28446",
-    "title": "Portes ouvertes - Journées de Noël - Minalys",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "1, avenue du Marechal Juin",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d587a400481b8ca974a8.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/portes-ouvertes-journees-de-noel-minalys/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020840/f54fc90550e6e948-800x520.webp"
-  },
-  {
-    "uuid": "dn-28548",
-    "title": "Concert - Noëls à la bougie",
-    "category": "musique-classique",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/8c58ed7d47f3ce6f0aa4.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/concert-noels-a-la-bougie/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-21",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020868/6999c7362ec8d6cd-800x520.webp"
-  },
-  {
-    "uuid": "fb-1046260275130366",
-    "title": "Amelie McCandless (folk) - concert en appart / Saint-Max (54)",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. à 20:00",
-    "schedule": "20h",
-    "place": "Saint-Max",
-    "city": "Saint-Max",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1046260275130366.jpg",
-    "url": "https://www.facebook.com/events/1046260275130366/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-concert-folk-dans-un-salon-a-saint-max/",
-      "https://www.alentoor.fr/saint-max/agenda/6530060-concert-concert-folk-dans-un-salon-a-saint-max"
-    ],
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "fb-1658479192390307",
-    "title": "couscous d'automne (sur inscription)",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. à 19:00",
-    "schedule": "19h",
-    "place": "Salle Michel Dinet",
-    "city": "Malzéville",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1658479192390307.jpg",
-    "url": "https://www.facebook.com/events/1658479192390307/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/soiree-festive-couscous-dautomne-de-la-grande-epicerie-generale/",
-      "https://www.alentoor.fr/malzeville/agenda/6530617-soiree-festive-couscous-d-automne-de-la-grande-epicerie-generale"
-    ],
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "al-6534640",
-    "title": "Contes et histoires – Noël au château",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2027-01-03",
-    "dateText": "Du 12 décembre 2026 au 3 janvier 2027",
-    "schedule": "",
-    "place": "4 place du château",
-    "city": "Haroué",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/e0a392e4fc71fd409387.jpg",
-    "url": "https://www.alentoor.fr/haroue/agenda/6534640-contes-et-histoires-noel-au-chateau",
-    "source": "alentoor",
-    "description": "Que d'occasions de se retrouver au Château de Haroué pour fêter Noël en famille ou entre amis ! Au programme : contes musicaux, chorale et spectacles pour petits et grands, pour partager des moments de magie et de convivialité au cœur des fêtes de fin d'année.\nRéservation obligatoire (Les enfants doivent être accompagnés : 2 enfants par adulte gratuit)\n\n- Nico et Jean-No, la véritable histoire du Père Noël (à partir de 3 ans)\nUn conte musical plein de magie ! Un certain Nicolas est allé au pôle",
-    "street": "4 place du château",
-    "postalCode": "54740",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-contes-de-noel/"
-    ],
-    "addedAt": "2026-12-10",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020746/795b0479362f465b-800x520.webp",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "cx-le-marche-de-noel-du-bbc",
-    "title": "🎄🎁 Le Marché de Noël du BBC 🎁🎄",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "Le samedi 12 décembre 2026",
-    "schedule": "",
-    "place": "BBC, Bière, Bordel & Copains",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/9d0e69bfca7795568d2e.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/le-marche-de-noel-du-bbc",
-    "source": "curieux-net",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b1188bb84376-le-marche-de-noel-du-bbc.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "cx-atelier-a-la-carte-codage-robotique-ou-python-8-17-ans-nancy",
-    "title": "Atelier à la carte : codage, robotique ou Python, 8-17 ans, Nancy",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2027-01-16",
-    "dateText": "Du samedi 12 décembre 2026 au samedi 16 janvier 2027",
-    "schedule": "",
-    "place": "Les codeurs en herbe",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/29338a6de610f4840843.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/atelier-a-la-carte-codage-robotique-ou-python-8-17-ans-nancy",
-    "source": "curieux-net",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b17c1018f00e-atelier-a-la-carte-codage-robotique-ou-python-8-17-ans-nancy.jpg"
-  },
-  {
-    "uuid": "cx-atelier-tabouret-en-marqueterie-bois-contemporaine-pres-de-nancy-7-heures",
-    "title": "Atelier tabouret en marqueterie bois contemporaine près de Nancy – 7 heures",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2027-12-31",
-    "dateText": "Du samedi 12 décembre 2026 au vendredi 31 décembre 2027",
-    "schedule": "",
-    "place": "Bai",
-    "city": "Bainville-aux-Miroirs",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/dacec401f617c6ed10bb.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/atelier-tabouret-en-marqueterie-bois-contemporaine-pres-de-nancy-7-heures",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.alentoor.fr/bainville-aux-miroirs/agenda/6534657-atelier-tabouret-en-marqueterie-bois-pres-de-nancy"
-    ],
-    "addedAt": "2026-11-29",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6b0417a72e384-atelier-tabouret-en-marqueterie-bois-contemporaine-pres-de-nancy-7-heures.jpg"
-  },
-  {
-    "uuid": "vdv-18481",
-    "title": "Masterclass de piano",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "Auditorium Nicole Clément",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/a5bddc3e7c369f307be9.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/masterclass-piano/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-06",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/03/Ludovic-Tezier.jpg"
-  },
-  {
-    "uuid": "vdv-24215",
-    "title": "Atelier des lutins",
-    "category": "jeune-public",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "De 14h à 17h",
-    "place": "Médiathèque",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/atelier-des-lutins/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-05",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "vdv-28969",
-    "title": "Conférence sur les chevaliers",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "15h",
-    "place": "Médiathèque",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/conference-sur-les-chevaliers/",
-    "source": "vandoeuvre",
-    "altUrls": [
-      "https://www.vandoeuvre.fr/evenement/conference-sur-les-chevaliers-2/"
-    ],
-    "addedAt": "2026-07-14",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29371",
-    "title": "Ateliers philo",
-    "category": "autre",
-    "subcats": [
-      "Famille"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "De 10h30 à 11h30",
-    "place": "Médiathèque",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/ateliers-philo-5/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-09-15",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29396",
-    "title": "Atelier numérique : Risques et arnaques numériques",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "De 10h30 à 12h",
-    "place": "Médiathèque",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/atelier-numerique-risques-et-arnaques-numeriques/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-09-18",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29917",
-    "title": "Conférence “La flore des Pyrénées centrales”",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "14h30",
-    "place": "Ferme du Charmois",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/conference-la-flore-des-pyrenees-centrales/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-12-01",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vln-291",
-    "title": "Bal Folk - Lune à Tics invite le Free Folk Quartet",
-    "category": "activite",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "20h30",
-    "place": "Centre culturel Les Ecraignes",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/3395f93a4951447f3d96.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/bal-folk-lune-a-tics-invite-le-free-folk-quartet",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-10-13",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/261212_BAL_FOLK.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6532590",
-    "title": "Mjc - Spectacle Théatre d'impro",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Centre culturel Vauban",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/4ed0199759a1bed66d3c.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6532590-mjc-spectacle-theatre-d-impro",
-    "source": "alentoor",
-    "description": "Il suffit d'un mot, d'un thème, d'un regaqrd échangé sur scène pour que le temps s'arrête et que l'imaginaireprenne le pouvoir.\n\nLe temps d'une soirée, laissez-vous portez par la magie de l'instant présent. Nos comédiens tissent pour vous des univers singuliers, entre éclats de rire et moments suspendus, portés par le vertige du direct. Une parenthèse créative où tout est possible, parce que rien n'est écrit d'avance.\n\nVenez partager avec nous ce grand saut dans l'inconnu !\n\nType de public : Tou",
-    "street": "3 rue des Anciens Combattants d'Afrique du Nord",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/df/49/df49df02f4c77b8b8731da30e9838d7961556ec8a08eb1e749c0ccb484a7d554-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6452381",
-    "title": "Marché de Noël des Rap'Tout",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "11h30",
-    "place": "Rap’tout Kustom Rodz",
-    "city": "Chaudeney-sur-Moselle",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/8029a2e26216710ca66e.jpg",
-    "url": "https://www.alentoor.fr/chaudeney-sur-moselle/agenda/6452381-marche-de-noel-des-rap-tout",
-    "source": "alentoor",
-    "description": "Comme chaque année, nous organisons notre traditionnel marché de Noël à la ferme.\n\nStands, restauration, vin chaud et concert le soir à 20h30 !\n\nGratuit\n\nType de public : Tout public",
-    "street": "543 rue des Vignes Noël",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/d8/c6/d8c6d3a488f26c09dd83660e93263b0d018271c017c0d19a399453b648ef4291-large.jpg"
-  },
-  {
-    "uuid": "al-6455120",
-    "title": "L'Autre Programme : les lutins du Père Noël",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "Médiathèque de Vandières",
-    "city": "Vandières",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/5719334b984616b43a27.jpg",
-    "url": "https://www.alentoor.fr/vandieres-54/agenda/6455120-l-autre-programme-les-lutins-du-pere-noel",
-    "source": "alentoor",
-    "description": "Nous avons vu les lutins du Père Noël.\n\nParole de conteur et de musicien !\n\nSi vous y croyez, vous en verrez, si vous n’y croyez pas, tant pis pour vous !\n\nConte musical avec deux intervenants, Laurent Larbi (conte et percussions) et Élisabeth Malgonne (conte et ventriloquie).\n\nType de public : Jeune public\nAnimaux acceptés : Non",
-    "street": "1 rue du Tilleul",
-    "postalCode": "54121",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/4c/fa/4cfa4b9e65da0978db00f803e10902d657ee7fae59735e1ec0232721e9d95521-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6469393",
-    "title": "Concerts de l'Atelier Gaupillat",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2027-02-14",
-    "dateText": "Du 12 décembre 2026 au 14 février 2027",
-    "schedule": "",
-    "place": "Eirl Gaupillat facteur d'orgues",
-    "city": "Noviant-aux-Prés",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/bee72a7f6fbf4e42b3ea.jpg",
-    "url": "https://www.alentoor.fr/noviant-aux-pres/agenda/6469393-concerts-de-l-atelier-gaupillat",
-    "source": "alentoor",
-    "description": "Dans l'intimité d'un salon, les \"Concerts de l'Atelier\" proposent de découvrir Adam Campbell (saxophone baryton) et Isabelle Aubert (piano).\n\nAu programme, des oeuvres de Rachmaninov, Dvorak ou encore Schumann.\n\nPlaces limitées - sur inscription obligatoire :\n- samedi\n- dimanche\n\nToute la programmation à venir sur le site.\n\nType de public : Tout public",
-    "street": "31ter rue Jean-de-Beauvau",
-    "postalCode": "54385",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/e9/38/e93844ce85437590411a4edb083eb652810ce8138cdb241958aedb86153d98be-large.jpg"
-  },
-  {
-    "uuid": "al-6459993",
-    "title": "Les bébés joueurs au musée, l'atelier gommettes de Kusama",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 10h30 à 11h15",
-    "place": "Musée Départemental Georges de la Tour",
-    "city": "Vic-sur-Seille",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/f3c8edda1cece2b01038.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6459993-les-bebes-joueurs-au-musee-l-atelier-gommettes-de-kusama",
-    "source": "alentoor",
-    "description": "Lors de cette séance les enfants réaliseront une œuvre collective dans un espace immaculé de blanc à la manière de Yayoi Kusama .L'artiste qui mettait des pois partout.\n0-3 ans\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "Place Jeanne d'Arc",
-    "postalCode": "57630",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c0/03/c00343f6c2f6db364801310d2a2ece44ab0a5b0ac7fc7110683c1b4e24553232-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6431791",
-    "title": "Loto Géant",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Salle le Réservoir",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/2acc61b46c12d4be2e17.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6431791-loto-geant",
-    "source": "alentoor",
-    "description": "Organisé par le FCL. Renseignements et réservation au 06 64 87 65 68\nOuverture des portes à 18h30\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "4 cour de Verdun",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/18/f9/18f9d61e0c35da134ab763c1295f6795f650a7753de6d43d6bc4fc0ea7d1d579-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6444227",
-    "title": "Marché nocturne des saveurs de Noël",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 16h à 22h",
-    "place": "Centre Culturel Henri Gaudel",
-    "city": "Bayon",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/ac99491261a79c69cedc.jpg",
-    "url": "https://www.alentoor.fr/bayon/agenda/6444227-marche-nocturne-des-saveurs-de-noel",
-    "source": "alentoor",
-    "description": "La chaleur des lumières dans la nuit d'hiver, le parfum envoûtant de la cannelle et le plaisir simple de se retrouver… Le samedi 12 décembre, la commune se met sur son trente-et-un pour célébrer la plus belle des traditions. Au cœur de cette soirée féerique : un marché d'exposants pour trouver les parfaits cadeaux, des pauses gourmandes pour se régaler et des ateliers culinaires pour percer les secrets des gourmandises de fête. Programme complet à venir.\n\nType de public : Tout public\nAnimaux acc",
-    "street": "10 rue des Hauts Fossés",
-    "postalCode": "54290",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-22",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/19/50/195057a65ff5a9730140e160f5259abcc7dd7f702c5bcd5ef24ce33ba42dd44f-large.jpg"
-  },
-  {
-    "uuid": "al-6485200",
-    "title": "La Balade des Pères Noël à Moto",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 13h à 16h30",
-    "place": "Place des Trois Évêchés",
-    "city": "Toul",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/13af86d8c35d69b53d0d.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6485200-la-balade-des-peres-noel-a-moto",
-    "source": "alentoor",
-    "description": "Les Pères-Nöel à Moto traverseront les communes du toulois à la rencontre des enfants sages afin de leur distribuer des friandises.\nRendez-vous donné à tous les motards (déguisés en Pères-Noël, ça serait top !) à 13h00 à l’Arsenal de Toul, pour un départ du cortège à 13h30.\nLes Motards s’arrêteront à FOUG à la Maison d’Enfants à Caractère Social (MECS) afin d’offrir des cadeaux aux enfants, avant de poursuivre le parcours jusqu’à la Place Ronde de Toul, sous les illuminations de la Ville, pour u",
-    "street": "Place des Trois Évêchés",
-    "postalCode": "54200",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/03/31/0331a54b4f0855928818cafae7f0cf38c011ddc9014ab88408b590ac7c6e0427-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6489934",
-    "title": "Les Tutos de Nico : l'environnement Google",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 10h30 à 12h",
-    "place": "Médiathèque Yvon Tondon",
-    "city": "Pont-à-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/be346a7e676b0b265dfb.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6489934-les-tutos-de-nico-l-environnement-google",
-    "source": "alentoor",
-    "description": "Cet atelier propose une découverte simple et accessible de l’univers Google et de ses principaux outils du quotidien ainsi que ses alternatives.\n\nÀ travers des explications claires et des exemples concrets, les participants apprendront à mieux comprendre leur utilisation pour gagner en autonomie, en efficacité et en confort dans leurs pratiques numériques.\n\nType de public : Tout public",
-    "street": "4 rue de l'Institut Joseph Magot",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/72/cb/72cbdd6cdeb8e057b635473c01e8887199e55fcc28e3bdec608c7104d971b19f-large.jpg"
-  },
-  {
-    "uuid": "al-6493772",
-    "title": "Spectacle – le chemin des merveilles",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 15h à 15h35",
-    "place": "L'Agora de PAMbio",
-    "city": "Pont-à-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/f4a72ad8b8e859c51f9d.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6493772-spectacle-le-chemin-des-merveilles",
-    "source": "alentoor",
-    "description": "Spectacle « Le chemin des merveilles » à l'Agora de PAMbio, le samedi 12 décembre à 15h\n\nUn conte émouvant et drôle, un voyage initiatique dans lequel les rencontres et les découvertes participent à un apprentissage de la vie, sur la route du bonheur que tout un chacun devrait pouvoir trouver en soi.\n\nUn spectacle jeune public pour deux acteurs/conteurs et marionnettes, qui s'adresse d'abord aux enfants dès 4 ans, mais adapté à des publics plus âgés.\n\nParticipation au chapeau\n\nType de public : J",
-    "street": "9 rue du 26ème Bataillon des Chasseurs à Pied",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c4/b2/c4b2e7d701190ba0344831e4a9ede066bfb4930a0a946779021a89d6c15cde2a-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6500305",
-    "title": "Le Père Noël des Motards",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 9h à 18h",
-    "place": "Moto Passion Racing",
-    "city": "Pont-à-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/0ec22a1682ab62ed1d22.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6500305-le-pere-noel-des-motards",
-    "source": "alentoor",
-    "description": "Le Père Noël des Motards débarque à Pont-à-Mousson ! Une journée exceptionnelle, solidaire et festive à ne pas manquer !\n\nMoto Passion Racing, en collaboration avec l'Association DT Organisation, vous donne rendez-vous pour une journée magique placée sous le signe de la moto, de Noël et de la solidarité !\n\nAu programme : \n- Balade moto avec les motards déguisés en Père Noël\n- Distribution de jouets aux enfants dans le besoin le jour J \n- Animations et activités pour petits et grands tout au long",
-    "street": "138 impasse Jean Lamour",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/e2/f5/e2f5a9c622891c83e48131d4c751ae4453add67ff4e8290f4ff19594dd7514a8-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6459994",
-    "title": "Concert de Noël – Chœurs et Harmonie",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "20h15",
-    "place": "Eglise Saint Laurent",
-    "city": "Pont-à-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/8a91e8435f55a731ac9a.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6459994-concert-de-noel-ch-urs-et-harmonie",
-    "source": "alentoor",
-    "description": "40 musiciens de la Société Musicale de Pagny partageront la scène avec quatre chorales venues de Toul, Pagny-sur-Moselle, Dieulouard et Pont-à-Mousson : Chantemai, Les Amis du Chant, Mussi-Chœur et Pagnyphonie.\n\nQuatre dates, quatre lieux, pour vous transporter au cœur de l'ambiance de Noël\n\nType de public : Tout public",
-    "street": "22 rue Saint Laurent",
-    "postalCode": "54700",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/83/9d/839d43a73159fda75702a487d884473af47659b93c2c5735f0dc3e8a2863134f-large.jpg"
-  },
-  {
-    "uuid": "al-6504664",
-    "title": "Marché de Noël",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "17h",
-    "place": "Place du village",
-    "city": "Chambrey",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/8308f29cde165425aeea.jpg",
-    "url": "https://www.alentoor.fr/chambrey/agenda/6504664-marche-de-noel",
-    "source": "alentoor",
-    "description": "Pour cette fin d'année, ALC vous propose un dernier moment convivial avant 2027 avec une fin d'après-midi et soirée de l'avent le samedi 12 décembre 2026 à 17h.\n\nL'événement se situera sur la Place du Village à CHAMBREY.\n\nAu programme, tartes flambées et pâtisseries vous seront proposées.\nLa brasserie l'Or Reine sera présente pour proposer en accompagnement leurs délicieuses bières, du vin chaud, de la bière chaude et de chocolat chaud.\n\nSeront aussi présents quelques talents Chambreysiens pour",
-    "street": "Rue Principale",
-    "postalCode": "57170",
-    "fetchedAt": "2026-11-26",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/58/fd/58fd39e0234cae8ffa71fcf48fd3eaf9b5eb2726560c1ab6ff45f863beaa57e8-large.jpg"
-  },
-  {
-    "uuid": "al-6495612",
-    "title": "Marché aux jouets d'occasion",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "Salle Polyvalente",
-    "city": "Dombasle-sur-Meurthe",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/164ea7b7654dbca4f27b.jpg",
-    "url": "https://www.alentoor.fr/dombasle-sur-meurthe/agenda/6495612-marche-aux-jouets-d-occasion",
-    "source": "alentoor",
-    "description": "",
-    "street": "Place de la Republique",
-    "postalCode": "54110",
-    "fetchedAt": "2026-11-19",
-    "serieUuid": "al-6495612",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/assets/img/event/default/brocante-medium.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6495612-j2",
-    "title": "Marché aux jouets d'occasion",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "Salle Polyvalente",
-    "city": "Dombasle-sur-Meurthe",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/164ea7b7654dbca4f27b.jpg",
-    "url": "https://www.alentoor.fr/dombasle-sur-meurthe/agenda/6495612-marche-aux-jouets-d-occasion",
-    "source": "alentoor",
-    "description": "",
-    "street": "Place de la Republique",
-    "postalCode": "54110",
-    "fetchedAt": "2026-11-19",
-    "serieUuid": "al-6495612",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/assets/img/event/default/brocante-medium.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6481809",
-    "title": "Marché de Noël de Jolivet",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 9h à 17h",
-    "place": "salle polyvalente de Jolivet",
-    "city": "Jolivet",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/e2aad3d85af878b765e9.jpg",
-    "url": "https://www.alentoor.fr/jolivet/agenda/6481809-marche-de-noel-de-jolivet",
-    "source": "alentoor",
-    "description": "La RPE de Jolivet organise son marché de Noël le samedi 12 décembre 2026 de 9h à 17h.\nPetite restauration de prévue sur place. Plus d'information par mail auprès de la RPE de Jolivet.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "Place Xavier Kussler",
-    "postalCode": "54300",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/5f/af/5faf0578f3aca83cc9d3c2b4371bf187e41e3aec8308a5d15e5f7bae4d535f62-large.jpg"
-  },
-  {
-    "uuid": "al-6481823",
-    "title": "Le Village de Noël - 2ème édition",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "11h",
-    "place": "4 rue de la Mairie",
-    "city": "Brémoncourt",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/8cc681044c64e7e9671a.jpg",
-    "url": "https://www.alentoor.fr/bremoncourt/agenda/6481823-le-village-de-noel-2eme-edition",
-    "source": "alentoor",
-    "description": "Plongez dans la magie de Noël pour une journée exceptionnelle remplie de féerie et de découvertes ! Programme complet à venir. Entrée gratuite.\n\nType de public : Tout public",
-    "street": "4 rue de la Mairie",
-    "postalCode": "54290",
-    "fetchedAt": "2026-11-12",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/65/c1/65c1c981193c172c06e481f6b6f4cd4532dd6c1291ac91f26f056de9663bf48f-large.jpg"
-  },
-  {
-    "uuid": "al-6512364",
-    "title": "Marché de la Saint-Nicolas",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "de 10h à 18h",
-    "place": "Mjc Jacques Prévert",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/43316a2d2da23e53008a.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6512364-marche-de-la-saint-nicolas",
-    "source": "alentoor",
-    "description": "Organisé pour la première fois par la MJC. Une journée placée sous le signe de la convivialité, de la gourmandise et de la magie de Noël\nVous pourrez y découvrir de nombreuses idées cadeaux pour faire plaisir à vos proches ou simplement vous faire plaisir. Buvette et vente de gâteaux – Food truck asiatique. Tombola (2€ le ticket) avec de belles surprises à gagner. Les fonds récoltés seront destinés aux enfants et adolescents de la MJC afin de soutenir leurs projets et leurs activités. Salle Hexa",
-    "street": "1 rue Maurice Cosson",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/51/cd/51cdfd7bc26ed00459235c200ddadbe07330393aaf5d39a3036d0c142a2f92fb-large.jpg"
-  },
-  {
-    "uuid": "erp-2026-12-12-atelier-de-jeu",
-    "title": "Atelier de jeu",
-    "category": "activite",
-    "subcats": [
-      "Stage, atelier"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-auto/erp-2026-12-12-atelier-de-jeu-2026-12-12-b1hon2.svg",
-    "url": "https://c.estrepublicain.fr/pour-sortir/loisirs/Stage-ateliers-cours/Autres-loisirs/Lorraine/Meurthe-et-moselle/Nancy/2026/12/12/Atelier-de-jeu",
-    "source": "est-republicain",
-    "addedAt": "2026-10-18",
-    "autoPoster": true
-  },
-  {
-    "uuid": "erp-2026-12-12-le-pirate-et-l-ile-de-noel",
-    "title": "Le pirate et l'île de Noël",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle - Humour"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-auto/erp-2026-12-12-le-pirate-et-l-ile-de-noel-2026-12-12-1v67ar.svg",
-    "url": "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Humour/Lorraine/Meurthe-et-moselle/Nancy/2026/12/12/Le-pirate-et-l-ile-de-noel",
-    "source": "est-republicain",
-    "addedAt": "2026-10-18",
-    "autoPoster": true,
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "fb-1700990324949117",
-    "title": "NANCY MUSEUM-AQUARIUM de NANCY Samedi 12 décembre",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 décembre",
-    "schedule": "",
-    "place": "Ce à 10:00 Muséum-Aquarium de Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1700990324949117.jpg",
-    "url": "https://www.facebook.com/events/1700990324949117/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1883459455985130",
-    "title": "Salon des Vignerons 22ème édition Azelot",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. - 13 déc.",
-    "schedule": "",
-    "place": "grand rue",
-    "city": "Azelot",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1883459455985130.jpg",
-    "url": "https://www.facebook.com/events/1883459455985130/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1659857235314489",
-    "title": "La Grande Soirée 80's 90's & 2000 - Nancy",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. à 18:00",
-    "schedule": "18h",
-    "place": "Parc des expositions de Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1659857235314489.jpg",
-    "url": "https://www.facebook.com/events/1659857235314489/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-4558558881025280",
-    "title": "PANIC IN... w/ CREEDS",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. à 23:00",
-    "schedule": "23h",
-    "place": "La Station Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/4558558881025280.jpg",
-    "url": "https://www.facebook.com/events/4558558881025280/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "fb-1909882557054857",
-    "title": "[Racontée biblique] par le groupe oecuménique Chacun-e raconte",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. à 15:00",
-    "schedule": "15h",
-    "place": "Domaine de l'Asnée",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1909882557054857.jpg",
-    "url": "https://www.facebook.com/events/1909882557054857/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "fb-1164961006056785",
-    "title": "Racontée biblique autour de Noël",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "12 déc. à 15:00",
-    "schedule": "15h",
-    "place": "Domaine de l'Asnée",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1164961006056785.jpg",
-    "url": "https://www.facebook.com/events/1164961006056785/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "essey-marche-de-la-saint-nicolas-createurs-et-metiers-dart",
-    "title": "Marché de la Saint-Nicolas : créateurs et métiers d’art",
-    "category": "citoyennete",
-    "subcats": [
-      "Vie municipale"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "16h à 20h",
-    "place": "Parc Maringer",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d8340e9c2e9a104c8de8.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/marche-de-la-saint-nicolas-createurs-et-metiers-dart",
-    "source": "essey",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/saint_nicolas_0.jpg?itok=OELmpo5r"
-  },
-  {
-    "uuid": "essey-defile-de-la-saint-nicolas",
-    "title": "Défilé de la Saint-Nicolas",
-    "category": "citoyennete",
-    "subcats": [
-      "Vie municipale"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "17h à 20h",
-    "place": "Centre ville",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d8340e9c2e9a104c8de8.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/defile-de-la-saint-nicolas",
-    "source": "essey",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/saint_nicolas_0.jpg?itok=OELmpo5r",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "d8e834c6-f24e-11f1-9593-fb63f774a541",
-    "title": "Gripari revisité",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle",
-      "Livre / lecture",
-      "Jeune public"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Dimanche 13 décembre 2026",
-    "schedule": "de 11h à 11h45",
-    "place": "MJC Bazin",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/037e372a050ba9f66f45.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d8e834c6-f24e-11f1-9593-fb63f774a541",
-    "altUrls": [
-      "https://nancy.curieux.net/agenda/evenement/gripari-revisite"
-    ],
-    "addedAt": "2026-12-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d8e834c6-f24e-11f1-9593-fb63f774a541/0/ORIGINE_M_6b16c9e49c3da.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "26e74b1a-e73e-11f1-8fbf-d7a96c1ebeb3",
-    "title": "Grippe et COVID : vaccination gratuite à l’Hôtel de Ville",
-    "category": "citoyennete",
-    "subcats": [
-      "Santé"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Dimanche 13 décembre 2026",
-    "schedule": "de 10h à 13h",
-    "place": "Hôtel de Ville - mairie de Nancy",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/819d3ca5010bee4eee7b.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=26e74b1a-e73e-11f1-8fbf-d7a96c1ebeb3",
-    "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/26e74b1a-e73e-11f1-8fbf-d7a96c1ebeb3/0/1-1_M_6b043b7332968.jpeg"
-  },
-  {
-    "uuid": "7dc32316-4ddb-11f1-b7fb-236d105bfd70",
-    "title": "Malevolo et l'oiseau qui fait venir le jour",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle",
-      "Concert - Classique"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Dimanche 13 décembre 2026",
-    "schedule": "de 16h à 17h",
-    "place": "Salle Poirel",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/d5be21172cbd88319c22.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=7dc32316-4ddb-11f1-b7fb-236d105bfd70",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conte-musical-malevolo-et-loiseau-qui-fait-venir-le-jour/",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-malevolo-et-loiseau-qui-fait-venir-le-jour/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Classique/Lorraine/Meurthe-et-moselle/Nancy/2026/12/13/Malevolo-et-l-oiseau-qui-fait-venir-le-jour",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=7dc32316-4ddb-11f1-b7fb-236d105bfd70"
-    ],
-    "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/7dc32316-4ddb-11f1-b7fb-236d105bfd70/0/ORIGINE_M_6a02e2e4df76a.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "68a028c4-e4c3-11f1-b321-338bbc402196",
-    "title": "Souffles de fêtes",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Dimanche 13 décembre 2026",
-    "schedule": "de 15h30 à 17h30",
-    "place": "Hôtel de Ville - mairie de Nancy",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/12f47043434eb0e1785a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=68a028c4-e4c3-11f1-b321-338bbc402196",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-souffles-de-fetes/"
-    ],
-    "addedAt": "2026-11-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/68a028c4-e4c3-11f1-b321-338bbc402196/0/ORIGINE_M_6b00107f1731f.jpeg"
-  },
-  {
-    "uuid": "0cb9030c-b681-11f1-99b4-7762afe461d9",
-    "title": "Visites épicées",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Dimanche 13 décembre 2026",
-    "schedule": "à 15h00",
-    "place": "Jardin botanique Jean-Marie Pelt",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/3e081bdb52f758b6f8fb.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0cb9030c-b681-11f1-99b4-7762afe461d9",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-visites-epicees/"
-    ],
-    "addedAt": "2026-09-23",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0cb9030c-b681-11f1-99b4-7762afe461d9/0/1-1_M_6ab279229af54.jpeg"
-  },
-  {
     "uuid": "189700de-187f-11f1-a28e-a1b57673fc46",
     "title": "Musée en famille \"Histoire(s) de s'amuser...avec l'art\"",
     "category": "jeune-public",
@@ -5612,660 +1059,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/musee-en-famille-histoires-de-samuser-avec-lart/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/189700de-187f-11f1-a28e-a1b57673fc46/0/1-1_M_69a95cab1caf8.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "dn-25318",
-    "title": "Ateliers, stages de loisirs - Des animaux qui chapardent",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-27",
-    "dateText": "Du 13 au 27 décembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/785ad7448f4300d3c34e.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-des-animaux-qui-chapardent/",
-    "source": "destination-nancy",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/atelier-des-animaux-qui-chapardent/"
     ],
-    "addedAt": "2026-11-30",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019822/d1f7f5596a19d2da-800x520.webp",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "dn-28796",
-    "title": "Concert - Amis de l'Orgue Notre-Dame des Nations - Concert de Noël",
-    "category": "musique-classique",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/b26707425d716ecf48df.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/concert-amis-de-lorgue-notre-dame-des-nations-concert-de-noel/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020899/a66f9a89afdaa369-800x520.webp"
-  },
-  {
-    "uuid": "al-6522009",
-    "title": "Spectacle - Drôle de chevalier, qui sera le roi ?",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "15h",
-    "place": "Salle polyvalente",
-    "city": "Houdemont",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c23212dcbf96daddac98.jpg",
-    "url": "https://www.alentoor.fr/houdemont/agenda/6522009-spectacle-drole-de-chevalier-qui-sera-le-roi",
-    "source": "alentoor",
-    "description": "Petits et grands sont invités à partir à la découverte d’un univers magique avec le spectacle Drôle de chevalier : qui sera le roi ?\n\nPartez à l’aventure et affrontez les périls de la forêt enchantée pour retrouver l’épée magique qui désignera le futur roi. Au cours de cette quête, vous aurez peut-être la chance de rencontrer une jolie princesse… Mais attention, le chemin sera semé d’embûches !\n\nVenez vivre cette aventure magique en famille !\n\nType de public : Jeune public\nAnimaux acceptés : Non",
-    "street": "12 rue des Saules",
-    "postalCode": "54180",
-    "fetchedAt": "2026-12-03",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-drole-de-chevalier-qui-sera-le-roi/"
-    ],
-    "addedAt": "2026-12-03",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020931/7b6b0204f4dee464-800x520.webp"
-  },
-  {
-    "uuid": "dn-28934",
-    "title": "Visite guidée - Nancy Insolite - La Madeleine",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/13628119356148e2efde.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/visite-guidee-nancy-insolite-la-madeleine/",
-    "source": "destination-nancy",
-    "addedAt": "2026-12-06",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020954/1e118940540620b4-800x520.webp",
-    "tags": [
-      "atypique"
-    ]
-  },
-  {
-    "uuid": "cx-accordez-vous",
-    "title": "ACCORDEZ_VOUS",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Le dimanche 13 décembre 2026",
-    "schedule": "",
-    "place": "La MJC Jean Savine",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/82ce7b4d51f3cca00464.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/accordez-vous",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-accordez-vous/",
-      "https://www.villerslesnancy.fr/agenda/evenement/accordez-vous-1"
-    ],
-    "addedAt": "2026-11-20",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6afc42e0138af-accordez-vous.jpg"
-  },
-  {
-    "uuid": "zen-chantal-goya",
-    "title": "CHANTAL GOYA",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle",
-      "Concert"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "Dimanche 13 décembre 2026",
-    "schedule": "",
-    "place": "Zénith de Nancy",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/335c22d207c161bc944e.jpg",
-    "url": "https://www.zenith-de-nancy.com/evenement/chantal-goya/",
-    "source": "zenith-nancy",
-    "altUrls": [
-      "https://nancy.curieux.net/agenda/evenement/chantal-goya",
-      "https://www.alentoor.fr/maxeville/agenda/5766477-chantal-goya-50-ans-d-amour-tournee",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Autres-styles-musicaux/Lorraine/Meurthe-et-moselle/Nancy/2025/11/23/Chantal-goya-50-ans-d-amour",
-      "https://www.facebook.com/events/568942692473915/",
-      "https://www.facebook.com/events/1417574336550711/"
-    ],
-    "addedAt": "2026-05-24",
-    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2024/10/Chantal-Goya_40x60_originale-avec-logos-350x524.jpg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "vdv-24254",
-    "title": "Concert de Noël chorale",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "16h30",
-    "place": "Eglise Sainte Bernadette",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/concert-de-noel-chorale/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29894",
-    "title": "Le Marché des Copines",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "De 10h à 17h",
-    "place": "Espace Prévert",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/le-marche-des-copines/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-27",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vln-330",
-    "title": "Ciné de Noël",
-    "category": "conference",
-    "subcats": [
-      "Education",
-      "Culture",
-      "Petite enfance"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "15h",
-    "place": "Centre culturel Les Ecraignes",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/0b40e3a578debdf117e1.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/cine-de-noel",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-10-13",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2024/spectacles-de-noel.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6455108",
-    "title": "Atelier/Animation jeune public : des lumières pour Noël!",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "de 10h à 11h30",
-    "place": "Musée Départemental Georges de la Tour",
-    "city": "Vic-sur-Seille",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/348c2e28d3ca0514844d.jpg",
-    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6455108-atelier-animation-jeune-public-des-lumieres-pour-noel",
-    "source": "alentoor",
-    "description": "A travers les œuvres du musée, les enfants découvrent les différentes fonctions de la lumière puis réalisent un photophore.\n8-12 ans\n\nType de public : Jeune public\nAnimaux acceptés : Non",
-    "street": "Place Jeanne d'Arc",
-    "postalCode": "57630",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/b7/6b/b76b298ac67711fd689a2db60416acefa0a2a91bf1db8a0c86bc75e229ce16a8-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6455096",
-    "title": "Marché de Noël",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "de 10h à 18h",
-    "place": "46 rue des acacias",
-    "city": "Roville-Devant-Bayon",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/badd7b4b4d4a15737a11.jpg",
-    "url": "https://www.alentoor.fr/roville-devant-bayon/agenda/6455096-marche-de-noel",
-    "source": "alentoor",
-    "description": "La magie de Noël s’installe à Roville-devant-Bayon ! Le marché de Noël d’Anim’Roville & la MJC vous donne rendez-vous.\n\nAu programme :\n- De belles idées cadeaux pour les fêtes\n- Une ambiance chaleureuse et festive\n- Et surtout, de la bonne humeur à partager !\n\nVenez nombreux partager un merveilleux moment en famille ou entre amis et célébrer ensemble la magie de Noël !\n\nType de public : Tout public",
-    "street": "46 rue des acacias",
-    "postalCode": "54290",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-28",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/3c/ea/3ceab3e78dcb7a103ea90a78d8ec48b265440d960e88c28dfc8b43461fd6ded0-large.jpg"
-  },
-  {
-    "uuid": "al-6533097",
-    "title": "Bourse aux jouets",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "de 10h à 17h",
-    "place": "salle polyvalente",
-    "city": "Haroué",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/a7017611b24e0b7c8d3a.jpg",
-    "url": "https://www.alentoor.fr/haroue/agenda/6533097-bourse-aux-jouets",
-    "source": "alentoor",
-    "description": "",
-    "street": "Place du Colonel Caye",
-    "postalCode": "54740",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.alentoor.fr/sexey-aux-forges/agenda/6533084-bourse-aux-vetements-enfants-et-jouets"
-    ],
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/de/53/de53478ee3d816881e645373cc4904beb233c9647b3698a2f172a70fde17e7b5-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6489922",
-    "title": "Noël des enfants",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "15h",
-    "place": "3 rue du Stade",
-    "city": "Faulx",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/ba3746910cf39b91c091.jpg",
-    "url": "https://www.alentoor.fr/faulx/agenda/6489922-noel-des-enfants",
-    "source": "alentoor",
-    "description": "Le Comité des Fêtes organise le Noël des enfants de Faulx à la Salle des fêtes dimanche 13 décembre 2026.\nAu programme :\n- Spectacle à 15h « La lettre au père Noël » par La boîte de Noël (https://www.facebook.com/profile.php?id=100088603831958).\n- Goûter offert aux enfants.\n- Rencontre avec le Père Noël.\n- Remise de chèque cadeau pour les enfants du village nés après 2015.\n\nType de public : Tout public",
-    "street": "3 rue du Stade",
-    "postalCode": "54760",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/54/bd/54bd9d40dbf5c8dca5e60e8409f085529dcd12325e1cf55bc8188a45a1037b4f-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6517376",
-    "title": "Dédicace et lecture – Primo Basso, un écrivain mussipontain",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "16h30",
-    "place": "Musée « au fil du Papier »",
-    "city": "Pont-à-Mousson",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/3c40be873d5a5f4c38de.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6517376-dedicace-et-lecture-primo-basso-un-ecrivain-mussipontain",
-    "source": "alentoor",
-    "description": "Présentation de l'ouvrage « Primo Basso, un écrivain mussipontain et ses amis artistes »\n\nÀ l'occasion du centenaire de la naissance de Primo Basso (1926-2026), écrivain mussipontain, le musée municipal « Au fil du Papier » de Pont-à-Mousson publie un ouvrage consacré à cet auteur et à ses liens avec le monde artistique : Primo Basso, un écrivain mussipontain et ses amis artistes. Cette publication vient prolonger l'exposition qui lui a été dédiée, cette année, au musée.\n\nNous vous invitons à dé",
-    "street": "13 rue Magot de Rogéville",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/a5/38/a538b8134c6f415f971780984252d554a77b34c496ac84cdae3ec5cb9b735f6a-large.jpg"
-  },
-  {
-    "uuid": "al-6517400",
-    "title": "Atelier de papier mâché spécial Noël",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "de 14h30 à 16h",
-    "place": "Musée « au fil du Papier »",
-    "city": "Pont-à-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/337fea1aa0be58346bcb.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6517400-atelier-de-papier-mache-special-noel",
-    "source": "alentoor",
-    "description": "Atelier papier mâché – Spécial Noël\n\nDans le cadre d’Un Dimanche au Musée, un atelier papier mâché, « Spécial Noël » à destination des enfants est organisé au musée municipal le dimanche 13 décembre 2026, de 14H30 à 16H00. Cet atelier est ouvert aux enfants dès 7 ans.\n\nL’atelier se déroulera le dimanche 13 décembre 2026 au musée « Au fil du Papier » de Pont-à-Mousson de 14H30 à 16h00\n\nSur réservation : par mail à musee@villepam.fr ou au 03 83 87 80 14\n\nType de public : Jeune public",
-    "street": "13 rue Magot de Rogéville",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c0/0d/c00d53bfe54148f87afb02ad8f380f799d4cddd2a92c999b1765d6851d51396d-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6502398",
-    "title": "Fête de Noël à la Ferme Équestre du Vieux Fey",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "14h",
-    "place": "Ferme Équestre du Vieux Fey",
-    "city": "Fey-en-Haye",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/34e8c4e5a9d66efcc5d8.jpg",
-    "url": "https://www.alentoor.fr/fey-en-haye/agenda/6502398-fete-de-noel-a-la-ferme-equestre-du-vieux-fey",
-    "source": "alentoor",
-    "description": "Venez profiter de la Fête de Noël à la Ferme Équestre du Vieux Fey, le dimanche 13 décembre !\n\nKoh Lanta des lutins, conte de Noël, carrousel, boîte aux lettres du Père Noël...\n\nEntrée gratuite\nPetite buvette sur place\n\nType de public : Jeune public",
-    "street": "125 rue de la 73ème Division",
-    "postalCode": "54470",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/5f/a8/5fa829c9aaef82f7c34dc295e94b296e805bb3f230223bdaf7057910120881e9-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "fb-1145815864896287",
-    "title": "Après-midi Jeux à Saint-Max - Dimanche 13 Décembre",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "13 Décembre",
-    "schedule": "",
-    "place": "Ce anche à 14:00 32 Rue Victor Hugo",
-    "city": "Saint-Max",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1145815864896287.jpg",
-    "url": "https://www.facebook.com/events/1145815864896287/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1926648588738459",
-    "title": "Brunch & Spa Thermal | votre rendez-vous bien-être du dimanche🌞",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "13 déc. à 11:00",
-    "schedule": "11h",
-    "place": "2 avenue Hippolyte inger",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1926648588738459.jpg",
-    "url": "https://www.facebook.com/events/1926648588738459/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "essey-foulees-des-peres-et-meres-noel-0",
-    "title": "Foulées des Pères et Mères Noël",
-    "category": "autre",
-    "subcats": [
-      "Manifestation sportive"
-    ],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "9h25",
-    "place": "Parc Maringer",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/4be89881630bd16351d2.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/foulees-des-peres-et-meres-noel-0",
-    "source": "essey",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/a75cf335176bad4b15c0a026facde7ef.jpg?itok=Xf2OPYU6"
-  },
-  {
-    "uuid": "lx-marche-te-defile-de-la-saint-nicolas",
-    "title": "Marché te défilé de la Saint-Nicolas",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-13",
-    "endDate": "2026-12-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "Parking de l'Hôtel de Ville",
-    "city": "Laxou",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/12cc89d96896ae1c3c05.jpg",
-    "url": "https://www.laxou.fr/fr/agenda/marche-te-defile-de-la-saint-nicolas_-d.html",
-    "source": "laxou",
-    "addedAt": "2026-11-11",
-    "imageSource": "https://www.laxou.fr/globalflexit/images/img_base/agendas/291/1200_630_7_affiche-muppi-sn-2026.jpg"
-  },
-  {
-    "uuid": "58123106-ab60-11f1-bc04-5f594e2c1c81",
-    "title": "Greater East Quintet",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Spectacle pro"
-    ],
-    "date": "2026-12-14",
-    "endDate": "2026-12-14",
-    "dateText": "Lundi 14 décembre 2026 - 20h",
-    "schedule": "20h",
-    "place": "Conservatoire régional du Grand Nancy",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/5af2270783d65f752143.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=58123106-ab60-11f1-bc04-5f594e2c1c81",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-greater-east-quintet/"
-    ],
-    "addedAt": "2026-09-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/58123106-ab60-11f1-bc04-5f594e2c1c81/0/1-1_M_6a9fc9233397c.jpeg"
-  },
-  {
-    "uuid": "cx-cabaret-voyageur-sweet-summer-sweat",
-    "title": "Cabaret Voyageur : Sweet Summer Sweat",
-    "category": "spectacle",
-    "subcats": [
-      "Théâtre contemporain"
-    ],
-    "date": "2026-12-14",
-    "endDate": "2026-12-14",
-    "dateText": "Le lundi 14 décembre 2026",
-    "schedule": "",
-    "place": "Théâtre La Voyageuse",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/78273153a688ba2a1449.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/cabaret-voyageur-sweet-summer-sweat",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-cabaret-voyageur-sweet-summer-sweat/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2026/12/14/Cabaret-voyageur-sweet-summer-sweat",
-      "https://www.lorraineaucoeur.com/evt-42416/cabaret-voyageur-sweet-summer-sweat-a-nancy/meurthe-et-moselle-nancy/theatre"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b0fe3f289836-cabaret-voyageur-sweet-summer-sweat.png"
-  },
-  {
-    "uuid": "dn-28797",
-    "title": "Stage collectif - Restaurez votre fauteuil Voltaire",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-14",
-    "endDate": "2026-12-18",
-    "dateText": "Du 14 au 18 décembre 2026",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/ab159b108f6f5efcb4a3.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/stage-collectif-restaurez-votre-fauteuil-voltaire/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020900/ffac944dcfb8d048-800x520.webp"
-  },
-  {
-    "uuid": "vdv-5365",
-    "title": "Conseil Municipal en direct",
-    "category": "citoyennete",
-    "subcats": [],
-    "date": "2026-12-14",
-    "endDate": "2026-12-14",
-    "dateText": "",
-    "schedule": "19h",
-    "place": "Mairie",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/0b392c9b3b56acdae3c5.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/conseil-municipal-en-direct/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2021/03/salle_du_cm.jpg"
-  },
-  {
-    "uuid": "fb-2195246297729648",
-    "title": "Réunion mensuelle du Groupe local de Nancy",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-14",
-    "endDate": "2026-12-14",
-    "dateText": "14 déc. à 18:00",
-    "schedule": "18h",
-    "place": "10 rue de l’Atrie",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2195246297729648.jpg",
-    "url": "https://www.facebook.com/events/2195246297729648/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1944514769850784",
-    "title": "Salsa et Bachata : Tous les lundis",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-14",
-    "endDate": "2026-12-14",
-    "dateText": "14 déc. à 20:45",
-    "schedule": "20h45",
-    "place": "14 rue notre dame",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1944514769850784.jpg",
-    "url": "https://www.facebook.com/events/1944514769850784/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "essey-conseil-municipal-du-14-decembre-2026",
-    "title": "Conseil municipal du 14 décembre 2026",
-    "category": "citoyennete",
-    "subcats": [
-      "Conseil municipal"
-    ],
-    "date": "2026-12-14",
-    "endDate": "2026-12-14",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Hôtel de ville",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d2683a86c9114bf328ec.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/conseil-municipal-du-14-decembre-2026",
-    "source": "essey",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/marianne-adobestock_4883257.jpeg?itok=8KWyjFw7"
-  },
-  {
-    "uuid": "31584b60-ed67-11f1-a2e2-0919d798dcb1",
-    "title": "Rencontre : Fanny Taillandier",
-    "category": "conference",
-    "subcats": [
-      "Rencontre"
-    ],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "Mardi 15 décembre 2026",
-    "schedule": "de 18h30 à 20h",
-    "place": "Médiathèque Manufacture",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/f0c0fb19dbfacfdc9d9d.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=31584b60-ed67-11f1-a2e2-0919d798dcb1",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/rencontre-livre-sur-la-place-fanny-taillandier-sicario-bebe/",
-      "https://www.facebook.com/events/1481092200658325/"
-    ],
-    "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/31584b60-ed67-11f1-a2e2-0919d798dcb1/0/1-1_M_6b0e8f8f5b665.jpeg"
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/189700de-187f-11f1-a28e-a1b57673fc46/0/1-1_M_69a95cab1caf8.jpeg"
   },
   {
     "uuid": "51b22096-8441-11f1-9937-ed57dd04d43d",
@@ -6292,632 +1089,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1176921844663986/"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/51b22096-8441-11f1-9937-ed57dd04d43d/0/ORIGINE_M_6a5e268e6d54f.jpeg",
     "tags": [
       "incontournable"
-    ]
-  },
-  {
-    "uuid": "fb-1233477866010661",
-    "title": "Aquagym géant | spécial Noël🎄",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "15 déc. à 19:00",
-    "schedule": "19h",
-    "place": "2 avenue Hippolyte inger",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1233477866010661.jpg",
-    "url": "https://www.facebook.com/events/1233477866010661/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/sport-bien-etre-aquagym-geant-de-noel/"
     ],
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "dn-28871",
-    "title": "Rencontre - Mots de Société - La fabrique de l’isolement",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/6cb7fd255a0bc32073d0.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/rencontre-mots-de-societe-la-fabrique-de-lisolement/",
-    "source": "destination-nancy",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020939/75f230a1498e2db6-800x520.webp"
-  },
-  {
-    "uuid": "cx-bbc-open-mic-scene-ouverte-1",
-    "title": "🎙️ BBC OPEN MIC 😂 Scène ouverte 🎙️ #1",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "Le mardi 15 décembre 2026",
-    "schedule": "",
-    "place": "BBC, Bière, Bordel & Copains",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/63173119194c825afcbf.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/bbc-open-mic-scene-ouverte-1",
-    "source": "curieux-net",
-    "addedAt": "2026-11-07",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6ae8d19228ac5-bbc-open-mic-scene-ouverte-1.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "vdv-29937",
-    "title": "Rencontres mensuelles de quartier",
-    "category": "citoyennete",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "",
-    "schedule": "18h",
-    "place": "Espace Yves Coppens",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/rencontres-mensuelles-de-quartier/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vln-301",
-    "title": "Groupes de parole pour les proches aidants Orchidée",
-    "category": "citoyennete",
-    "subcats": [
-      "Solidarité"
-    ],
-    "date": "2026-12-15",
-    "endDate": "2027-06-29",
-    "dateText": "Du 15 décembre 2026 au 29 juin 2027",
-    "schedule": "14 à 16h",
-    "place": "Résidence autonomie Paul Adam",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/bc9294c788696b09d475.jpg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/groupes-de-parole-pour-les-proches-aidants-orchidee",
-    "source": "villers-les-nancy",
-    "addedAt": "2026-05-24",
-    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2024/orchidees.jpg"
-  },
-  {
-    "uuid": "fb-1135579955990473",
-    "title": "Buffet festif avec les Écologistes (réunion, buffet offert, échanges)",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "15 déc. à 18:00",
-    "schedule": "18h",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1135579955990473.jpg",
-    "url": "https://www.facebook.com/events/1135579955990473/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1715204040159128",
-    "title": "Les hivernales autour du deuil - espace d'échange et de partage",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "15 déc. à 18:00",
-    "schedule": "18h",
-    "place": "47 rue voltaire",
-    "city": "Laxou",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1715204040159128.jpg",
-    "url": "https://www.facebook.com/events/1715204040159128/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1133001742402007",
-    "title": "« Parents (im)parfaits, et alors ? » à Pulnoy (54)",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "15 déc. à 18:30",
-    "schedule": "18h30",
-    "place": "2 Rue du Tir",
-    "city": "Pulnoy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1133001742402007.jpg",
-    "url": "https://www.facebook.com/events/1133001742402007/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1625574936038992",
-    "title": "Job Dating 15.12.26",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "15 déc. à 08:30",
-    "schedule": "8h30",
-    "place": "10 rue Victor Poirel",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1625574936038992.jpg",
-    "url": "https://www.facebook.com/events/1625574936038992/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-2382858418921736",
-    "title": "Le Spect'atelier #1 Cabaret",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "15 déc. à 20:00",
-    "schedule": "20h",
-    "place": "Foyer Culturel Gérard Léonard St Max",
-    "city": "Saint-Max",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2382858418921736.jpg",
-    "url": "https://www.facebook.com/events/2382858418921736/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "essey-et-vous-quest-ce-que-vous-faites-pour-votre-sante-mentale-et-celle-des-autres",
-    "title": "Et vous, qu'est-ce que vous faites pour votre santé mentale et celle des autres ?",
-    "category": "autre",
-    "subcats": [
-      "Santé"
-    ],
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "dateText": "",
-    "schedule": "19h à 21h",
-    "place": "Maison des Associations",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d3fe6223d876b00aa745.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/et-vous-quest-ce-que-vous-faites-pour-votre-sante-mentale-et-celle-des-autres",
-    "source": "essey",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/reunion-publique-AdobeStock_165807958.jpeg?itok=k9OvDbKv"
-  },
-  {
-    "uuid": "85f095b4-d37d-11f1-91d1-a1243fd8ab27",
-    "title": "Concert de Noël",
-    "category": "musique-classique",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Mercredi 16 décembre 2026",
-    "schedule": "de 18h30 à 20h30",
-    "place": "Goethe-Institut",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/cf94b0d4a7bce49c8c5e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=85f095b4-d37d-11f1-91d1-a1243fd8ab27",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-de-noel-goethe-institut/",
-      "https://www.destination-nancy.com/fete-manifestation/concert-auditions-de-noel/"
-    ],
-    "addedAt": "2026-10-29",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/85f095b4-d37d-11f1-91d1-a1243fd8ab27/0/ORIGINE_M_6ae315cdb711c.jpeg"
-  },
-  {
-    "uuid": "d4685e64-d86b-11f1-afd9-fd630b96cb56",
-    "title": "Contes",
-    "category": "jeune-public",
-    "subcats": [
-      "Activité - Animation"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Mercredi 16 décembre 2026",
-    "schedule": "à 10h et 10h45",
-    "place": "Médiathèque Saint-Pierre",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/9bdadc324f82f1ea5af4.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d4685e64-d86b-11f1-afd9-fd630b96cb56",
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=05fcb61a-d86b-11f1-ae17-55cc905a0c03"
-    ],
-    "addedAt": "2026-11-07",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d4685e64-d86b-11f1-afd9-fd630b96cb56/0/1-1_M_6aeb5bacb5c0f.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "ccd07fe4-d8ff-11f1-8ded-cd06884a7d40",
-    "title": "Lab'Oratoire Magique",
-    "category": "conference",
-    "subcats": [
-      "Activité - Animation"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Mercredi 15 décembre 2026",
-    "schedule": "à 15h",
-    "place": "Médiathèque Manufacture",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/23dea536ad0cbfd30b60.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=ccd07fe4-d8ff-11f1-8ded-cd06884a7d40",
-    "addedAt": "2026-11-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ccd07fe4-d8ff-11f1-8ded-cd06884a7d40/0/1-1_M_6aec54139a1a5.jpeg"
-  },
-  {
-    "uuid": "64a6b824-e724-11f1-8431-5bfbf4924370",
-    "title": "Le soleil se couche au nord",
-    "category": "exposition",
-    "subcats": [
-      "Exposition"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Le 16 décembre à 18h",
-    "schedule": "",
-    "place": "Galerie Poirel",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/0c81cf312106fc1d93fe.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=64a6b824-e724-11f1-8431-5bfbf4924370",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/exposition-le-soleil-se-couche-au-nord/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=64a6b824-e724-11f1-8431-5bfbf4924370"
-    ],
-    "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/64a6b824-e724-11f1-8431-5bfbf4924370/0/1-1_M_6b040f1405f28.jpeg"
-  },
-  {
-    "uuid": "5f34aac8-dd19-11f1-82b9-7fb0c685e191",
-    "title": "Le vivant et l'art contemporain",
-    "category": "conference",
-    "subcats": [
-      "Conférence - Rencontre"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Mercredi 16 décembre de 18h30 à 20h",
-    "schedule": "de 18h30 à 20h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/ecd00d1c384fd7bb0377.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5f34aac8-dd19-11f1-82b9-7fb0c685e191",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conference-le-vivant-et-lart-contemporain/"
-    ],
-    "addedAt": "2026-11-11",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5f34aac8-dd19-11f1-82b9-7fb0c685e191/0/1-1_M_6af3352b4dac6.jpeg"
-  },
-  {
-    "uuid": "7e178c38-d86b-11f1-943d-5dde04e130d6",
-    "title": "Les nouveautés",
-    "category": "activite",
-    "subcats": [
-      "Activité - Animation"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Mercredi 16 septembre 2026",
-    "schedule": "de 15h à 16h",
-    "place": "Ludothèque Saint-Nicolas",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/c2c413dc66918d46e028.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=7e178c38-d86b-11f1-943d-5dde04e130d6",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-les-nouveautes/"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/7e178c38-d86b-11f1-943d-5dde04e130d6/0/1-1_M_6aeb5b422a306.jpeg"
-  },
-  {
-    "uuid": "46fb00cc-d86b-11f1-91cc-e9ac599f13b4",
-    "title": "Objets contés",
-    "category": "jeune-public",
-    "subcats": [
-      "Animation"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Mercredi 16 décembre 2026",
-    "schedule": "à 11h",
-    "place": "Médiathèque Manufacture",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/0e48832b3209cb4178cd.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=46fb00cc-d86b-11f1-91cc-e9ac599f13b4",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-objets-contes/"
-    ],
-    "addedAt": "2026-11-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/46fb00cc-d86b-11f1-91cc-e9ac599f13b4/0/1-1_M_6aec61ded2fb4.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "73a52e84-e722-11f1-90e2-cde2762dc200",
-    "title": "Ça joue à Nancy - ST Nicolas ? Connais pas",
-    "category": "spectacle",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "Le 16 décembre à 11h puis 16h",
-    "schedule": "11h et 16h",
-    "place": "Salle Poirel",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/7541ccc4b43f0330febf.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=73a52e84-e722-11f1-90e2-cde2762dc200",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-ca-joue-a-nancy-st-nicolas-connais-pas/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=73a52e84-e722-11f1-90e2-cde2762dc200",
-      "https://www.facebook.com/events/29482130628091537/"
-    ],
-    "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/73a52e84-e722-11f1-90e2-cde2762dc200/0/1-1_M_6b040b9f22a9d.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "title": "Auditions de Noël",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Jeune public",
-      "Musiques actuelles"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "de 14h à 18h",
-    "place": "MJC Desforges",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b3959b96e9847ac8f022.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "serieUuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0a93f6ec-ea69-11f1-83e3-5152a2bd22c9/0/ORIGINE_M_6b0989dd902fd.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9-j2",
-    "title": "Auditions de Noël",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Jeune public",
-      "Musiques actuelles"
-    ],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "",
-    "schedule": "de 14h à 18h",
-    "place": "MJC Desforges",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b3959b96e9847ac8f022.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "serieUuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0a93f6ec-ea69-11f1-83e3-5152a2bd22c9/0/ORIGINE_M_6b0989dd902fd.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9-j3",
-    "title": "Auditions de Noël",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Jeune public",
-      "Musiques actuelles"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "de 14h à 18h",
-    "place": "MJC Desforges",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b3959b96e9847ac8f022.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "serieUuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0a93f6ec-ea69-11f1-83e3-5152a2bd22c9/0/ORIGINE_M_6b0989dd902fd.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9-j4",
-    "title": "Auditions de Noël",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert",
-      "Jeune public",
-      "Musiques actuelles"
-    ],
-    "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "de 14h à 18h",
-    "place": "MJC Desforges",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/b3959b96e9847ac8f022.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "serieUuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
-    "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0a93f6ec-ea69-11f1-83e3-5152a2bd22c9/0/ORIGINE_M_6b0989dd902fd.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "title": "On vous dit tout sur ... composer la nature",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "12h30 - 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/5363dc7c9a1491dbc54f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-composer-la-nature/"
-    ],
-    "serieUuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d/0/1-1_M_6ac39f54604a9.jpeg"
-  },
-  {
-    "uuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d-j2",
-    "title": "On vous dit tout sur ... composer la nature",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "",
-    "schedule": "12h30 - 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/5363dc7c9a1491dbc54f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-composer-la-nature/"
-    ],
-    "serieUuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d/0/1-1_M_6ac39f54604a9.jpeg"
-  },
-  {
-    "uuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d-j3",
-    "title": "On vous dit tout sur ... composer la nature",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "12h30 - 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/5363dc7c9a1491dbc54f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-composer-la-nature/"
-    ],
-    "serieUuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d/0/1-1_M_6ac39f54604a9.jpeg"
-  },
-  {
-    "uuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d-j4",
-    "title": "On vous dit tout sur ... composer la nature",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "12h30 - 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/5363dc7c9a1491dbc54f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-composer-la-nature/"
-    ],
-    "serieUuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
-    "addedAt": "2026-10-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d/0/1-1_M_6ac39f54604a9.jpeg"
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/51b22096-8441-11f1-9937-ed57dd04d43d/0/ORIGINE_M_6a5e268e6d54f.jpeg"
   },
   {
     "uuid": "71cc7076-d904-11f1-ae92-fbe25bd79b18",
@@ -6963,1178 +1138,60 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-les-histoires-de-josee/"
     ],
     "addedAt": "2026-11-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6090ccfc-d900-11f1-95c2-0b53a94e73e6/0/1-1_M_6aec54efb2ca0.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "dn-28256",
-    "title": "Spectacle, représentation - Contes - Médiathèque Haut du Lièvre",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/67117b341d42b7a78d53.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-contes-mediatheque-haut-du-lievre/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019974/8675fc9bd7856be3-800x520.webp",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "dn-28391",
-    "title": "Musique - L'Attaque - Compagnie Triadique",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/43534c49d296f6d9fcca.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/musique-lattaque-compagnie-triadique/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-15",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020794/d4bee96235f6b1cf-800x520.webp"
-  },
-  {
-    "uuid": "fb-2626088441197194",
-    "title": "Micro-Folie - Visite libre Collection \"Résidence Royales Européennes\"",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 14:30",
-    "schedule": "14h30",
-    "place": "2 rue de Malines",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2626088441197194.jpg",
-    "url": "https://www.facebook.com/events/2626088441197194/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.vandoeuvre.fr/evenement/visite-libre-collection-residences-royales-europeennes-2/"
     ],
-    "addedAt": "2026-12-10"
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6090ccfc-d900-11f1-95c2-0b53a94e73e6/0/1-1_M_6aec54efb2ca0.jpeg"
   },
   {
-    "uuid": "vdv-29754",
-    "title": "Heure musicale – Instruments à Cordes",
-    "category": "autre",
-    "subcats": [
-      "Famille"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "19h",
-    "place": "Château du Charmois",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/heure-musicale-instruments-a-cordes-2/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-06",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
-  },
-  {
-    "uuid": "vdv-29804",
-    "title": "Concert Chœur d’enfants et maitrise conservatoire Nancy",
-    "category": "autre",
-    "subcats": [
-      "Famille"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "18h30",
-    "place": "Auditorium Nicole Clément",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/concert-choeur-denfants-et-maitrise-conservatoire-nancy/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-14",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6328286",
-    "title": "Conférences Ahce",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-21",
-    "dateText": "Du 16 au 21 décembre 2026",
-    "schedule": "",
-    "place": "1er étage du Commun sud du Château",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/6c35e9cf0463675dd449.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6328286-conferences-ahce",
-    "source": "alentoor",
-    "description": "Le mercredi 9 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, M René Duren nous présentera: L'OPERA BOUFFE D'OFFENBACH \"ORPH2E AUX ENFERS\". Le mercredi 16 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, nous partagerons nos regards sur des photos. Diego Ropele animera la soirée. Chacun pourra s'exprimer à propos d'une photo de son choix. Le 21 décembre une journée gastronomie et histoire est organisée par Daniel Halfinger et Diego Ropele;si vous voulez par",
-    "street": "Place de la 2ème Dc",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-29",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/2d/58/2d586a8ca9fcd681b39147c5529a0c74ce2dd33b1569b7a12e0cb02ccbddb36d-large.jpg"
-  },
-  {
-    "uuid": "al-6426381",
-    "title": "Ateliers de l’Eco Appart",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "",
-    "place": "13 rue Elizabeth Charlotte",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/d0185d53f959c037a1eb.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6426381-ateliers-de-l-eco-appart",
-    "source": "alentoor",
-    "description": "Atelier prévention : les dangers domestiques\nDe 10h à 11h ou de 11h à 12h\nSur réservation. Places limitées.03 83 89 16 83 accueil.ecoappart@gmail.com\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "13 rue Elizabeth Charlotte",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-10-14",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/3b/0f/3b0fe8136acc5940fd58307e459d8e52629112e35b074edfdeff2e0c66547fcf-large.jpg"
-  },
-  {
-    "uuid": "al-6522051",
-    "title": "Spectacle Tota Compania - Coloriez-moi",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "11h",
-    "place": "Centre culturel Vauban",
-    "city": "Toul",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/590c138f10d04c5a2ce9.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6522051-spectacle-tota-compania-coloriez-moi",
-    "source": "alentoor",
-    "description": "\"Hé ! Hé ? ... Tu te sens perdu ? ... Tout s'embrouille dans ta tête ? ... Et dans ton coeur tout se bouscule ? ... Ooooooh c'est la pagaille, hein ? ... Tes émotions sont toutes mélangées, ton coeur est un vrai fourre-tout !\"\n\nIl se sent perdu. Il a une indigestion d'émotions.\nTout se percute et se bouscule et se chahute dans sa tête.\nC'est le bazar dans son coeur.\nUne seule solution : RANGER.\nRanger, trier, bien séparer.\nLa joie. La tristesse. La peur, la colère, la sérénité.\nFaire de la place",
-    "street": "3 rue des Anciens Combattants d'Afrique du Nord",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/2b/f0/2bf017232a431009f7f44b9232cfca9efa5c75a90529cb63770cdb03cb2fc4ca-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "fb-2213346832936438",
-    "title": "Scène ouverte de mi-saison VCMF",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 18:00",
-    "schedule": "18h",
-    "place": "Vous Connaissez Ma Femme?",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2213346832936438.jpg",
-    "url": "https://www.facebook.com/events/2213346832936438/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1029374282888383",
-    "title": "🎶 BLIND TEST – MERCREDI 16 DÉCEMBRE 🍻",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 18:00",
-    "schedule": "18h",
-    "place": "12 rue D’Albertville",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "affiches-auto/fb-1029374282888383-2026-12-16-ir85tl.svg",
-    "url": "https://www.facebook.com/events/1029374282888383/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "autoPoster": true,
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1730675075293235",
-    "title": "Ouverture de votre nouveau magasin",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 07:00",
-    "schedule": "7h",
-    "place": "12 rue du Morvan",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1730675075293235.jpg",
-    "url": "https://www.facebook.com/events/1730675075293235/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1140820902153619",
-    "title": "STAND UP 🎤- HAPPENING MIC 🔥 - 3 CAGEOTS",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 20:00",
-    "schedule": "20h",
-    "place": "17 place Henri Mengin",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1140820902153619.jpg",
-    "url": "https://www.facebook.com/events/1140820902153619/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-2136919780274457",
-    "title": "Exposition photos \" L'environnement \"",
-    "category": "exposition",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 14:00",
-    "schedule": "14h",
-    "place": "",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2136919780274457.jpg",
-    "url": "https://www.facebook.com/events/2136919780274457/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-4170411066595399",
-    "title": "🎵 Blind Test du BBC #15",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 20:30",
-    "schedule": "20h30",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/4170411066595399.jpg",
-    "url": "https://www.facebook.com/events/4170411066595399/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1076318525462991",
-    "title": "Éveil créatif : Art & Lecture (5-8 ans)",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "16 déc. à 15:30",
-    "schedule": "15h30",
-    "place": "12 rue Jean Jaurès",
-    "city": "Neuves-Maisons",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1076318525462991.jpg",
-    "url": "https://www.facebook.com/events/1076318525462991/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "essey-atelier-sante-intime-tout-savoir-sur-les-regles-et-les-protections-periodiques",
-    "title": "Atelier santé intime : tout savoir sur les règles et les protections périodiques",
-    "category": "activite",
-    "subcats": [
-      "Santé"
-    ],
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "dateText": "",
-    "schedule": "14h à 16h",
-    "place": "Espace Pierre de Lune",
-    "city": "Essey-lès-Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/f0471be0dfc202b7f743.jpg",
-    "url": "https://www.esseylesnancy.fr/agenda/atelier-sante-intime-tout-savoir-sur-les-regles-et-les-protections-periodiques",
-    "source": "essey",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_501726947.jpeg?itok=S497Fwpz"
-  },
-  {
-    "uuid": "9c8fa586-f316-11f1-ba09-054fd2921a31",
-    "title": "Le Jeu de Rôle sur Table - Conférence de Corentin Boulay",
-    "category": "conference",
-    "subcats": [
-      "Conférence - Rencontre"
-    ],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "Jeudi 17 décembre 2026",
-    "schedule": "de 18h à 20h",
-    "place": "Forum - IRTS de Lorraine - Nancy",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/2e41c838ee160ae91587.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9c8fa586-f316-11f1-ba09-054fd2921a31",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conference-le-jeu-de-role-sur-table-cycle-mediations/",
-      "https://www.facebook.com/events/4639138912997935/"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9c8fa586-f316-11f1-ba09-054fd2921a31/0/ORIGINE_M_6b18190ab54f9.jpeg"
-  },
-  {
-    "uuid": "8dfbf00e-ac5a-11f1-a69c-b58ae7c788fd",
-    "title": "Marc Levy",
-    "category": "conference",
-    "subcats": [
-      "Rencontre",
-      "Evénement"
-    ],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "Jeudi 17 décembre 2026",
-    "schedule": "18h30",
-    "place": "Salle Poirel",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/07b4edbf702d0cc4b4a7.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=8dfbf00e-ac5a-11f1-a69c-b58ae7c788fd",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conference-marc-levy/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=8dfbf00e-ac5a-11f1-a69c-b58ae7c788fd",
-      "https://www.facebook.com/events/2640498449727248/",
-      "https://www.facebook.com/events/2532770623886758/"
-    ],
-    "addedAt": "2026-09-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/8dfbf00e-ac5a-11f1-a69c-b58ae7c788fd/0/ORIGINE_M_6aa16d22dfff9.jpeg"
-  },
-  {
-    "uuid": "cx-scene-ouverte-7-1",
-    "title": "Scène Ouverte #7",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle"
-    ],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "Le jeudi 17 décembre 2026",
-    "schedule": "",
-    "place": "Théâtre La Voyageuse",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/7d3fee4fee030dbe1334.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/scene-ouverte-7-1",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-scene-ouverte-7/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Autres-spectacles/Lorraine/Meurthe-et-moselle/Nancy/2026/12/17/Scene-ouverte-7"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b0fe404202cd-scene-ouverte-7.jpg"
-  },
-  {
-    "uuid": "dn-28392",
-    "title": "Bal - Jeudi night fever",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/191aa63aaf9c0b166c41.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/bal-jeudi-night-fever/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-15",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020810/30bc3e31cd716c1b-800x520.webp",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6532571",
-    "title": "Restitution du projet 'Tisser le commun' avec Morgane Britscher",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "",
-    "schedule": "de 15h10 à 17h",
-    "place": "Ehpad les Acacias",
-    "city": "Delme",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/f42c07fd0ed530fd4f11.jpg",
-    "url": "https://www.alentoor.fr/delme/agenda/6532571-restitution-du-projet-tisser-le-commun-avec-morgane-britscher",
-    "source": "alentoor",
-    "description": "Le 17 décembre 2026, Morgane Britscher, la classe de 3e CHAAP du collège de Delme et les résidents de la maison de retraite vous convient à l’EHPAD les Acacias à Delme de 15h10 à 17h pour l’inauguration de l’œuvre participative \"Tisser le commun\".\n\nAu programme, auront lieu la présentation de l’œuvre collective, une lecture de l’artiste, des prises de parole des collégiens et des résidents. L’après-midi se clôturera par un kaffeklatsch, un grand goûter collectif.\n\nProposée par l’artiste Morgane",
-    "street": "Quartier des Acacias",
-    "postalCode": "57590",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/f3/bb/f3bbef3a086f335518b204443ec66964fa8afb74263cf249ffbead240c45e53c-large.jpg"
-  },
-  {
-    "uuid": "al-6524288",
-    "title": "Mjc - Gala de danses de décembre",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "",
-    "schedule": "19h",
-    "place": "Salle Jean-Ferrat",
-    "city": "Foug",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/749521c0962ed71f1ff1.jpg",
-    "url": "https://www.alentoor.fr/foug/agenda/6524288-mjc-gala-de-danses-de-decembre",
-    "source": "alentoor",
-    "description": "Laissez-vous emporter par la puissance, l'énergie brute et l'élégance de la danse !\n\nLe mouvement se fait musique et le corps devint rythme. À travers des chorégraphies intenses et vibrantes, nos danseurs vous invitent à un voyage au coeur de la danse. Entre isolations précises, envolées lyriques et énergie débordante, chaque tabeau raconte une histoire, chaque geste libère une émotion.\n\nUn spectale généreux, captivant et résolment moderne qui vous donnera un folle envie de bouger !\n\nType de pub",
-    "street": "Rue du Général Leclerc - impasse de la Boisette",
-    "postalCode": "54570",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/cd/92/cd92916fadf49b4457dd23be3e3a9f001398f040d2e80e3978a65ffd13b4e969-large.jpg"
-  },
-  {
-    "uuid": "fb-1162039002898471",
-    "title": "My SBK ● Spéciale huitres 🦪 ● by DJ PA 🎧",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "17 déc. à 19:30",
-    "schedule": "19h30",
-    "place": "My Beers Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1162039002898471.jpg",
-    "url": "https://www.facebook.com/events/1162039002898471/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-2621892178274645",
-    "title": "TABLE RONDE - Sécurité Routière",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "17 déc. à 14:00",
-    "schedule": "14h",
-    "place": "80 Boulevard Foch",
-    "city": "Laxou",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2621892178274645.jpg",
-    "url": "https://www.facebook.com/events/2621892178274645/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-2634664027007656",
-    "title": "Under Cover Duo I Pères Peinards I 19h30",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "dateText": "17 déc. à 19:30",
-    "schedule": "19h30",
-    "place": "17 Rue du Pont-Mouja",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2634664027007656.jpg",
-    "url": "https://www.facebook.com/events/2634664027007656/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "57a2393a-ea69-11f1-9f50-ef58584ab72d",
-    "title": "Blanches",
-    "category": "spectacle",
-    "subcats": [
-      "Théâtre"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "Vendredi 18 décembre 2026",
-    "schedule": "de 21h à 22h15",
-    "place": "Théâtre La Foucotte",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/ed8fa42b2a5871f078d3.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=57a2393a-ea69-11f1-9f50-ef58584ab72d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-blanches/"
-    ],
-    "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/57a2393a-ea69-11f1-9f50-ef58584ab72d/0/ORIGINE_M_6b098a5ecfe67.jpeg"
-  },
-  {
-    "uuid": "1d325ed2-f4a1-11f1-ac48-17007f48fc33",
-    "title": "Concert au marché bio de Jean-Michel Moog & Son Bâtard",
+    "uuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9-j4",
+    "title": "Auditions de Noël",
     "category": "musiques-actuelles",
     "subcats": [
       "Concert",
+      "Jeune public",
       "Musiques actuelles"
     ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "Vendredi 18 décembre 2026",
-    "schedule": "de 16h à 19h",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/6d89de3d8c8a337d2ed6.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=1d325ed2-f4a1-11f1-ac48-17007f48fc33",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/1d325ed2-f4a1-11f1-ac48-17007f48fc33/0/ORIGINE_M_6b1aaee83ec49.jpeg"
-  },
-  {
-    "uuid": "25d7ad38-e8af-11f1-bb99-b504bc46037f",
-    "title": "Conférence-débat : Les perspectives de valorisation du bois local de la forêt de Haye",
-    "category": "conference",
-    "subcats": [
-      "Conférence - Rencontre",
-      "La nature dans la ville"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "Vendredi 18 Décembre 2026",
-    "schedule": "de 8h30 à 12h30",
-    "place": "Amphithéâtre Cuénot (Muséum-Aquarium de Nancy)",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/fab3316cb25c5e586e2e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=25d7ad38-e8af-11f1-bb99-b504bc46037f",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/conference-debat-les-perspectives-de-valorisation-du-bois-local-de-la-foret-de-haye/",
-      "https://www.destination-nancy.com/fete-manifestation/conference-debat-les-perspectives-de-valorisation-du-bois-local-de-la-foret-de-haye-2/"
-    ],
-    "addedAt": "2026-11-26",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/25d7ad38-e8af-11f1-bb99-b504bc46037f/0/1-1_M_6b06a5f57058a.jpeg"
-  },
-  {
-    "uuid": "faa7c3b2-ab61-11f1-b841-cfa5bd1b075c",
-    "title": "Jeunes talents - Musique de chambre",
-    "category": "musique-classique",
-    "subcats": [
-      "Audition d'élèves"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "Vendredi 18 décembre 2026 - 18h30",
-    "schedule": "18h30",
-    "place": "Conservatoire régional du Grand Nancy",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/86ee3b8b8928b9e0915f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=faa7c3b2-ab61-11f1-b841-cfa5bd1b075c",
-    "addedAt": "2026-09-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/faa7c3b2-ab61-11f1-b841-cfa5bd1b075c/0/1-1_M_6a9fcc1c734e1.jpeg"
-  },
-  {
-    "uuid": "cx-l-homme-parfait-n-existe-pas-1",
-    "title": "L'homme parfait n'existe pas !",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle",
-      "Humour",
-      "Théâtre"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "Le vendredi 18 décembre 2026",
-    "schedule": "",
-    "place": "La salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/c0be145de2e43e1531ab.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/l-homme-parfait-n-existe-pas-1",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=2be19c50-e195-11f1-912f-c95c8cb471d8",
-      "https://www.lorraineaucoeur.com/evt-42397/theatre-l-homme-parfait-n-existe-pas-a-nancy/meurthe-et-moselle-nancy/theatre",
-      "https://www.facebook.com/events/1047286128390086/"
-    ],
-    "addedAt": "2026-11-20",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6afa402f04c81-l-homme-parfait-n-existe-pas.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "8cf0cf14-85c1-11f1-9efa-6dc95265f5ca",
-    "title": "Ça répète à Nancy - Déferlantes - Cie Logos",
-    "category": "spectacle",
-    "subcats": [
-      "Théâtre"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "Le 18 décembre 2026",
-    "schedule": "",
-    "place": "Théâtre de Mon désert",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/71ccb33133d62482bcf7.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=8cf0cf14-85c1-11f1-9efa-6dc95265f5ca",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-nos-deferlantes-compagnie-logos/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=8cf0cf14-85c1-11f1-9efa-6dc95265f5ca",
-      "https://www.facebook.com/events/1010071594994397/"
-    ],
-    "addedAt": "2026-07-27",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/8cf0cf14-85c1-11f1-9efa-6dc95265f5ca/0/1-1_M_6a60ac5105692.jpeg"
-  },
-  {
-    "uuid": "vdv-12208",
-    "title": "Concert d’hiver de l’EmMV",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Salle des Fêtes",
-    "city": "Vandœuvre-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/a71c6bd60dd84defa7b1.jpg",
-    "url": "https://www.vandoeuvre.fr/evenement/concert-dhiver-de-lemmv/",
-    "source": "vandoeuvre",
-    "addedAt": "2026-11-06",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2021/10/concert-hiver-emmv.jpg"
-  },
-  {
-    "uuid": "al-6526607",
-    "title": "Conférence - Buffet \"Fêtes et traditions de Noël en Lorraine\"",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "19h",
-    "place": "Hôtel de Ville",
-    "city": "Toul",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/ec0274fd3edb03fe32bb.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6526607-conference-buffet-fetes-et-traditions-de-noel-en-lorraine",
-    "source": "alentoor",
-    "description": "Au coin du feu, près du ssapin: les fêtes de Noël se vivent, accompagnées de rituels et traditions qui se transmettent au fil des générations.\n\nThomas Riboulet nous invite à redécouvrir ces fêtes en particularismes locaux. Et pourquoi pas les faire renaître quelques jours plus tard lors du reveillon de Noël !\n\nConférence seule : gratuit\nBuffet : payant\n\nType de public : Tout public",
-    "street": "13 rue de Rigny",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-10",
-    "altUrls": [
-      "https://www.alentoor.fr/toul/agenda/6517392-conference-buffet-les-fetes-et-traditions-de-noel"
-    ],
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/72/6c/726cedaf528a4ce3eeddeecbe79b8a8c6d069963cae9b729c0920418b6edc3a6-large.jpg"
-  },
-  {
-    "uuid": "al-6295317",
-    "title": "Spectacle équestre : le Noël du Chat Botté",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "",
-    "place": "Entree Par Flavigny Sur Moselle",
-    "city": "Benney",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/ecaa5948441c9e987511.jpg",
-    "url": "https://www.alentoor.fr/benney/agenda/6295317-spectacle-equestre-le-noel-du-chat-botte",
-    "source": "alentoor",
-    "description": "La nuit de Noël, un jeune homme reçoit en cadeau de son père… un chat particulier.\nDoué de la parole et se comportant comme un humain, il propose, afin d’améliorer la condition de son maître, d’en faire le marquis de Carabas avec la promesse qu’il épousera la fille du roi, le lendemain, jour de Noël, en échange d’un sac et… d’un chapeau.\nMais pour cela, il va lui falloir vivre mille péripéties et affronter tous les dangers en usant de ruse et de malice… Une histoire de Noël magique, féérique, mo",
-    "street": "Entree Par Flavigny Sur Moselle",
-    "postalCode": "54740",
-    "fetchedAt": "2026-12-10",
-    "serieUuid": "al-6295317",
-    "addedAt": "2026-08-20",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/99/36/99361eb396df63b6d089a6222fee66405ca3739af3502aef7d96f0b719d93392-large.jpg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "al-6295317-j2",
-    "title": "Spectacle équestre : le Noël du Chat Botté",
-    "category": "spectacle",
-    "subcats": [],
     "date": "2026-12-19",
     "endDate": "2026-12-19",
     "dateText": "",
-    "schedule": "",
-    "place": "Entree Par Flavigny Sur Moselle",
-    "city": "Benney",
-    "free": false,
+    "schedule": "de 14h à 18h",
+    "place": "MJC Desforges",
+    "city": "Nancy",
+    "free": true,
     "reservation": false,
-    "image": "images/c/ecaa5948441c9e987511.jpg",
-    "url": "https://www.alentoor.fr/benney/agenda/6295317-spectacle-equestre-le-noel-du-chat-botte",
-    "source": "alentoor",
-    "description": "La nuit de Noël, un jeune homme reçoit en cadeau de son père… un chat particulier.\nDoué de la parole et se comportant comme un humain, il propose, afin d’améliorer la condition de son maître, d’en faire le marquis de Carabas avec la promesse qu’il épousera la fille du roi, le lendemain, jour de Noël, en échange d’un sac et… d’un chapeau.\nMais pour cela, il va lui falloir vivre mille péripéties et affronter tous les dangers en usant de ruse et de malice… Une histoire de Noël magique, féérique, mo",
-    "street": "Entree Par Flavigny Sur Moselle",
-    "postalCode": "54740",
-    "fetchedAt": "2026-12-10",
-    "serieUuid": "al-6295317",
-    "addedAt": "2026-08-20",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/99/36/99361eb396df63b6d089a6222fee66405ca3739af3502aef7d96f0b719d93392-large.jpg",
+    "image": "images/c/b3959b96e9847ac8f022.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
+    "serieUuid": "0a93f6ec-ea69-11f1-83e3-5152a2bd22c9",
+    "addedAt": "2026-11-28",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "fb-2445248109637781",
-    "title": "Alex Vizorek \"Deux 1/2\"",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 20:30",
-    "schedule": "20h30",
-    "place": "Place Ernest Poirson",
-    "city": "Neuves-Maisons",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2445248109637781.jpg",
-    "url": "https://www.facebook.com/events/2445248109637781/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.alentoor.fr/neuves-maisons/agenda/6390216-alex-vizorek-deux-1-2-tournee"
     ],
-    "addedAt": "2026-11-12"
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0a93f6ec-ea69-11f1-83e3-5152a2bd22c9/0/ORIGINE_M_6b0989dd902fd.jpeg"
   },
   {
-    "uuid": "al-6517355",
-    "title": "Concert des Orchestres de Noël - Mjc de Toul",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "18h30",
-    "place": "Cinéma Citéa",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/cd7db7f2d512f16bb269.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6517355-concert-des-orchestres-de-noel-mjc-de-toul",
-    "source": "alentoor",
-    "description": "Du rock survolté aux envolées classiques, du swing, du jazz à la nostalgie de l'accordéon, tous soutenus par les voix envoûtantes de la chorale et la jeunesse de l'Orchestre à l'École ... Il y en aura pour tous les goûts !\n\nNos musiciens et chanteurs se réunissent sur une même scène pour un concert unique, dynamique et festif. Venez célébrer la fin d'année dans une ambiance chaleureuse et mélodieuse !\n\nGratuit\n\nType de public : Tout public",
-    "street": "12 rue de Rigny",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/7f/7c/7f7c36ef8cce0bcbb0fdd34c8f950608ed116e4008fc161d46a295e578fa758d-large.jpg"
-  },
-  {
-    "uuid": "al-6522018",
-    "title": "Concert - Orcherstres de Noël",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Cinéma Citéa",
-    "city": "Toul",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/9ddc330b120487fd60e9.jpg",
-    "url": "https://www.alentoor.fr/toul/agenda/6522018-concert-orcherstres-de-noel",
-    "source": "alentoor",
-    "description": "Du rock survolté aux envolées classiques, du swing du jazz à la nostalgie de l'accordéon, tous soutenus par les voix envoutantes de la chorale et la jeunesse de l'Orchestre à l'École... Il y en aura pour tout les goûts !\n\nNos musiciens et chanteurs se réunissent sur une même scène pour un concert unique, dynamique et festif. Venez célébrerla fin d'année dans une ampbiance chaleureuse et mélodieuse !\n\nType de public : Tout public",
-    "street": "12 rue de Rigny",
-    "postalCode": "54200",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/28/5f/285f2f9adb15a741a330a570d9e01d6d19177da78b4f2d1f6da003a88e2f6e16-large.jpg"
-  },
-  {
-    "uuid": "al-6489896",
-    "title": "Noël des Restos !",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "de 20h à 21h",
-    "place": "8 rue Jules Ferry",
-    "city": "Dieulouard",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/9d8184c924380ebaaabf.jpg",
-    "url": "https://www.alentoor.fr/dieulouard/agenda/6489896-noel-des-restos",
-    "source": "alentoor",
-    "description": "Les élèves du Conservatoire ont le plaisir de vous inviter au \"Concert de Noël des Restos\", un moment musical chaleureux placé sous le signe du partage et de la solidarité.\n\nA l'entrée, une collecte de denrées et produits au bénéfice des Restos du Cœur est proposée.\n\nNous vous attendons nombreux pour partager cette magie de Noël avec les Restos !\n\nType de public : Tout public",
-    "street": "8 rue Jules Ferry",
-    "postalCode": "54380",
-    "fetchedAt": "2026-11-19",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/c0/06/c00652eb685670f3e2943caf5c413b4bd79da905bf9a8dd043b3de1c454d6e80-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "al-6500329",
-    "title": "Il faut bruler maman",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-22",
-    "dateText": "Du 18 au 22 décembre 2026",
-    "schedule": "",
-    "place": "2 rue Poincaré",
-    "city": "Château-Salins",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/05cee2b9460276f3a46e.jpg",
-    "url": "https://www.alentoor.fr/chateau-salins/agenda/6500329-il-faut-bruler-maman",
-    "source": "alentoor",
-    "description": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "2 rue Poincaré",
-    "postalCode": "57170",
-    "fetchedAt": "2026-11-26",
-    "addedAt": "2026-11-26",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/16/94/1694a33427e449790d6c502096ad38d9ab877aeabf742b8663b7550d356d0a51-large.jpg"
-  },
-  {
-    "uuid": "al-6512313",
-    "title": "Soirée blind test",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "de 20h30 à 23h",
-    "place": "Salon des Halles",
-    "city": "Lunéville",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/98c613690a0456bfda8c.jpg",
-    "url": "https://www.alentoor.fr/luneville/agenda/6512313-soiree-blind-test",
-    "source": "alentoor",
-    "description": "Organisée par la Ville de Lunéville pour les 12 – 18 ans. Animation par DJ PPG\nBuvette sur place Ouverture des portes à 20h. Inscription via le QR Code site de la Mairie de Lunéville ou sur https://my.weezevent.com/blind-test-28\nEntrée gratuite.\n\nType de public : Jeune public\nAnimaux acceptés : Non",
-    "street": "1 place Léopold",
-    "postalCode": "54300",
-    "fetchedAt": "2026-12-03",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/ea/88/ea88585377ace2fb853e7bc348c5530c3ab5474be186a838fba6c45a740a1717-large.jpg",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-946075784805964",
-    "title": "À QUI LA FAUTE - Ludres (54)",
-    "category": "autre",
-    "subcats": [
-      "Théâtre boulevard"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 20:00",
-    "schedule": "20h",
-    "place": "Espace chaudeau Ludres",
-    "city": "Ludres",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/946075784805964.jpg",
-    "url": "https://www.facebook.com/events/946075784805964/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.alentoor.fr/ludres/agenda/6078304-a-qui-la-faute-tournee",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-boulevard/Lorraine/Meurthe-et-moselle/Ludres/2026/12/18/A-qui-la-faute"
-    ],
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "lcn-marche-bio-et-local-concert-mensuel-jean-michel-moog-son-batard",
-    "title": "Marché bio et local",
+    "uuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d-j4",
+    "title": "On vous dit tout sur ... composer la nature",
     "category": "activite",
     "subcats": [
-      "Rendez-vous",
-      "Halle ouverte",
-      "Electro",
-      "Jazz"
+      "Visite guidée"
     ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
     "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
+    "schedule": "12h30 - 13h30",
+    "place": "Musée des Beaux-Arts",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/f0f3e21a2b1ae70bfb92.jpg",
-    "url": "https://lautrecanalnancy.fr/agenda/marche-bio-et-local-concert-mensuel-jean-michel-moog-son-batard",
-    "source": "autre-canal",
-    "addedAt": "2026-10-31",
-    "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/20251020_valentine_laurent_-_marche_bio_clautre_canal_web6.jpg?itok=5ldoYiVj"
-  },
-  {
-    "uuid": "fb-1675834110999234",
-    "title": "RELEASE PARTY! | Bisou bisou cœur cœur (+ Seresta)",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 19:00",
-    "schedule": "19h",
-    "place": "La Fabrique de Bière à Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1675834110999234.jpg",
-    "url": "https://www.facebook.com/events/1675834110999234/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1150189054602027",
-    "title": "🎶 [ CONCERT GOSPEL • Clôture des Nuits de Saint Nicolas ] 🌟",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 20:00",
-    "schedule": "20h",
-    "place": "Le Kiosque",
-    "city": "Saint-Nicolas-de-Port",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1150189054602027.jpg",
-    "url": "https://www.facebook.com/events/1150189054602027/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-2187536788574597",
-    "title": "OUVERTURE D’ATELIERS HOUDEMONT CŒUR DE VILLAGE",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 10:00",
-    "schedule": "10h",
-    "place": "Rue du Général de Gaulle",
-    "city": "Houdemont",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/2187536788574597.jpg",
-    "url": "https://www.facebook.com/events/2187536788574597/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1153724410802794",
-    "title": "Soirée SBK STYLE 🎬 @COOKOON",
-    "category": "festival",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 21:30",
-    "schedule": "21h30",
-    "place": "Le Cookoon Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1153724410802794.jpg",
-    "url": "https://www.facebook.com/events/1153724410802794/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1183735727486773",
-    "title": "Rencontre d'échecs - Nancy - L'échiquier Nancy",
-    "category": "conference",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 19:00",
-    "schedule": "19h",
-    "place": "9 Rue de la Commanderie",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1183735727486773.jpg",
-    "url": "https://www.facebook.com/events/1183735727486773/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-28857453673954794",
-    "title": "Murder Party Noël - Qui a tué le Père Noël",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. - 20 déc.",
-    "schedule": "",
-    "place": "93 Avenue de Metz",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/28857453673954794.jpg",
-    "url": "https://www.facebook.com/events/28857453673954794/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
-    "uuid": "fb-1830307664756615",
-    "title": "EVENEMENT PRIVÉ AVEC MAXICOFFEE",
-    "category": "autre",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "18 déc. à 12:00",
-    "schedule": "12h",
-    "place": "Pont-Saint-Vincent",
-    "city": "Pont-Saint-Vincent",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1830307664756615.jpg",
-    "url": "https://www.facebook.com/events/1830307664756615/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "lx-don-du-sang-1",
-    "title": "DON DU SANG",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "",
-    "place": "Salle Pierre Juillière",
-    "city": "Laxou",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/ee1b1fcbe41f59ee2f70.jpg",
-    "url": "https://www.laxou.fr/fr/agenda/don-du-sang-1_-d.html",
-    "source": "laxou",
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.laxou.fr/globalflexit/images/img_base/agendas/296/1200_630_7_2don-du-sang-dec2026.png"
+    "image": "images/c/5363dc7c9a1491dbc54f.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-composer-la-nature/"
+    ],
+    "serieUuid": "75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d",
+    "addedAt": "2026-10-06",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/75f1fc8a-c0bc-11f1-8c6d-4568fd2aba2d/0/1-1_M_6ac39f54604a9.jpeg"
   },
   {
     "uuid": "9e0c07d6-d905-11f1-8871-e78543f8b432",
@@ -8174,10 +1231,10 @@ const EVENTS = [
     "image": "images/c/aea63523093717f859c6.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2fec226a-d908-11f1-8e05-918e36ba4dcf",
     "addedAt": "2026-11-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2fec226a-d908-11f1-8e05-918e36ba4dcf/0/1-1_M_6aec6201dd6a3.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2fec226a-d908-11f1-8e05-918e36ba4dcf/0/1-1_M_6aec6201dd6a3.jpeg"
   },
   {
     "uuid": "ff868a9a-f2e6-11f1-aa0d-6d197f0b0d05",
@@ -8198,10 +1255,10 @@ const EVENTS = [
     "image": "images/c/c8e78892f5b86e08f72e.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=ff868a9a-f2e6-11f1-aa0d-6d197f0b0d05",
     "addedAt": "2026-12-09",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ff868a9a-f2e6-11f1-aa0d-6d197f0b0d05/0/ORIGINE_M_6b17c928e75af.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ff868a9a-f2e6-11f1-aa0d-6d197f0b0d05/0/ORIGINE_M_6b17c928e75af.jpeg"
   },
   {
     "uuid": "39325c82-f3e2-11f1-b7b0-c7b793af4849",
@@ -8224,10 +1281,10 @@ const EVENTS = [
     "image": "images/c/e5233c2b2c6a5901cb54.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=39325c82-f3e2-11f1-b7b0-c7b793af4849",
     "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/39325c82-f3e2-11f1-b7b0-c7b793af4849/0/ORIGINE_M_6b196ea557734.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/39325c82-f3e2-11f1-b7b0-c7b793af4849/0/ORIGINE_M_6b196ea557734.jpeg"
   },
   {
     "uuid": "2f90f80e-e1d7-11f1-ab40-5fcd1ebc2c59",
@@ -8250,10 +1307,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-saint-nicolas-dans-les-quartiers-haussonville/"
     ],
     "addedAt": "2026-11-17",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2f90f80e-e1d7-11f1-ab40-5fcd1ebc2c59/0/ORIGINE_M_6afb295190906.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2f90f80e-e1d7-11f1-ab40-5fcd1ebc2c59/0/ORIGINE_M_6afb295190906.jpeg"
   },
   {
     "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
@@ -8279,97 +1336,10 @@ const EVENTS = [
     ],
     "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d-j2",
-    "title": "Le voyage d'Alphonse - Cie En Verre et contre Tout",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle",
-      "Théâtre",
-      "Jeune public"
     ],
-    "date": "2026-12-20",
-    "endDate": "2026-12-20",
-    "dateText": "",
-    "schedule": "de 16h à 17h30",
-    "place": "Le Lem",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/bf452167910aef813a41.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3dc33b8c-aab7-11f1-9731-599ca991f85d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-le-voyage-dalphonse-cie-en-verre-et-contre-tout/"
-    ],
-    "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
-    "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d-j3",
-    "title": "Le voyage d'Alphonse - Cie En Verre et contre Tout",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle",
-      "Théâtre",
-      "Jeune public"
-    ],
-    "date": "2026-12-21",
-    "endDate": "2026-12-21",
-    "dateText": "",
-    "schedule": "de 16h à 17h30",
-    "place": "Le Lem",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/bf452167910aef813a41.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3dc33b8c-aab7-11f1-9731-599ca991f85d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-le-voyage-dalphonse-cie-en-verre-et-contre-tout/"
-    ],
-    "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
-    "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d-j4",
-    "title": "Le voyage d'Alphonse - Cie En Verre et contre Tout",
-    "category": "jeune-public",
-    "subcats": [
-      "Spectacle",
-      "Théâtre",
-      "Jeune public"
-    ],
-    "date": "2026-12-22",
-    "endDate": "2026-12-22",
-    "dateText": "",
-    "schedule": "de 16h à 17h30",
-    "place": "Le Lem",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/bf452167910aef813a41.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3dc33b8c-aab7-11f1-9731-599ca991f85d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-le-voyage-dalphonse-cie-en-verre-et-contre-tout/"
-    ],
-    "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
-    "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg",
-    "tags": [
-      "famille"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg"
   },
   {
     "uuid": "cdf2beb8-cc2d-11ef-b0b9-6b0dd017c0e1",
@@ -8389,14 +1359,13 @@ const EVENTS = [
     "image": "images/c/dba3cb68136b19133796.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cdf2beb8-cc2d-11ef-b0b9-6b0dd017c0e1",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-les-ptites-experiences-mesure-moi-si-tu-peux/",
       "https://www.alentoor.fr/jarville-la-malgrange/agenda/6453726-ateliers-stages-de-loisirs-les-p-tites-experiences-mesure-moi-si-tu-peux"
     ],
     "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cdf2beb8-cc2d-11ef-b0b9-6b0dd017c0e1/0/1-1_M_6ad5bf67462c3.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cdf2beb8-cc2d-11ef-b0b9-6b0dd017c0e1/0/1-1_M_6ad5bf67462c3.jpeg"
   },
   {
     "uuid": "75b1a276-6cf9-11ee-aeb6-d574d0e49805",
@@ -8423,101 +1392,374 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/75b1a276-6cf9-11ee-aeb6-d574d0e49805/0/1-1_M_6ad76cc36cf99.jpeg"
   },
   {
-    "uuid": "dn-24640",
-    "title": "Spectacle de contes - Animo Z’Amis",
-    "category": "spectacle",
-    "subcats": [
-      "Lecture, conte"
-    ],
+    "uuid": "dn-25024",
+    "title": "En Attendant Pichon - Lancement - Programmation Artistique - Collectif Décembre",
+    "category": "autre",
+    "subcats": [],
     "date": "2026-12-19",
-    "endDate": "2026-12-19",
+    "endDate": "2026-12-31",
     "dateText": "",
     "schedule": "",
     "place": "",
     "city": "Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/f9d685682076916339e7.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/spectacle-de-contes-animo-zamis/",
+    "image": "images/c/00ebb7bd9e6e50dc486f.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/en-attendant-pichon-lancement-programmation-artistique-collectif-decembre/",
     "source": "destination-nancy",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019154/ac10590a3b4e9cce-800x520.webp"
+  },
+  {
+    "uuid": "dn-24662",
+    "title": "Théâtre La Voyageuse - Atelier Théâtre - Ados",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-06-09",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/be8b6f2f3fc7ab1fd4bb.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/theatre-la-voyageuse-atelier-theatre-ados/",
+    "source": "destination-nancy",
+    "addedAt": "2026-09-24",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019356/ca177e26802b057e-800x520.webp"
+  },
+  {
+    "uuid": "dn-24663",
+    "title": "Théâtre La Voyageuse - Atelier Théâtre - Enfant",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-06-23",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/d838daac24e833d9d88a.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/theatre-la-voyageuse-atelier-theatre-enfant/",
+    "source": "destination-nancy",
+    "addedAt": "2026-09-24",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019400/ca177e26802b057e-800x520.webp"
+  },
+  {
+    "uuid": "al-6497580",
+    "title": "Opération \"Accrochez un vœu ! \"",
+    "category": "musique-classique",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-02",
+    "dateText": "",
+    "schedule": "",
+    "place": "Destination - Office de Tourisme",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/d3dfa11ed7f1c6a3e422.jpg",
+    "url": "https://www.alentoor.fr/nancy/agenda/6497580-operation-accrochez-un-v-u",
+    "source": "alentoor",
+    "description": "L’Office de Tourisme Métropolitain de DESTINATION NANCY met un peu de magie dans l’air en célébrant les fêtes de Saint-Nicolas et de Noël dans son espace éphémère, avec des nouveautés d'exception à ne pas manquer :\nLe lancement d'une collection de boules de Noël conçues exclusivement pour DESTINATION NANCY, reflets du savoir-faire de nos artisans locaux. Cette année, découvrez la boule « Papillote », proposée par le CERFAV avec un clin d’œil à une technique verrière développée par Émile Gallé, e",
+    "street": "Place Stanislas",
+    "postalCode": "54000",
+    "fetchedAt": "2026-11-19",
     "altUrls": [
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Lectures-contes/Lorraine/Meurthe-et-moselle/Nancy/2026/12/19/Animo-z-amis"
+      "https://www.destination-nancy.com/fete-manifestation/operation-accrochez-un-voeu/"
     ],
-    "addedAt": "2026-10-12",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019284/f1ff685e25e404ea-800x520.webp",
+    "addedAt": "2026-11-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020648/2f293a6ddfb155f3-800x520.webp"
+  },
+  {
+    "uuid": "lac-42360",
+    "title": "La fin dun monde ? Regards sur la désindustrialisation",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-03-20",
+    "dateText": "Du 19 novembre 2026 au 20 mars 2027",
+    "schedule": "",
+    "place": "2 rue Jean-Baptiste Thiéry Solet",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/4df660027aa1eac05a03.jpg",
+    "url": "https://www.lorraineaucoeur.com/evt-42360/la-fin-d-un-monde-regards-sur-la-desindustrialisation/meurthe-et-moselle-nancy/exposition",
+    "source": "lorraineaucoeur",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/exposition-la-fin-dun-monde-regards-sur-la-desindustrialisation-en-meurthe-et-moselle/",
+      "https://www.alentoor.fr/nancy/agenda/6500286-exposition-la-fin-d-un-monde-regards-sur-la-desindustrialisation-en-meurthe-et-moselle"
+    ],
+    "addedAt": "2026-11-21",
+    "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42360_min.jpg"
+  },
+  {
+    "uuid": "al-6487156",
+    "title": "Le Grand Village de Saint-Nicolas",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-27",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place Charles III",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/7deaab0705980bb77a21.jpg",
+    "url": "https://www.alentoor.fr/nancy/agenda/6487156-le-grand-village-de-saint-nicolas",
+    "source": "alentoor",
+    "description": "Le Grand Village de Saint-Nicolas : là où la magie prend vie…\nChaque hiver, il y a ce moment où Nancy commence doucement à changer de visage.\n\nLes lumières s’installent, les chalets prennent place, les premières gourmandises apparaissent… et la place Charles III se transforme pour accueillir le Grand Village de Saint-Nicolas.\n\nLes Vitrines de Nancy donnent rendez-vous aux petits comme aux grands pour retrouver tout ce qui fait le charme de cette période : des chalets, des artisans, des commerçan",
+    "street": "Place Charles III",
+    "postalCode": "54000",
+    "fetchedAt": "2026-11-26",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/le-grand-village-de-saint-nicolas/"
+    ],
+    "addedAt": "2026-12-06",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737013358/bd914a57a5c47491-800x520.webp",
     "tags": [
-      "famille"
+      "incontournable",
+      "fun"
     ]
   },
   {
-    "uuid": "dn-26169",
-    "title": "Ateliers, stages de loisirs - Atelier du patrimoine",
-    "category": "activite",
+    "uuid": "al-6497594",
+    "title": "Le Hameau Gourmand de Saint-Nicolas",
+    "category": "autre",
     "subcats": [],
     "date": "2026-12-19",
-    "endDate": "2026-12-19",
+    "endDate": "2027-01-02",
     "dateText": "",
     "schedule": "",
-    "place": "",
+    "place": "Place Vaudémont",
     "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/d149557f488be5e06de9.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-du-patrimoine/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-12",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020227/01daf091032a2d7c-800x520.webp"
-  },
-  {
-    "uuid": "dn-28503",
-    "title": "Ateliers, stages de loisirs - Atelier du patrimoine - Bibliothèque Stanislas",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/175d2b5cdc0464883063.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-du-patrimoine-bibliotheque-stanislas/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020851/01daf091032a2d7c-800x520.webp"
-  },
-  {
-    "uuid": "al-6522008",
-    "title": "Concert - Tango à deux voix",
-    "category": "musiques-actuelles",
-    "subcats": [],
-    "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "16h",
-    "place": "Pôle associatif",
-    "city": "Houdemont",
     "free": true,
     "reservation": false,
-    "image": "images/c/3e07aff475fe883339e9.jpg",
-    "url": "https://www.alentoor.fr/houdemont/agenda/6522008-concert-tango-a-deux-voix",
+    "image": "images/c/d4e8881a8dc8dacf3955.jpg",
+    "url": "https://www.alentoor.fr/nancy/agenda/6497594-le-hameau-gourmand-de-saint-nicolas",
     "source": "alentoor",
-    "description": "Concert de tango à deux voix en partenariat avec la Médiathèque départementale de Meurthe-et-Moselle.\n\nVenez partager un moment musical chaleureux et laissez-vous transporter par les sonorités envoûtantes du tango, entre mélodies et complicité des voix.\n\nType de public : Tout public\nAnimaux acceptés : Non",
-    "street": "12 rue des Saules",
-    "postalCode": "54180",
-    "fetchedAt": "2026-12-03",
+    "description": "C’est ce qui s’appelle avoir plus d’un délice dans son chalet !\n\nPorté par l’association Le Grenier de Callot, ce village gourmand réunit sept échoppes tenues par les commerçants du quartier. De quoi picorer des spécialités, transformer l’apéro en repas et l’afterwork en début de soirée. Le week-end, les animations mettent aussi le terroir à l’honneur.\n\nÀ table !\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "Place Vaudémont",
+    "postalCode": "54000",
+    "fetchedAt": "2026-11-26",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-tango-a-deux-voix/"
+      "https://www.destination-nancy.com/fete-manifestation/le-hameau-gourmand-de-saint-nicolas/"
     ],
-    "addedAt": "2026-12-03",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020924/e174b5f48d90a463-800x520.webp"
+    "addedAt": "2026-11-26",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737012050/fa4838605971fd4b-800x520.webp",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "dn-28434",
+    "title": "Le Trio Gagnant - Le Village du Gouverneur",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/4ffb9cb5b7c4ff44e271.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/le-trio-gagnant-le-village-du-gouverneur/",
+    "source": "destination-nancy",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/le-trio-gagnant-le-village-de-la-patinoire/"
+    ],
+    "addedAt": "2026-11-18",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020827/fa4838605971fd4b-800x520.webp",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "dn-28435",
+    "title": "Le Trio Gagnant - Le Village de la Grande Roue",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/90cab628cb98be9c80e7.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/le-trio-gagnant-le-village-de-la-grande-roue/",
+    "source": "destination-nancy",
+    "addedAt": "2026-11-18",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020828/fa4838605971fd4b-800x520.webp",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "dn-28437",
+    "title": "Saint-Nicolas 2026 - Parcours Artistique - Chemins de Traverse",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/d44bfc98b54c28ea5849.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/saint-nicolas-2026-parcours-artistique-chemins-de-traverse/",
+    "source": "destination-nancy",
+    "addedAt": "2026-11-18",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020844/fa4838605971fd4b-800x520.webp"
+  },
+  {
+    "uuid": "al-6497605",
+    "title": "Le Hameau Gourmand de la Craffe",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "Porte de la Craffe",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/7ef65a2d221b8a7ead18.jpg",
+    "url": "https://www.alentoor.fr/nancy/agenda/6497605-le-hameau-gourmand-de-la-craffe",
+    "source": "alentoor",
+    "description": "Les festivités, ça creuse. Et ça donne soif !\nImaginé par le gérant du Vivier, de Carte Blanche et des Tentations, le Hameau de la Craffe soigne les appétits comme les oreilles¿: cuisine généreuse, boissons\nrégionales et concerts chaque semaine.\n\nUne halte pour reprendre des forces, lever son verre et se laisser embarquer par la musique.\n\nType de public : Tout public",
+    "street": "Grande rue",
+    "postalCode": "54000",
+    "fetchedAt": "2026-11-26",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/le-hameau-gourmand-de-la-craffe/"
+    ],
+    "addedAt": "2026-11-26",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737018337/fa4838605971fd4b-800x520.webp",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "al-6497581",
+    "title": "Le Hameau des Fondues Festives",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place Saint-Epvre",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/c926656085c996aedba8.jpg",
+    "url": "https://www.alentoor.fr/nancy/agenda/6497581-le-hameau-des-fondues-festives",
+    "source": "alentoor",
+    "description": "Cette année, le village du Petit Bodiem et du Speakeasy prend des airs de conte hivernal peuplé de créatures mystérieuses… Le repaire de choix pour\nse détendre, papoter et savourer de généreuses fondues au fromage et autres joyeusetés culinaires hivernales.\n\nUn conseil ¿: gardez une petite place pour le dessert, la version chocolatée risque d’en faire succomber plus d’un !\n\nType de public : Tout public",
+    "street": "Place Saint-Epvre",
+    "postalCode": "54000",
+    "fetchedAt": "2026-11-26",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/le-hameau-des-fondues-festives/"
+    ],
+    "addedAt": "2026-11-26",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737018335/fa4838605971fd4b-800x520.webp",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "dn-26669",
+    "title": "Atelier - Des animaux qui chapardent",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-27",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/0f9fab1734bd99e0eac8.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/atelier-des-animaux-qui-chapardent/",
+    "source": "destination-nancy",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-des-animaux-qui-chapardent/"
+    ],
+    "addedAt": "2026-11-21",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020298/79af5df376a7a0b6-800x520.webp"
+  },
+  {
+    "uuid": "al-6530613",
+    "title": "Exposition - Exposition Arts Plastiques",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-05",
+    "dateText": "",
+    "schedule": "",
+    "place": "Hôtel de Ville",
+    "city": "Tomblaine",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/d6833712699472cbdaed.jpg",
+    "url": "https://www.alentoor.fr/tomblaine/agenda/6530613-exposition-exposition-arts-plastiques",
+    "source": "alentoor",
+    "description": "Exposition de l'artiste Romain Gary au sein du tout nouveau Salon Marianne de l'Hôtel de Ville de Tomblaine.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "Place Goethe",
+    "postalCode": "54510",
+    "fetchedAt": "2026-12-10",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/exposition-exposition-arts-plastiques/"
+    ],
+    "addedAt": "2026-12-10",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020974/31c047b55b6dc29c-800x520.webp"
+  },
+  {
+    "uuid": "cx-les-debhordeurs-laboratoire-de-recherche",
+    "title": "Les débhordeurs : laboratoire de recherche",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-06-04",
+    "dateText": "Du vendredi 4 décembre 2026 au vendredi 4 juin 2027",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/54fee63ffba109486e2f.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/les-debhordeurs-laboratoire-de-recherche",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-les-debhordeurs-laboratoire-de-recherche/"
+    ],
+    "addedAt": "2026-12-05",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f6764cfee8-les-debhordeurs-laboratoire-de-recherche.jpg",
+    "tags": [
+      "atypique"
+    ]
   },
   {
     "uuid": "cx-animo-z-amis-10h30",
     "title": "Animo Z'amis (10h30)",
     "category": "spectacle",
-    "subcats": [],
+    "subcats": [
+      "Lecture, conte"
+    ],
     "date": "2026-12-19",
     "endDate": "2026-12-19",
     "dateText": "Le samedi 19 décembre 2026",
@@ -8529,6 +1771,9 @@ const EVENTS = [
     "image": "images/c/7c8d4a1135fb59426a7c.jpg",
     "url": "https://nancy.curieux.net/agenda/evenement/animo-z-amis-10h30",
     "source": "curieux-net",
+    "altUrls": [
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Lectures-contes/Lorraine/Meurthe-et-moselle/Nancy/2026/12/19/Animo-z-amis"
+    ],
     "addedAt": "2026-12-09",
     "imageSource": "https://www.curieux.net/img/e/2026/12/6b0fe4137c9ee-animo-z-amis-10h30.jpg",
     "tags": [
@@ -8558,6 +1803,125 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "cx-martin-lau-echo-1-variation-sur-chambres-d-echos",
+    "title": "Martin Lau : Écho #1 (variation sur Chambres d'échos)",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "Le samedi 19 décembre 2026",
+    "schedule": "",
+    "place": "openspace pop-up",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/575916c5ccfd407bdec0.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/martin-lau-echo-1-variation-sur-chambres-d-echos",
+    "source": "curieux-net",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b1acf8b7fc02-martin-lau-echo-1-variation-sur-chambres-d-echos.jpg"
+  },
+  {
+    "uuid": "cx-atelier-a-la-carte-codage-robotique-ou-python-8-17-ans-nancy",
+    "title": "Atelier à la carte : codage, robotique ou Python, 8-17 ans, Nancy",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-16",
+    "dateText": "Du samedi 12 décembre 2026 au samedi 16 janvier 2027",
+    "schedule": "",
+    "place": "Les codeurs en herbe",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/29338a6de610f4840843.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/atelier-a-la-carte-codage-robotique-ou-python-8-17-ans-nancy",
+    "source": "curieux-net",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b17c1018f00e-atelier-a-la-carte-codage-robotique-ou-python-8-17-ans-nancy.jpg"
+  },
+  {
+    "uuid": "cx-atelier-tabouret-en-marqueterie-bois-contemporaine-pres-de-nancy-7-heures",
+    "title": "Atelier tabouret en marqueterie bois contemporaine près de Nancy – 7 heures",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-12-31",
+    "dateText": "Du samedi 12 décembre 2026 au vendredi 31 décembre 2027",
+    "schedule": "",
+    "place": "Bai",
+    "city": "Bainville-aux-Miroirs",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/dacec401f617c6ed10bb.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/atelier-tabouret-en-marqueterie-bois-contemporaine-pres-de-nancy-7-heures",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.alentoor.fr/bainville-aux-miroirs/agenda/6534657-atelier-tabouret-en-marqueterie-bois-pres-de-nancy"
+    ],
+    "addedAt": "2026-11-29",
+    "imageSource": "https://www.curieux.net/img/e/2026/11/6b0417a72e384-atelier-tabouret-en-marqueterie-bois-contemporaine-pres-de-nancy-7-heures.jpg"
+  },
+  {
+    "uuid": "cx-atelier-d-ecriture-39",
+    "title": "atelier d'ecriture",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-06-21",
+    "dateText": "Du lundi 7 septembre 2026 au lundi 21 juin 2027",
+    "schedule": "",
+    "place": "La MJC Desforges",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/a740933a97ccb263aee3.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/atelier-d-ecriture-39",
+    "source": "curieux-net",
+    "addedAt": "2026-11-13",
+    "imageSource": "https://www.curieux.net/img/e/2026/09/6a9b0af7b0fe2-atelier-d-ecriture.jpg"
+  },
+  {
+    "uuid": "cx-ateliers-mensuels-apprendre-a-resister-contre-le-patriarcat-avec-le-theatre-de-l-opprime",
+    "title": "Ateliers mensuels \"Apprendre à RESISTER (contre le patriarcat)\" avec le théâtre de l'opprimé",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-06-18",
+    "dateText": "Du jeudi 1 octobre 2026 au vendredi 18 juin 2027",
+    "schedule": "",
+    "place": "Nancy Metz et Epinal",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/d8ee134c843d3b51edcf.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/ateliers-mensuels-apprendre-a-resister-contre-le-patriarcat-avec-le-theatre-de-l-opprime",
+    "source": "curieux-net",
+    "addedAt": "2026-11-28",
+    "imageSource": "https://www.curieux.net/img/e/2026/09/6aabe9b162388-ateliers-mensuels-apprendre-a-resister-contre-le-patriarcat-avec-le-theatre-de-l-opprime.png"
+  },
+  {
+    "uuid": "vdv-5364",
+    "title": "Inscriptions « Vand’sport et Eveil sportif »",
+    "category": "jeune-public",
+    "subcats": [
+      "Sport"
+    ],
+    "date": "2026-12-19",
+    "endDate": "2027-06-23",
+    "dateText": "Du 3 septembre 2026 au 23 juin 2027",
+    "schedule": "",
+    "place": "",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/5d20a1c0c1e35cc39790.jpg",
+    "url": "https://www.vandoeuvre.fr/evenement/inscriptions-vandsport-et-eveil-sportif/",
+    "source": "vandoeuvre",
+    "addedAt": "2026-08-18",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2021/03/insc_bouge_mercredis.jpg"
+  },
+  {
     "uuid": "vdv-29707",
     "title": "Exposition “Anahita et les déesses de l’eau”",
     "category": "autre",
@@ -8570,7 +1934,7 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/exposition-sur-anahita/",
     "source": "vandoeuvre",
     "altUrls": [
@@ -8578,7 +1942,28 @@ const EVENTS = [
       "https://www.facebook.com/events/3349991821867643/"
     ],
     "addedAt": "2026-11-18",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
+  },
+  {
+    "uuid": "vln-518",
+    "title": "5e étage",
+    "category": "activite",
+    "subcats": [
+      "Culture"
+    ],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Caveau de la Roële",
+    "city": "Villers-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/93979e431ae189d85134.jpg",
+    "url": "https://www.villerslesnancy.fr/agenda/evenement/5e-etage",
+    "source": "villers-les-nancy",
+    "addedAt": "2026-10-13",
+    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/0123_THEATRE__c__Gallica_Bnf.jpeg"
   },
   {
     "uuid": "vln-593",
@@ -8592,7 +1977,7 @@ const EVENTS = [
     ],
     "date": "2026-12-19",
     "endDate": "2027-06-12",
-    "dateText": "Du 19 décembre 2026 au 12 juin 2027",
+    "dateText": "",
     "schedule": "10h",
     "place": "MJC Jean Savine",
     "city": "Villers-lès-Nancy",
@@ -8606,6 +1991,1130 @@ const EVENTS = [
     ],
     "addedAt": "2026-08-28",
     "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/1017_CINE_JEUNE_WONDER__c__Studiocanal_GmbH_-_Dale_Robinette.jpg"
+  },
+  {
+    "uuid": "al-6255337",
+    "title": "Marché bi-hebdomadaire de Toul",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-30",
+    "dateText": "",
+    "schedule": "",
+    "place": "rue Jeanne d'Arc",
+    "city": "Toul",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/a137b38c68ed1ffd9490.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6255337-marche-bi-hebdomadaire-de-toul",
+    "source": "alentoor",
+    "description": "Au coeur du coeur du centre-ville de Toul, vivez l'ambiance conviviale du marché bi-hebdomadaire qui anime la cité touloise chaque mercredi et vendredi matin !\n\nDe 8h à 12h30, sur la Place des Trois Évêchés et la rue Jeanne d'Arc, flânez entre les étals colorés et gourmands : fruits et légumes frais, spécialités locales, produits du terroir, textiles et bien d'autres à découvrir.\n\nUn moment de vie locale qui rythme la semaine et anime le centre-ville toulois.\n\nType de public : Tout public",
+    "street": "rue Jeanne d'Arc",
+    "postalCode": "54200",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-11",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/84/a2/84a2609ac82ce4edb9efbd787c835713e25f26674dc67d5be83c81b312f1d65c-large.jpg"
+  },
+  {
+    "uuid": "al-6255315",
+    "title": "Marché campagnard - Toul",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-26",
+    "dateText": "",
+    "schedule": "",
+    "place": "rue Gambetta",
+    "city": "Toul",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/f9a5f0bd13d67eaa254f.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6255315-marche-campagnard-toul",
+    "source": "alentoor",
+    "description": "Tous les samedis matin, retrouvez le marché campagnard sur la rue Gambetta à Toul.\n\nCe rendez-vous hebdomadaire, de 8h30 à 12h, réunit des producteurs locaux tels que des éleveurs, maraîchers, apiculteurs, fromagers ... qui proposent directement leurs produits du terroir lorrain. C'est l'occasion de découvrir des saveurs locales, de saison, et de soutenir l'agriculture de proximité dans une ambiance conviviale au coeur de la ville.\n\nType de public : Tout public",
+    "street": "rue Gambetta",
+    "postalCode": "54200",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-07-22",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/1e/be/1ebe5d9074d20c835340ed42388fe978ed6625990b703f2429168b4f03d41702-large.jpg"
+  },
+  {
+    "uuid": "al-6333886",
+    "title": "Apéro-Dessin - Hocus Printus à l'Atelier",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-03-23",
+    "dateText": "",
+    "schedule": "",
+    "place": "Espace Dedon - l'Atelier",
+    "city": "Toul",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/bf22479dc8e89215c32b.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6333886-apero-dessin-hocus-printus-a-l-atelier",
+    "source": "alentoor",
+    "description": "Deux mardis par mois, on se retrouve à la Brasserie Cheval.\nOn dessine, on papote et on boit un petit coup.\n\nOn dessine pendant une heure sur un thème surprise. 6 dessins de 10 minutes (en lien avec le thème), chrono lancé mais triche fortement autorisée !\nSupports visuels fournis pour dessiner d'après référence si besoin.\n\nAucun niveau requis ! Pour les adultes et les enfants de plus de 12 ans accompagnés.\n\nRéservation conseillée auprès d'Hocus Printus - limité à 20 personnes\n\nMatériel de dessi",
+    "street": "146 rue Pierre-Aimé Bouge",
+    "postalCode": "54200",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-09-07",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/d1/df/d1df3da76917324bae9389988562a42249e3ae9925252ef12c0fadc6aac8d82d-large.jpg"
+  },
+  {
+    "uuid": "al-6524802",
+    "title": "Marché de Noël",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-24",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place Duroc",
+    "city": "Pont-à-Mousson",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/04588cbcfe9a3df71a0e.jpg",
+    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6524802-marche-de-noel",
+    "source": "alentoor",
+    "description": "",
+    "street": "Place Duroc",
+    "postalCode": "54700",
+    "fetchedAt": "2026-12-10",
+    "altUrls": [
+      "https://www.alentoor.fr/pont-a-mousson/agenda/6469403-marche-de-noel-place-duroc",
+      "https://www.alentoor.fr/pont-a-mousson/agenda/5932600-marche-de-noel-du-grinch"
+    ],
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/ee/85/ee85e519babeddbd00844711cbf5af6fa08fe211b8879ad067146220aaf597d8-large.jpg"
+  },
+  {
+    "uuid": "al-4891328",
+    "title": "Brocante – Salle des ventes Sni",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-03-07",
+    "dateText": "",
+    "schedule": "",
+    "place": "24 rue Thibaut II",
+    "city": "Pont-à-Mousson",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/81600b4f64b667106d6f.jpg",
+    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/4891328-brocante-salle-des-ventes-sni",
+    "source": "alentoor",
+    "description": "La recyclerie SNI vous ouvre ses portes pour ses brocantes de décembre, de 14h à 18h.\n\nVente spéciale :\n- Foire aux jouets et jeux\n- Service de table pour vos fêtes\n- Décoration de tables\n\nType de public : Tout public",
+    "street": "24 rue Thibaut II",
+    "postalCode": "54700",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-02",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/65/f1/65f1d03517b8cfecdf01fcf4a9bfc237853e1bb649776afb5dad03d794762872-large.jpg"
+  },
+  {
+    "uuid": "al-6376080",
+    "title": "Conférences de l'Université de la Culture Permanente",
+    "category": "conference",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "Abbaye des Prémontrés",
+    "city": "Pont-à-Mousson",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/1717fd8c13462c819b66.jpg",
+    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6376080-conferences-de-l-universite-de-la-culture-permanente",
+    "source": "alentoor",
+    "description": "Toute l’année, l’Université de la Culture Permanente organise des conférences qui ont lieu chaque mardi à 14h30 à l’amphithéâtre de l’Abbaye des Prémontrés. Avec des thématiques diverses et variées, ces conférences sont aussi l’occasion de rencontrer des spécialistes.\n\nLes conférences sont accessibles sur abonnement à la saison\n\nProgramme des conférences :\n\n29/09/2026 : « Asmara, ville des années 1930, architecture coloniale fasciste » par Jean-Pierre FABERT, Docteur en linguistique\n06/10/2026 :",
+    "street": "9 rue Saint Martin",
+    "postalCode": "54700",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-09-25",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/ec/14/ec14d71eb865decb08c7f02ba5130e95fba7d0c2f54c2c455073d7702769127c-large.jpg"
+  },
+  {
+    "uuid": "al-6259272",
+    "title": "Bébés lecteurs - \"Je ne veux pas prêter !\"",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "7 impasse St Germain",
+    "city": "Delme",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/7e47a057478c09393057.jpg",
+    "url": "https://www.alentoor.fr/delme/agenda/6259272-bebes-lecteurs-je-ne-veux-pas-preter",
+    "source": "alentoor",
+    "description": "Clac la tortue vous fera passer un moment tout doux avec ses amis. Au programme, des lectures et des comptines !\n\n(Animation gratuite, 0-4 ans, sur inscription)\n\nType de public : Jeune public\nAnimaux acceptés : Non",
+    "street": "7 impasse saint germain",
+    "postalCode": "57590",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/ef/f4/eff4af4992d3584838d4de6c4550705b2729ba87c4c24e7242c07fb24e024cf9-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6405020",
+    "title": "Exposition - le chat déambule",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-03-07",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place Philippe Leroy",
+    "city": "Vic-sur-Seille",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/d006b89136eae39164f0.jpg",
+    "url": "https://www.alentoor.fr/vic-sur-seille/agenda/6405020-exposition-le-chat-deambule",
+    "source": "alentoor",
+    "description": "Exposition monumentale Place Philippe Leroy et Parc Mesny (15 statues) - Exposition de toiles, dessins et sérigraphies dans la Salle du Tribunal - Boutique.\n\nExposition en ville gratuite. Exposition dans la Salle du Tribunal payante. Renseignements auprès de l'Office de Tourisme.\n\nType de public : Tout public",
+    "street": "Place Philippe Leroy",
+    "postalCode": "57630",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/1a/e9/1ae9ef8a04e14ee82b66f100afb32225f791efb3bfbf082ba286fb4761645468-large.jpg"
+  },
+  {
+    "uuid": "al-5909019",
+    "title": "Visites immersives des appartements ducaux !",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-10",
+    "dateText": "",
+    "schedule": "",
+    "place": "5 place de la 2ème Dc",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/c38bf5c441aa00849af2.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/5909019-visites-immersives-des-appartements-ducaux",
+    "source": "alentoor",
+    "description": "À partir du 25 février 2026, le château de Lunéville vous propose une visite immersive des appartements ducaux !\nAux restitutions numériques s’ajoutent la possibilité de voir les différents espaces à 360° à travers des casques VR. Entre chambre d’apparat, antichambres, table volante et appartement des bains, la visite immersive vous plonge dans le quotidien des ducs et duchesses de Lorraine !\n« Si les murs pouvaient parler » Durée de la visite : 20 à 30 minutes. Tarifs : 4€ (en plus du prix du b",
+    "street": "5 place de la 2ème Dc",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-09-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/60/4d/604de7ffb25afa5fca39e5f6c9fb77409dbbc90f4b38754c7ba20760255c2043-large.jpg"
+  },
+  {
+    "uuid": "al-6430461",
+    "title": "L’hiver au château",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-10",
+    "dateText": "",
+    "schedule": "",
+    "place": "Espaces Restaurés",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/262efb53e651ec93f90e.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6430461-l-hiver-au-chateau",
+    "source": "alentoor",
+    "description": "Pour affronter les frimas de l’hiver, l’équipe du château vous propose une nouvelle visite de ses espaces avec comme fil conducteur, la surprise et l’émerveillement. Un spectacle visuel accessible à petits et grands. plus d'informations à venir.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "Place de la 2ème Dc",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-15",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/25/c5/25c52fdea1bde15c56e3dbf784c1e7dbe49e19ca06b64b01e4720afd10cc9c69-large.jpg"
+  },
+  {
+    "uuid": "al-6140583",
+    "title": "Exposition - Regards croisés autour de Paul Emile Colin",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-10",
+    "dateText": "",
+    "schedule": "",
+    "place": "Château de Lunéville - Communs Nord",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/93323bd015d874233598.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6140583-exposition-regards-croises-autour-de-paul-emile-colin",
+    "source": "alentoor",
+    "description": "En résonance avec l’exposition Paul-Émile Colin (1867-1949), cette seconde exposition présente des travaux des étudiants des ateliers Images imprimées de l’École nationale supérieure d’art et de design de Nancy (ENSAD). Leurs propositions, en regard avec le travail de Paul-Émile Colin, reflètent la variété et le dynamisme des ateliers dans les écoles d’art aujourd’hui. Exposition comprise dans le billet d'entrée du château.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "Place de la 2ème Dc",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-09-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/79/25/792571da637fffd18837ded3da0a1ff92d7008f0acd32844c2df1163cf8de338-large.jpg"
+  },
+  {
+    "uuid": "al-6431796",
+    "title": "Patinoire de Noël",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-31",
+    "dateText": "",
+    "schedule": "",
+    "place": "Bains douches municipaux",
+    "city": "Lunéville",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/8f16632e7e17cf50bbb9.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6431796-patinoire-de-noel",
+    "source": "alentoor",
+    "description": "Pour les enfants et les familles. Détails des horaires à venir. 3€ la location des patins.\nA NOTER\n> séances pour les scolaires du 4 au 18 déc\n> fermeture les lundis 7, 14 déc et le vendredi 25\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "Place Léoplod",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-17",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/14/d5/14d55e6ce2063f906818a3fec16096935753e6c93e7eb85b69a91e05ba81a4ff-large.jpg",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "al-6041089",
+    "title": "Programme animations Hôtel Abbatial",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-21",
+    "dateText": "",
+    "schedule": "",
+    "place": "Hôtel Abbatial",
+    "city": "Lunéville",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/bfda1ac03705a2d76266.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6041089-programme-animations-hotel-abbatial",
+    "source": "alentoor",
+    "description": "Dans le cadre de l’exposition \" Louis XVI l' inconnu de Versailles”, qui se tient jusqu’au 28 février 2027 à l’Hôtel abbatial. Retrouvez une série de conférences et d'animations tout au long de l'année en lien avec la thématique de l' exposition. droit d'entrée 3 euros et toutes les conférences sont à 17h sauf exception !\nPour plus d'information contacter l'hôtel abbatial.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "1 place Saint Remy",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-09-05",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/87/2c/872c2b6d5f7db10f8572bcae0a9dd5ec8b477304890866f182f247dd383bac8b-large.jpg"
+  },
+  {
+    "uuid": "al-6474009",
+    "title": "Programme des animations théâtre de Lunéville 2026-2027",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-02-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "Théâtre de Lunéville",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/aeae0cd1798e36123125.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6474009-programme-des-animations-theatre-de-luneville-2026-2027",
+    "source": "alentoor",
+    "description": "Découvrez le programmes des animations du Théâtre de Lunéville pour 2026-2027.\nContacter le théâtre pour plus d'informations.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "37 rue de lorraine",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-11-05",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/f8/1b/f81b8e8453aa9fe1b1bc77f4ff1cd95152f09939865ce21b2c61450536986d62-large.jpg"
+  },
+  {
+    "uuid": "al-5873522",
+    "title": "Exposition - ‘Louis XVI, l’inconnu de Versailles‘",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-03-07",
+    "dateText": "",
+    "schedule": "",
+    "place": "Hôtel Abbatial",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/74bcb24b095feb338716.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/5873522-exposition-louis-xvi-l-inconnu-de-versailles",
+    "source": "alentoor",
+    "description": "Du berceau à l’échafaud, focus sur Louis XVI, sacré à Reims en 1775, guillotiné en janvier 1793. Mais connaît-on vraiment bien ce souverain, dont les caricatures et clichés souvent malveillants n’ont cessé de circuler depuis plus de 2 siècles ? Entrée 3 euros.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "1 place Saint Remy",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-12",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/9a/f6/9af67cd4d4640e2537b5bc7c69781f7aa2a282f26cb6cbe973501bd6d3bf5c21-large.jpg"
+  },
+  {
+    "uuid": "al-6520521",
+    "title": "Illuminations de l'église de Bruley",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "Église de Bruley",
+    "city": "Bruley",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/c77a09d84df009cf7b2d.jpg",
+    "url": "https://www.alentoor.fr/bruley/agenda/6520521-illuminations-de-l-eglise-de-bruley",
+    "source": "alentoor",
+    "description": "Les vitraux de l'église de Bruley s'illuminent à la nuit tombée\n\nJusqu'au 3 janvier 2027, l'église de Bruley dévoile ses vitraux sous un nouvel éclairage. Chaque jour, de 17h30 à minuit, cette mise en lumière permet d'admirer leurs couleurs et leurs détails depuis l'exterieur de l'édifice.\n\nUne découverte originale, à apprécier au fil d'un petit cheminement autour de l'église, accessible librement. Le parcours n'étant pas éclairé au sol, lampe de poche ou fonction torche du téléphone en main, la",
+    "street": "rue du chêne",
+    "postalCode": "54200",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/8a/66/8a6670a66713e9348e2031bb227d075a88dac9eb70cbc3d22a672e7e2b8f4c77-large.jpg"
+  },
+  {
+    "uuid": "al-6228406",
+    "title": "Exposition - Marie-Anne Collot",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-09",
+    "dateText": "",
+    "schedule": "",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/81f3fc059f5361f13ef9.jpg",
+    "url": "https://www.alentoor.fr/nancy/agenda/6228406-exposition-marie-anne-collot",
+    "source": "alentoor",
+    "description": "En plein siècle des Lumières, Marie-Anne Collot (1748-1821) est une des rares femmes artistes à avoir fait une carrière internationale. Reconnue par ses contemporains comme une des sculptrices les plus douée de son temps, «phénomène», «prodige», son nom reste pourtant injustement oublié aujourd'hui. Cette exposition-dossier, mettant en lumière certaines des plus belles pièces de l'artiste conservées dans les collections publiques françaises, retracera par l'image les grandes étapes de sa prodigi",
+    "street": "3 place Stanislas",
+    "postalCode": "54000",
+    "fetchedAt": "2026-11-19",
+    "addedAt": "2026-11-27",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/32/30/323082768f13366c7acaa6ef93d990b7b973974665ba3ce4deb746e8532fff44-large.jpg"
+  },
+  {
+    "uuid": "al-6504678",
+    "title": "Marché de Noël gourmand",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-24",
+    "dateText": "",
+    "schedule": "",
+    "place": "parvis de la collégiale Saint-Gengoult",
+    "city": "Toul",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/439ea6ea113535b69da9.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6504678-marche-de-noel-gourmand",
+    "source": "alentoor",
+    "description": "Vivez la magie de Noël à Toul ! Entre artisanat, gastronomie et animations familiales, le marché de Noël se déploie en plusieurs espaces, tous unis par la même féerie.\n\nDans le Quartier Gourmand de Toul, autour du parvis de la collégiale Saint-Gengoult, les saveurs locales sont à l’honneur ! Les producteurs et artisans du goût vous accueillent dans leurs chalets pour vous faire (re)découvrir les trésors gourmands du Toulois et de la Lorraine.\nVins des Côtes de Toul, miels, confitures, charcuteri",
+    "street": "Place du Couarail",
+    "postalCode": "54200",
+    "fetchedAt": "2026-11-26",
+    "altUrls": [
+      "https://www.alentoor.fr/toul/agenda/6504699-marche-de-noel-artisanal-gourmand"
+    ],
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/bf/d5/bfd59a2e7b8647f6f8e5a5c6d673c3c34da33f7e1d392367e2fc11cb13310702-large.jpg"
+  },
+  {
+    "uuid": "al-6504683",
+    "title": "Village de Noël et son carrousel",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "Parking Carnot",
+    "city": "Toul",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/4467cfd9a636eb674076.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6504683-village-de-noel-et-son-carrousel",
+    "source": "alentoor",
+    "description": "Vivez la magie de Noël à Toul ! Entre artisanat, gastronomie et animations familiales, le marché de Noël se déploie en plusieurs espaces, tous unis par la même féerie.\n\nVivez la magie des fêtes en famille au Village de Noël de Toul, un lieu féérique où petits et grands retrouvent l’esprit de Noël dans une ambiance joyeuse et lumineuse.\nDécoré spécialement pour l’occasion, le village rassemble tout ce qu’il faut pour faire rêver les enfants : un carrousel étincelant pour tournoyer sous les guirla",
+    "street": "Place Pierre Schmidt",
+    "postalCode": "54200",
+    "fetchedAt": "2026-11-26",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/76/55/765557aa4a5f50f429169f2e45b9eb42c378dae3264bf15f05a47f9608c8eca0-large.jpg",
+    "tags": [
+      "fun",
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6504718",
+    "title": "Le Cloître Enchanté - Illuminations féériques",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-24",
+    "dateText": "",
+    "schedule": "",
+    "place": "Cloître de la collégiale Saint-Gengoult",
+    "city": "Toul",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/6b51c7b20c4b84789d8b.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6504718-le-cloitre-enchante-illuminations-feeriques",
+    "source": "alentoor",
+    "description": "Le cloître de la collégiale Saint-Gengoult s'illumine encore cette année pour Noël. Petits et grands sont invités au voyage le temps des fêtes, dans les régions froides du Pôle.\nPeut-être y verrez-vous un ours polaire ?\n\nLes Vitrines Touloises vous invitent à découvrir leurs différents stands et animations :\n- vente de boules de Noël à accrocher dans le grand sapin installé dans le cloître même\n- vente de lampions\n- rallye des énigmes dans la ville, à partir d'un livret jeu : \"A la recherche des",
+    "street": "Place du Marché",
+    "postalCode": "54200",
+    "fetchedAt": "2026-11-26",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/c3/96/c3965a1b7caa234f6466b441eb63e829b52c48c98de2432a155a26b32344e1b1-large.jpg",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
+    "uuid": "lac-42354",
+    "title": "Marchés de Noël Nancy",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "Du 20 novembre 2026 au 3 janvier 2027",
+    "schedule": "",
+    "place": "Cloître de la collégiale Saint-Gengoult",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42354_min.jpg",
+    "url": "https://www.lorraineaucoeur.com/evt-42354/marches-de-noel-nancy/meurthe-et-moselle-nancy/marche-de-noel-fetes-saint-nicolas-2026",
+    "source": "lorraineaucoeur",
+    "altUrls": [
+      "https://www.alentoor.fr/toul/agenda/6504693-marches-de-noel-des-createurs-producteurs-locaux"
+    ],
+    "addedAt": "2026-11-17",
+    "fallbackImage": "affiches-auto/lac-42354-2026-12-19-12l1hsg.svg",
+    "tags": [
+      "incontournable"
+    ]
+  },
+  {
+    "uuid": "al-6517358",
+    "title": "Animations du marché de Noël de Toul",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-27",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place du Couarail",
+    "city": "Toul",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/3a5f8c97389fc7b9cc3a.jpg",
+    "url": "https://www.alentoor.fr/toul/agenda/6517358-animations-du-marche-de-noel-de-toul",
+    "source": "alentoor",
+    "description": "Le marché de Noël s'anime au rythme des fêtes ! Tout au long de l'événement, laissez-vous porter par une programmation riche en rendez-vous musicaux et démonstrations artisanes. Concerts, musiques rythmées, chants de Noël et autres surprises viendront ponctuer vos visites et faire vivre la magie de Noël au coeur de la ville. De beaux moments de partage et de convivialité à découvrir au fil des jours !\n\nSamedi 5 : Sing'Groove - déambulation\n\nSamedi 12 et Dimanche 13 : sculpture sur pierre, par le",
+    "street": "Place du Couarail",
+    "postalCode": "54200",
+    "fetchedAt": "2026-12-03",
+    "altUrls": [
+      "https://www.alentoor.fr/toul/agenda/6517366-tour-en-caleche-du-marche-de-noel-toul"
+    ],
+    "addedAt": "2026-12-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/e3/37/e3376aaf0254a40188a878e96af8b141464af3e4f91cd6033270965cd2212b34-large.jpg",
+    "tags": [
+      "incontournable"
+    ]
+  },
+  {
+    "uuid": "al-6493760",
+    "title": "Concours de Nouvelles",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-31",
+    "dateText": "",
+    "schedule": "",
+    "place": "1 rue de Quimper",
+    "city": "Liverdun",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/369258f417fe544f3981.jpg",
+    "url": "https://www.alentoor.fr/liverdun/agenda/6493760-concours-de-nouvelles",
+    "source": "alentoor",
+    "description": "Quatrième édition du Concours de Nouvelles \" De boucle en boucle, au fil des mots\" organisé par l'association Le Chant des Sons, du 1er novembre 2026 au 31 janvier 2027. La ville de Liverdun et sa médiathèque sont partenaires de ce concours.\nLe thème de cette année est \"L'entre-deux\". Espace indéfini aux multiples facettes, trouble, impalpable, zone de questionnement, de tiraillement aussi, de pas de côté, de parenthèse, de liberté. Pour ne citer que quelques exemples: entre le jour et la nuit,",
+    "street": "1 rue de Quimper",
+    "postalCode": "54460",
+    "fetchedAt": "2026-11-19",
+    "addedAt": "2026-11-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/c7/26/c726f330cee6a1df5446c54df16b2c80b9a0cca503f161eb125714e7d01337d1-large.jpg"
+  },
+  {
+    "uuid": "al-6517431",
+    "title": "Ateliers, stages de loisirs - l'Atelier Vélo de Maxéville",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-03-27",
+    "dateText": "",
+    "schedule": "",
+    "place": "Atelier Vélo de Maxéville",
+    "city": "Maxéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/3ef9ac88a3d0b85dd87d.jpg",
+    "url": "https://www.alentoor.fr/maxeville/agenda/6517431-ateliers-stages-de-loisirs-l-atelier-velo-de-maxeville",
+    "source": "alentoor",
+    "description": "L'Atelier Vélo de Maxéville est un espace communautaire et participatif dédié à la réparation, à l'entretien et au réemploi de tous types de vélos.\n\nType de public : Tout public",
+    "street": "Rue de la République à Maxéville",
+    "postalCode": "54320",
+    "fetchedAt": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/4f/4c/4f4c9449600f16782f38256305d8ed6b1e5d129c0d0de185f46f95064c69312b-large.jpg"
+  },
+  {
+    "uuid": "al-6469377",
+    "title": "Démonstrations de Verre Soufflé",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "Atelier du Souffle de Vie",
+    "city": "Sainte-Geneviève",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/8cad24fad94fbd80361a.jpg",
+    "url": "https://www.alentoor.fr/sainte-genevieve-54/agenda/6469377-demonstrations-de-verre-souffle",
+    "source": "alentoor",
+    "description": "Entrez dans la Magie de Noël à l'atelier de verre soufflé !\nSon équipe vous propose d'assister à la fabrication en direct d'objets en verre soufflé à la canne et sculptés.\n\nL'espace atelier offre aux visiteurs une belle expérience de découverte, pour assister à la magie du verre soufflé.\n\nLaissez-vous émerveiller et découvrez les nouveautés de cette année dans la partie boutique !\n\nEntrée libre\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "29 rue du Commandant Montlebert",
+    "postalCode": "54700",
+    "fetchedAt": "2026-11-12",
+    "serieUuid": "al-6469377",
+    "addedAt": "2026-11-12",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/82/36/823658c53d3d7b17fd8654b9b2cef74ccd6e9f9e99030a3b617e697276b8d329-large.jpg",
+    "tags": [
+      "atypique"
+    ]
+  },
+  {
+    "uuid": "al-6469377-j2",
+    "title": "Démonstrations de Verre Soufflé",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "Atelier du Souffle de Vie",
+    "city": "Sainte-Geneviève",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/8cad24fad94fbd80361a.jpg",
+    "url": "https://www.alentoor.fr/sainte-genevieve-54/agenda/6469377-demonstrations-de-verre-souffle",
+    "source": "alentoor",
+    "description": "Entrez dans la Magie de Noël à l'atelier de verre soufflé !\nSon équipe vous propose d'assister à la fabrication en direct d'objets en verre soufflé à la canne et sculptés.\n\nL'espace atelier offre aux visiteurs une belle expérience de découverte, pour assister à la magie du verre soufflé.\n\nLaissez-vous émerveiller et découvrez les nouveautés de cette année dans la partie boutique !\n\nEntrée libre\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "29 rue du Commandant Montlebert",
+    "postalCode": "54700",
+    "fetchedAt": "2026-11-12",
+    "serieUuid": "al-6469377",
+    "addedAt": "2026-11-12",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/82/36/823658c53d3d7b17fd8654b9b2cef74ccd6e9f9e99030a3b617e697276b8d329-large.jpg",
+    "tags": [
+      "atypique"
+    ]
+  },
+  {
+    "uuid": "al-6409738",
+    "title": "Exposition – Yves Faucheur : Entre peinture et scène, une œuvre en mouvement",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-02-28",
+    "dateText": "",
+    "schedule": "",
+    "place": "Musée « au fil du Papier »",
+    "city": "Pont-à-Mousson",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/fd5f13fcfdccd70c3005.jpg",
+    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6409738-exposition-yves-faucheur-entre-peinture-et-scene-une-uvre-en-mouvement",
+    "source": "alentoor",
+    "description": "Yves Faucheur - Entre peinture et scène, une œuvre en mouvement\n\nDu 10 octobre au 28 février 2027, le musée municipal « Au fil du Papier » de Pont-à-Mousson consacre une exposition à Yves Faucheur (1924-1985), artiste mussipontain dont le parcours s’est construit à la croisée de la peinture et du théâtre.\n\nFormé à Paris auprès d’André Lhote, puis marqué par sa rencontre avec Fernand Léger, Yves Faucheur développe dès l’après-guerre une œuvre caractérisée par une construction rigoureuse, une plac",
+    "street": "13 rue Magot de Rogéville",
+    "postalCode": "54700",
+    "fetchedAt": "2026-12-03",
+    "addedAt": "2026-10-27",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/58/2f/582f1cb2dc7736df9e2ae9078728cab02bc307c127ddee5dd05d82a3d98b5161-large.jpg"
+  },
+  {
+    "uuid": "al-6489937",
+    "title": "Noël à la Ferme",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-09",
+    "dateText": "",
+    "schedule": "",
+    "place": "Ferme du Friscaty",
+    "city": "Morville-sur-Seille",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/a3e43997bcaad106b6c1.jpg",
+    "url": "https://www.alentoor.fr/morville-sur-seille/agenda/6489937-noel-a-la-ferme",
+    "source": "alentoor",
+    "description": "Immersion au sein de l'exploitation agricole céréalière. Découvrez la ferme et ses animaux!\n \nVenez découvrir la magie de Noël à la ferme et recevez des chocolats distribués par les animaux ! \n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "1 impasse le Frsicaty",
+    "postalCode": "54700",
+    "fetchedAt": "2026-11-19",
+    "addedAt": "2026-11-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/4a/ea/4aeaadf96c6b4a7125bc71c83fd7bc815cb35667e5c8cfb17de9d52e8f12b753-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-3456541",
+    "title": "Marché hebdomadaire",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-26",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place du Général de Gaulle",
+    "city": "Delme",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/2b47321c1c45cd01995e.jpg",
+    "url": "https://www.alentoor.fr/delme/agenda/3456541-marche-hebdomadaire",
+    "source": "alentoor",
+    "description": "Marché hebdomadaire, une vingtaine d'exposants avec des produits locaux.\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "Place du Général de Gaulle",
+    "postalCode": "57590",
+    "fetchedAt": "2026-11-12",
+    "addedAt": "2026-10-12",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/f1/b0/f1b06f1e0397badadec3ce16e5498789438de6bcf94cf4d605c3e504f45a0f00-large.jpg"
+  },
+  {
+    "uuid": "al-6497589",
+    "title": "Noël à Lunéville",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-26",
+    "dateText": "",
+    "schedule": "",
+    "place": "centre ville Lunéville",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/0db26d0faf16dc12bfd5.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6497589-noel-a-luneville",
+    "source": "alentoor",
+    "description": "Retrouvez le programme des animations des fêtes de Saint Nicolas et Noël à Lunéville.\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "Place Léopold",
+    "postalCode": "54300",
+    "fetchedAt": "2026-11-19",
+    "addedAt": "2026-11-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/0c/e5/0ce5ea3706a13ef3cc63d717084b5d3e1bb57e5602f576d542baa4d790ac6524-large.jpg"
+  },
+  {
+    "uuid": "al-6512405",
+    "title": "Crèche de Noël géante",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-10",
+    "dateText": "",
+    "schedule": "",
+    "place": "église sainte Jeanne d'Arc",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/19053255ab27f6b1fd73.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6512405-creche-de-noel-geante",
+    "source": "alentoor",
+    "description": "L’association des Amis de Sainte-Jeanne-d’Arc vous invite à admirer une crèche géante installée dans l’église pour célébrer la fin d’année. C’est une belle occasion de venir en famille, pendant les heures les plus claires de la journée, pour admirer également les superbes vitraux de l’église. Ces derniers, représentant 28 scènes sur une surface de 400 m2 , racontent la vie de Jeanne d’Arc comme un véritable livre d’images. Les membres de l’association seront ravis d’accueillir les visiteurs et,",
+    "street": "27b quai de Strasbourg",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/3f/b9/3fb93cee685721a7057cb6038f129721ee5dc60d880baa42ea90f272d6e111b9-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6495786",
+    "title": "Le Noël du Chat Botté",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "Halle de la ferme équestre du Ménil Saint-Michel",
+    "city": "Flavigny-sur-Moselle",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/2893040a9bd2a8ab43c1.jpg",
+    "url": "https://www.alentoor.fr/flavigny-sur-moselle/agenda/6495786-le-noel-du-chat-botte",
+    "source": "alentoor",
+    "description": "Nous sommes quelques jours avant Noël, dans le royaume de France. Le roi prépare les grandes festivités de Noël au château. Les villages sont décorés, les marchés s'animent, les enfants attendent les cadeaux. Mais cette année, quelque chose ne tourne pas rond.\nUne terrible menace plane sur le royaume : le mystérieux Ogre de l'Hiver, un personnage puissant et maléfique, a décidé de voler la magie de Noël. Son objectif : s'emparer de l'Étoile de Noël, un objet magique qui illumine le royaume et pe",
+    "street": "Halle de la ferme équestre du Ménil Saint-Michel",
+    "postalCode": "54630",
+    "fetchedAt": "2026-11-19",
+    "serieUuid": "al-6495786",
+    "addedAt": "2026-11-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/3d/5c/3d5c2a256f84ac9c64087e028c5f8ee48a99ee838909c4d156d5efeb0f7f09c9-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6495786-j2",
+    "title": "Le Noël du Chat Botté",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "Halle de la ferme équestre du Ménil Saint-Michel",
+    "city": "Flavigny-sur-Moselle",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/2893040a9bd2a8ab43c1.jpg",
+    "url": "https://www.alentoor.fr/flavigny-sur-moselle/agenda/6495786-le-noel-du-chat-botte",
+    "source": "alentoor",
+    "description": "Nous sommes quelques jours avant Noël, dans le royaume de France. Le roi prépare les grandes festivités de Noël au château. Les villages sont décorés, les marchés s'animent, les enfants attendent les cadeaux. Mais cette année, quelque chose ne tourne pas rond.\nUne terrible menace plane sur le royaume : le mystérieux Ogre de l'Hiver, un personnage puissant et maléfique, a décidé de voler la magie de Noël. Son objectif : s'emparer de l'Étoile de Noël, un objet magique qui illumine le royaume et pe",
+    "street": "Halle de la ferme équestre du Ménil Saint-Michel",
+    "postalCode": "54630",
+    "fetchedAt": "2026-11-19",
+    "serieUuid": "al-6495786",
+    "addedAt": "2026-11-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/3d/5c/3d5c2a256f84ac9c64087e028c5f8ee48a99ee838909c4d156d5efeb0f7f09c9-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6431737",
+    "title": "Marché de Noël",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-24",
+    "dateText": "",
+    "schedule": "",
+    "place": "Place Léopold",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/b9e2beb56f73f0970313.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6431737-marche-de-noel",
+    "source": "alentoor",
+    "description": "Organisé par la Ville. Chalets, stands, animations, manège, patinoire. Détails à venir\n> De 14h à 20h\n> De 10h à 20h les samedis\n> Fermé les 14 et 15 décembre\n\nType de public : Tout public\nAnimaux acceptés : Oui",
+    "street": "Place Léopold",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-10-19",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/dc/5f/dc5fb3a3bd609f0edc0fe4c502745da7a9c7b0599397b1f80ce6fbd684566ff6-large.jpg"
+  },
+  {
+    "uuid": "al-6534673",
+    "title": "Atelier dessous de verre en marqueterie bois, près de Nancy",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-02-13",
+    "dateText": "",
+    "schedule": "",
+    "place": "17 route nationale 57",
+    "city": "Bainville-aux-Miroirs",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/3ddcaaf2db1ef43dc248.jpg",
+    "url": "https://www.alentoor.fr/bainville-aux-miroirs/agenda/6534673-atelier-dessous-de-verre-en-marqueterie-bois-pres-de-nancy",
+    "source": "alentoor",
+    "description": "Découvrez la marqueterie de bois et initiez-vous à un savoir-faire artisanal le temps d'un atelier de 4 heures, près de Nancy.**\n\nAu cours de cet atelier, vous découvrirez les principes de la marqueterie et apprendrez à jouer avec les nuances, les veinages et les couleurs naturelles des différentes essences de bois.\nGuidé(e) pas à pas, vous réaliserez votre propre composition en assemblant de fines pièces de bois pour créer deux dessous de verre uniques.\n\nDe la découverte des matériaux aux geste",
+    "street": "17 route nationale 57",
+    "postalCode": "54290",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/1f/3d/1f3dd80a305eb3dec9e8dd9b3331d2ed952e451c61c7a2d241410964f408ae7b-large.jpg"
+  },
+  {
+    "uuid": "al-6510168",
+    "title": "Spectacle \"Cendrillon\" - Théâtre du Héron",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "Théâtre du Héron",
+    "city": "Domèvre-en-Haye",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/878f8ef4fcb9817dea6a.jpg",
+    "url": "https://www.alentoor.fr/domevre-en-haye/agenda/6510168-spectacle-cendrillon-theatre-du-heron",
+    "source": "alentoor",
+    "description": "Du conte de Charles Perrault, Joël Pommerat a gardé le motif : une jeune orpheline, une méchante belle-mère, deux affreuses belles-soeurs, un roi, un prince, une fée et un bal fastueux. Mais l'intelligence de ce texte repose sur la capacité de son auteur à utiliser une trame connue de tous pour nous raconter une toute autre histoire.\n\nLa pièce parle d'amour, certes, mais pas celui qu'un prince charmant offrirait au premier coup d'oeil.\n\nL'amour dont il est question ici est celui qui unit une mèr",
+    "street": "2 place de l'Église",
+    "postalCode": "54385",
+    "fetchedAt": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/c4/b1/c4b137be0375d9923715ead4808658faa85cb11764383e48f6b79e8cef5e0449-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6469393",
+    "title": "Concerts de l'Atelier Gaupillat",
+    "category": "musiques-actuelles",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-02-14",
+    "dateText": "",
+    "schedule": "",
+    "place": "Eirl Gaupillat facteur d'orgues",
+    "city": "Noviant-aux-Prés",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/bee72a7f6fbf4e42b3ea.jpg",
+    "url": "https://www.alentoor.fr/noviant-aux-pres/agenda/6469393-concerts-de-l-atelier-gaupillat",
+    "source": "alentoor",
+    "description": "Dans l'intimité d'un salon, les \"Concerts de l'Atelier\" proposent de découvrir Adam Campbell (saxophone baryton) et Isabelle Aubert (piano).\n\nAu programme, des oeuvres de Rachmaninov, Dvorak ou encore Schumann.\n\nPlaces limitées - sur inscription obligatoire :\n- samedi\n- dimanche\n\nToute la programmation à venir sur le site.\n\nType de public : Tout public",
+    "street": "31ter rue Jean-de-Beauvau",
+    "postalCode": "54385",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/e9/38/e93844ce85437590411a4edb083eb652810ce8138cdb241958aedb86153d98be-large.jpg"
+  },
+  {
+    "uuid": "al-6534640",
+    "title": "Contes et histoires – Noël au château",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "4 place du château",
+    "city": "Haroué",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/6ec835988f9762b30a3e.jpg",
+    "url": "https://www.alentoor.fr/haroue/agenda/6534640-contes-et-histoires-noel-au-chateau",
+    "source": "alentoor",
+    "description": "Que d'occasions de se retrouver au Château de Haroué pour fêter Noël en famille ou entre amis ! Au programme : contes musicaux, chorale et spectacles pour petits et grands, pour partager des moments de magie et de convivialité au cœur des fêtes de fin d'année.\nRéservation obligatoire (Les enfants doivent être accompagnés : 2 enfants par adulte gratuit)\n\n- Nico et Jean-No, la véritable histoire du Père Noël (à partir de 3 ans)\nUn conte musical plein de magie ! Un certain Nicolas est allé au pôle",
+    "street": "4 place du château",
+    "postalCode": "54740",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/98/94/98948fae43a7842632bbd81127ab74377f108d08e0b92f5a184aed3918298ecb-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6328286",
+    "title": "Conférences Ahce",
+    "category": "conference",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "1er étage du Commun sud du Château",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/6c35e9cf0463675dd449.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6328286-conferences-ahce",
+    "source": "alentoor",
+    "description": "Le mercredi 9 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, M René Duren nous présentera: L'OPERA BOUFFE D'OFFENBACH \"ORPH2E AUX ENFERS\". Le mercredi 16 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, nous partagerons nos regards sur des photos. Diego Ropele animera la soirée. Chacun pourra s'exprimer à propos d'une photo de son choix. Le 21 décembre une journée gastronomie et histoire est organisée par Daniel Halfinger et Diego Ropele;si vous voulez par",
+    "street": "Place de la 2ème Dc",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "serieUuid": "al-6328286",
+    "addedAt": "2026-10-29",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/2d/58/2d586a8ca9fcd681b39147c5529a0c74ce2dd33b1569b7a12e0cb02ccbddb36d-large.jpg"
+  },
+  {
+    "uuid": "al-6328286-j2",
+    "title": "Conférences Ahce",
+    "category": "conference",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "1er étage du Commun sud du Château",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/6c35e9cf0463675dd449.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6328286-conferences-ahce",
+    "source": "alentoor",
+    "description": "Le mercredi 9 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, M René Duren nous présentera: L'OPERA BOUFFE D'OFFENBACH \"ORPH2E AUX ENFERS\". Le mercredi 16 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, nous partagerons nos regards sur des photos. Diego Ropele animera la soirée. Chacun pourra s'exprimer à propos d'une photo de son choix. Le 21 décembre une journée gastronomie et histoire est organisée par Daniel Halfinger et Diego Ropele;si vous voulez par",
+    "street": "Place de la 2ème Dc",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "serieUuid": "al-6328286",
+    "addedAt": "2026-10-29",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/2d/58/2d586a8ca9fcd681b39147c5529a0c74ce2dd33b1569b7a12e0cb02ccbddb36d-large.jpg"
+  },
+  {
+    "uuid": "al-6328286-j3",
+    "title": "Conférences Ahce",
+    "category": "conference",
+    "subcats": [],
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "dateText": "",
+    "schedule": "",
+    "place": "1er étage du Commun sud du Château",
+    "city": "Lunéville",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/6c35e9cf0463675dd449.jpg",
+    "url": "https://www.alentoor.fr/luneville/agenda/6328286-conferences-ahce",
+    "source": "alentoor",
+    "description": "Le mercredi 9 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, M René Duren nous présentera: L'OPERA BOUFFE D'OFFENBACH \"ORPH2E AUX ENFERS\". Le mercredi 16 décembre à 17h, dans les locaux de l'AHCE au château de Lunéville, nous partagerons nos regards sur des photos. Diego Ropele animera la soirée. Chacun pourra s'exprimer à propos d'une photo de son choix. Le 21 décembre une journée gastronomie et histoire est organisée par Daniel Halfinger et Diego Ropele;si vous voulez par",
+    "street": "Place de la 2ème Dc",
+    "postalCode": "54300",
+    "fetchedAt": "2026-12-10",
+    "serieUuid": "al-6328286",
+    "addedAt": "2026-10-29",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/2d/58/2d586a8ca9fcd681b39147c5529a0c74ce2dd33b1569b7a12e0cb02ccbddb36d-large.jpg"
+  },
+  {
+    "uuid": "al-6295317",
+    "title": "Spectacle équestre : le Noël du Chat Botté",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "Entree Par Flavigny Sur Moselle",
+    "city": "Benney",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/ecaa5948441c9e987511.jpg",
+    "url": "https://www.alentoor.fr/benney/agenda/6295317-spectacle-equestre-le-noel-du-chat-botte",
+    "source": "alentoor",
+    "description": "La nuit de Noël, un jeune homme reçoit en cadeau de son père… un chat particulier.\nDoué de la parole et se comportant comme un humain, il propose, afin d’améliorer la condition de son maître, d’en faire le marquis de Carabas avec la promesse qu’il épousera la fille du roi, le lendemain, jour de Noël, en échange d’un sac et… d’un chapeau.\nMais pour cela, il va lui falloir vivre mille péripéties et affronter tous les dangers en usant de ruse et de malice… Une histoire de Noël magique, féérique, mo",
+    "street": "Entree Par Flavigny Sur Moselle",
+    "postalCode": "54740",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-08-20",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/99/36/99361eb396df63b6d089a6222fee66405ca3739af3502aef7d96f0b719d93392-large.jpg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "al-6500329",
+    "title": "Il faut bruler maman",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "",
+    "place": "2 rue Poincaré",
+    "city": "Château-Salins",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/05cee2b9460276f3a46e.jpg",
+    "url": "https://www.alentoor.fr/chateau-salins/agenda/6500329-il-faut-bruler-maman",
+    "source": "alentoor",
+    "description": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "2 rue Poincaré",
+    "postalCode": "57170",
+    "fetchedAt": "2026-11-26",
+    "serieUuid": "al-6500329",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/16/94/1694a33427e449790d6c502096ad38d9ab877aeabf742b8663b7550d356d0a51-large.jpg"
+  },
+  {
+    "uuid": "al-6500329-j2",
+    "title": "Il faut bruler maman",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "2 rue Poincaré",
+    "city": "Château-Salins",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/05cee2b9460276f3a46e.jpg",
+    "url": "https://www.alentoor.fr/chateau-salins/agenda/6500329-il-faut-bruler-maman",
+    "source": "alentoor",
+    "description": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "2 rue Poincaré",
+    "postalCode": "57170",
+    "fetchedAt": "2026-11-26",
+    "serieUuid": "al-6500329",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/16/94/1694a33427e449790d6c502096ad38d9ab877aeabf742b8663b7550d356d0a51-large.jpg"
+  },
+  {
+    "uuid": "al-6500329-j3",
+    "title": "Il faut bruler maman",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "dateText": "",
+    "schedule": "",
+    "place": "2 rue Poincaré",
+    "city": "Château-Salins",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/05cee2b9460276f3a46e.jpg",
+    "url": "https://www.alentoor.fr/chateau-salins/agenda/6500329-il-faut-bruler-maman",
+    "source": "alentoor",
+    "description": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "2 rue Poincaré",
+    "postalCode": "57170",
+    "fetchedAt": "2026-11-26",
+    "serieUuid": "al-6500329",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/16/94/1694a33427e449790d6c502096ad38d9ab877aeabf742b8663b7550d356d0a51-large.jpg"
+  },
+  {
+    "uuid": "al-6500329-j4",
+    "title": "Il faut bruler maman",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-22",
+    "endDate": "2026-12-22",
+    "dateText": "",
+    "schedule": "",
+    "place": "2 rue Poincaré",
+    "city": "Château-Salins",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/05cee2b9460276f3a46e.jpg",
+    "url": "https://www.alentoor.fr/chateau-salins/agenda/6500329-il-faut-bruler-maman",
+    "source": "alentoor",
+    "description": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "2 rue Poincaré",
+    "postalCode": "57170",
+    "fetchedAt": "2026-11-26",
+    "serieUuid": "al-6500329",
+    "addedAt": "2026-11-26",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/16/94/1694a33427e449790d6c502096ad38d9ab877aeabf742b8663b7550d356d0a51-large.jpg"
   },
   {
     "uuid": "al-6522014",
@@ -8677,6 +3186,70 @@ const EVENTS = [
     ],
     "addedAt": "2026-11-28",
     "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42401_min.jpg"
+  },
+  {
+    "uuid": "al-6522008",
+    "title": "Concert - Tango à deux voix",
+    "category": "musiques-actuelles",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "16h",
+    "place": "Pôle associatif",
+    "city": "Houdemont",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/b2bcdff184643452e282.jpg",
+    "url": "https://www.alentoor.fr/houdemont/agenda/6522008-concert-tango-a-deux-voix",
+    "source": "alentoor",
+    "description": "Concert de tango à deux voix en partenariat avec la Médiathèque départementale de Meurthe-et-Moselle.\n\nVenez partager un moment musical chaleureux et laissez-vous transporter par les sonorités envoûtantes du tango, entre mélodies et complicité des voix.\n\nType de public : Tout public\nAnimaux acceptés : Non",
+    "street": "12 rue des Saules",
+    "postalCode": "54180",
+    "fetchedAt": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/49/4e/494e0c8522a3ccd9227e1b65a50d9b9b821ec3c1b548cbe6461c8dcef8182c87-large.jpg"
+  },
+  {
+    "uuid": "icn-1271",
+    "title": "TÉLÉTHON 2026 À VANDŒUVRE-LÈS-NANCY : UNE JOURNÉE AQUATIQUE ET SOLIDAIRE À LA PISCINE MICHEL BERTRAND",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "dateText": "",
+    "schedule": "10:48",
+    "place": "Vandœuvre-lès-Nancy, France",
+    "city": "",
+    "free": false,
+    "reservation": false,
+    "image": "https://www.ici-c-nancy.fr/images/icagenda/thumbs/themes/ic_medium_w300h300q100_telethon-vandoeuvre.jpg",
+    "url": "https://www.ici-c-nancy.fr/agenda/1271-telethon-2026-a-vandoeuvre-les-nancy-une-journee-aquatique-et-solidaire-a-la-piscine-michel-bertrand/2026-12-19-10-48.html",
+    "source": "ici-c-nancy",
+    "addedAt": "2026-12-19",
+    "fallbackImage": "affiches-auto/icn-1271-2026-12-19-7cemi9.svg"
+  },
+  {
+    "uuid": "lac-42351",
+    "title": "Son et Lumière Saint-Nicolas Nancy",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-19",
+    "endDate": "2027-01-03",
+    "dateText": "Du 20 novembre 2026 au 3 janvier 2027",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/c65700e47754f7874d62.jpg",
+    "url": "https://www.lorraineaucoeur.com/evt-42351/son-et-lumiere-saint-nicolas-nancy/meurthe-et-moselle-nancy/marche-de-noel-fetes-saint-nicolas-2026",
+    "source": "lorraineaucoeur",
+    "addedAt": "2026-12-07",
+    "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42351_min.png",
+    "tags": [
+      "incontournable"
+    ]
   },
   {
     "uuid": "fb-30106879372275528",
@@ -8947,6 +3520,35 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d-j2",
+    "title": "Le voyage d'Alphonse - Cie En Verre et contre Tout",
+    "category": "jeune-public",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Jeune public"
+    ],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "de 16h à 17h30",
+    "place": "Le Lem",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/bf452167910aef813a41.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3dc33b8c-aab7-11f1-9731-599ca991f85d",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-le-voyage-dalphonse-cie-en-verre-et-contre-tout/"
+    ],
+    "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
+    "addedAt": "2026-09-08",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg"
+  },
+  {
     "uuid": "47c90502-efbe-11f1-9ce3-e9a265b62da1",
     "title": "Atelier de tissu aérien",
     "category": "activite",
@@ -8967,10 +3569,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-tissu-aerien/"
     ],
     "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/47c90502-efbe-11f1-9ce3-e9a265b62da1/0/ORIGINE_M_6b127c5b4c9e4.jpeg",
     "tags": [
       "atypique"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/47c90502-efbe-11f1-9ce3-e9a265b62da1/0/ORIGINE_M_6b127c5b4c9e4.jpeg"
   },
   {
     "uuid": "ce682570-7ad9-11f1-8ce7-23ffcf1867db",
@@ -8997,10 +3599,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1305411008423072/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ce682570-7ad9-11f1-8ce7-23ffcf1867db/0/ORIGINE_M_6a4e5f6b88330.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ce682570-7ad9-11f1-8ce7-23ffcf1867db/0/ORIGINE_M_6a4e5f6b88330.jpeg"
   },
   {
     "uuid": "2ddb4da2-7ada-11f1-9374-2d1de7da609f",
@@ -9031,33 +3633,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2ddb4da2-7ada-11f1-9374-2d1de7da609f/0/ORIGINE_M_6a4e600ba9aee.jpeg"
   },
   {
-    "uuid": "fb-1894999834859420",
-    "title": "9ème Édition Noël en Gospel_Isabelle Abildtrup & Happy Souls Gospel",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Spectacle",
-      "Concert"
-    ],
-    "date": "2026-12-20",
-    "endDate": "2026-12-20",
-    "dateText": "20 déc. à 17:00",
-    "schedule": "17h",
-    "place": "Temple protestant de Nancy",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/fb/1894999834859420.jpg",
-    "url": "https://www.facebook.com/events/1894999834859420/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=95fc2e8e-f3e2-11f1-97f2-e7ece2f2b1f6",
-      "https://www.destination-nancy.com/fete-manifestation/concert-noel-en-gospel-9eme-edition/"
-    ],
-    "addedAt": "2026-12-10"
-  },
-  {
     "uuid": "9dc69216-1bc1-11f1-80ee-79539a25a29c",
     "title": "Musée en famille \"L'aventure de Mousse\"",
     "category": "jeune-public",
@@ -9075,12 +3650,53 @@ const EVENTS = [
     "image": "images/c/e20682cb001a4bce5952.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9dc69216-1bc1-11f1-80ee-79539a25a29c",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-musee-en-famille-laventure-de-mousse-la-grenouille/"
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-musee-en-famille-laventure-de-mousse-la-grenouille/"
     ],
     "addedAt": "2026-09-15",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9dc69216-1bc1-11f1-80ee-79539a25a29c/0/1-1_M_69aed4fe7154f.jpeg",
     "tags": [
       "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9dc69216-1bc1-11f1-80ee-79539a25a29c/0/1-1_M_69aed4fe7154f.jpeg"
+  },
+  {
+    "uuid": "dn-25147",
+    "title": "Opéra - Candide",
+    "category": "musique-classique",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/4ebf8ba46c0fb84ee557.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/opera-candide/",
+    "source": "destination-nancy",
+    "addedAt": "2026-10-12",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019376/ce03e43a6f7150ed-800x520.webp"
+  },
+  {
+    "uuid": "dn-28934",
+    "title": "Visite guidée - Nancy Insolite - La Madeleine",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/13628119356148e2efde.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/visite-guidee-nancy-insolite-la-madeleine/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-06",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020954/1e118940540620b4-800x520.webp",
+    "tags": [
+      "atypique"
     ]
   },
   {
@@ -9101,6 +3717,29 @@ const EVENTS = [
     "source": "destination-nancy",
     "addedAt": "2026-12-05",
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020952/b954365a00620f1a-800x520.webp"
+  },
+  {
+    "uuid": "fb-1894999834859420",
+    "title": "9ème Édition Noël en Gospel_Isabelle Abildtrup & Happy Souls Gospel",
+    "category": "musiques-actuelles",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "20 déc. à 17:00",
+    "schedule": "17h",
+    "place": "Temple protestant de Nancy",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/1894999834859420.jpg",
+    "url": "https://www.facebook.com/events/1894999834859420/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/concert-noel-en-gospel-9eme-edition/"
+    ],
+    "addedAt": "2026-12-10"
   },
   {
     "uuid": "zen-les-quatre-saisons",
@@ -9183,6 +3822,25 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "lac-42446",
+    "title": "Fête Mille et Une Lettres à Tomblaine",
+    "category": "festival",
+    "subcats": [],
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Tomblaine",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/3f6eb208cec2022fd319.jpg",
+    "url": "https://www.lorraineaucoeur.com/evt-42446/fete-mille-et-une-lettres-a-tomblaine/meurthe-et-moselle-tomblaine/fete-animation",
+    "source": "lorraineaucoeur",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.lorraineaucoeur.com/uploads/compte/images/3517/event42446_min.jpg"
+  },
+  {
     "uuid": "lac-42427",
     "title": "Concert d'orgue à Maxéville",
     "category": "musiques-actuelles",
@@ -9245,6 +3903,35 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d-j3",
+    "title": "Le voyage d'Alphonse - Cie En Verre et contre Tout",
+    "category": "jeune-public",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Jeune public"
+    ],
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "dateText": "",
+    "schedule": "de 16h à 17h30",
+    "place": "Le Lem",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/bf452167910aef813a41.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3dc33b8c-aab7-11f1-9731-599ca991f85d",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-le-voyage-dalphonse-cie-en-verre-et-contre-tout/"
+    ],
+    "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
+    "addedAt": "2026-09-08",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg"
+  },
+  {
     "uuid": "d7a3f1a8-ecd7-11f1-8978-b5230163fd5f",
     "title": "Ateliers de La Fresque du Climat",
     "category": "activite",
@@ -9291,67 +3978,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-mon-sapin-de-noel/"
     ],
     "addedAt": "2026-11-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/1c51c756-e4ba-11f1-8aa2-8bef27bcf095/0/1-1_M_6b00015070e79.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "cx-stage-python-de-noel-pour-les-12-17-ans",
-    "title": "Stage Python de Noël pour les 12-17 ans",
-    "category": "activite",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
     ],
-    "date": "2026-12-21",
-    "endDate": "2026-12-30",
-    "dateText": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026",
-    "schedule": "",
-    "place": "Les codeurs en herbe",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9d0908433223c62094b6.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/stage-python-de-noel-pour-les-12-17-ans",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=892b0e00-e71c-11f1-bd52-0d287610ddc4",
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-stage-python-de-noel-pour-les-12-17-ans/",
-      "https://www.lorraineaucoeur.com/evt-42378/stage-python-de-noel-pour-les-12-17-ans-a-nancy/meurthe-et-moselle-nancy/stage",
-      "https://www.facebook.com/events/3445605772313742/"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6b035099a41a8-stage-python-de-noel-pour-les-12-17-ans.jpg"
-  },
-  {
-    "uuid": "cx-stage-de-noel-codage-et-robotique-8-14-ans",
-    "title": "Stage de Noël codage et robotique, 8-14 ans",
-    "category": "activite",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2026-12-21",
-    "endDate": "2026-12-30",
-    "dateText": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026",
-    "schedule": "",
-    "place": "Les codeurs en herbe",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/13b0bc546562b3812b05.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/stage-de-noel-codage-et-robotique-8-14-ans",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=474449ba-e71d-11f1-a018-27779e6ce022",
-      "https://www.destination-nancy.com/fete-manifestation/stage-de-noel-codage-et-robotique-pour-les-8-14-ans/",
-      "https://www.lorraineaucoeur.com/evt-42377/stage-codage-robotique-nancy-vacances-noel/meurthe-et-moselle-nancy/stage"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/11/6b034d924c664-stage-de-noel-codage-et-robotique-8-14-ans.jpg"
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/1c51c756-e4ba-11f1-8aa2-8bef27bcf095/0/1-1_M_6b00015070e79.jpeg"
   },
   {
     "uuid": "bc94c4ac-e81b-11f1-a5ee-dd033daba784",
@@ -9399,27 +4029,72 @@ const EVENTS = [
     ]
   },
   {
-    "uuid": "fb-1699317378651467",
-    "title": "Visite du centre historique & patrimoine UNESCO",
+    "uuid": "cx-stage-de-noel-codage-et-robotique-8-14-ans",
+    "title": "Stage de Noël codage et robotique, 8-14 ans",
     "category": "activite",
     "subcats": [],
     "date": "2026-12-21",
-    "endDate": "2026-12-21",
-    "dateText": "21 déc. à 14:30",
-    "schedule": "14h30",
-    "place": "Ville de Nancy",
+    "endDate": "2026-12-30",
+    "dateText": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026",
+    "schedule": "",
+    "place": "Les codeurs en herbe",
     "city": "Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/fb/1699317378651467.jpg",
-    "url": "https://www.facebook.com/events/1699317378651467/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
+    "image": "images/c/13b0bc546562b3812b05.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/stage-de-noel-codage-et-robotique-8-14-ans",
+    "source": "curieux-net",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-centre-historique-et-patrimoine-unesco-de-nancy-la-madeleine/"
+      "https://www.destination-nancy.com/fete-manifestation/stage-de-noel-codage-et-robotique-pour-les-8-14-ans/",
+      "https://www.lorraineaucoeur.com/evt-42377/stage-codage-robotique-nancy-vacances-noel/meurthe-et-moselle-nancy/stage",
+      "https://www.facebook.com/events/3445605772313742/"
     ],
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-09",
+    "imageSource": "https://www.curieux.net/img/e/2026/11/6b034d924c664-stage-de-noel-codage-et-robotique-8-14-ans.jpg"
+  },
+  {
+    "uuid": "cx-stage-python-de-noel-pour-les-12-17-ans",
+    "title": "Stage Python de Noël pour les 12-17 ans",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-21",
+    "endDate": "2026-12-30",
+    "dateText": "Du lundi 21 décembre 2026 au mercredi 23 décembre 2026",
+    "schedule": "",
+    "place": "Les codeurs en herbe",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/9d0908433223c62094b6.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/stage-python-de-noel-pour-les-12-17-ans",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-stage-python-de-noel-pour-les-12-17-ans/",
+      "https://www.lorraineaucoeur.com/evt-42378/stage-python-de-noel-pour-les-12-17-ans-a-nancy/meurthe-et-moselle-nancy/stage"
+    ],
+    "addedAt": "2026-12-09",
+    "imageSource": "https://www.curieux.net/img/e/2026/11/6b035099a41a8-stage-python-de-noel-pour-les-12-17-ans.jpg"
+  },
+  {
+    "uuid": "vln-618",
+    "title": "Sécurité routière seniors : conduisez en toute sérénité à Villers-lès-Nancy !",
+    "category": "citoyennete",
+    "subcats": [
+      "Sénior"
+    ],
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "dateText": "",
+    "schedule": "9h à 12h",
+    "place": "Résidence autonomie Paul Adam",
+    "city": "Villers-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/24568a7a697b9b0d8f5d.jpg",
+    "url": "https://www.villerslesnancy.fr/agenda/evenement/securite-routiere-seniors-conduisez-en-toute-serenite-a-villers-les-nancy",
+    "source": "villers-les-nancy",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/Affiche_VILLERS.png"
   },
   {
     "uuid": "fb-1123984637207687",
@@ -9529,6 +4204,56 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "lud-stage-de-hip-hop",
+    "title": "Stage de Hip-Hop",
+    "category": "activite",
+    "subcats": [
+      "sport"
+    ],
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Ludres",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/cc0830dfbf2ec46531fc.jpg",
+    "url": "https://www.ludres.com/liste-evenements/stage-de-hip-hop/",
+    "source": "ludres",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.ludres.com/wp-content/uploads/2026/12/stage-hip-hop.jpg"
+  },
+  {
+    "uuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d-j4",
+    "title": "Le voyage d'Alphonse - Cie En Verre et contre Tout",
+    "category": "jeune-public",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Jeune public"
+    ],
+    "date": "2026-12-22",
+    "endDate": "2026-12-22",
+    "dateText": "",
+    "schedule": "de 16h à 17h30",
+    "place": "Le Lem",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/bf452167910aef813a41.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3dc33b8c-aab7-11f1-9731-599ca991f85d",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-le-voyage-dalphonse-cie-en-verre-et-contre-tout/"
+    ],
+    "serieUuid": "3dc33b8c-aab7-11f1-9731-599ca991f85d",
+    "addedAt": "2026-09-08",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3dc33b8c-aab7-11f1-9731-599ca991f85d/0/ORIGINE_M_6a9ead45cacb7.jpeg"
+  },
+  {
     "uuid": "2cc8f58e-a787-11f1-b1f7-f5f996fe8380",
     "title": "Sapin de noël",
     "category": "jeune-public",
@@ -9549,10 +4274,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/atelier-artistique-fabrication-dun-sapin-de-noel/"
     ],
     "addedAt": "2026-09-04",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2cc8f58e-a787-11f1-b1f7-f5f996fe8380/0/1-1_M_6a9954a418b87.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2cc8f58e-a787-11f1-b1f7-f5f996fe8380/0/1-1_M_6a9954a418b87.jpeg"
   },
   {
     "uuid": "b556c70c-dc85-11ee-8787-fb24c87b6ccb",
@@ -9573,13 +4298,14 @@ const EVENTS = [
     "image": "images/c/e994102cb5d99361b20f.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=b556c70c-dc85-11ee-8787-fb24c87b6ccb",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/atelier-jeunesse-20-000-lieues-sous-les-mers/"
+      "https://www.destination-nancy.com/fete-manifestation/atelier-jeunesse-20-000-lieues-sous-les-mers/",
+      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-20-000-lieues-sous-les-mers/"
     ],
     "addedAt": "2026-11-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b556c70c-dc85-11ee-8787-fb24c87b6ccb/0/1-1_M_6ae85a6f9ddb2.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b556c70c-dc85-11ee-8787-fb24c87b6ccb/0/1-1_M_6ae85a6f9ddb2.jpeg"
   },
   {
     "uuid": "74ee2d00-fd8f-11ef-9ef2-415a12b34506",
@@ -9603,10 +4329,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/atelier-jeunesse-au-fond-des-oceans/"
     ],
     "addedAt": "2026-11-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/74ee2d00-fd8f-11ef-9ef2-415a12b34506/0/1-1_M_6ae8596022663.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/74ee2d00-fd8f-11ef-9ef2-415a12b34506/0/1-1_M_6ae8596022663.jpeg"
   },
   {
     "uuid": "dn-25319",
@@ -9662,11 +4388,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/atelier-cinema/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-14",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "famille"
     ]
@@ -9847,10 +4573,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-guirlande-suspension-de-noel/"
     ],
     "addedAt": "2026-11-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a223e81c-e4c6-11f1-8009-a1d5c0d95d63/0/1-1_M_6b001640cf597.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a223e81c-e4c6-11f1-8009-a1d5c0d95d63/0/1-1_M_6b001640cf597.jpeg"
   },
   {
     "uuid": "fb-2645299022559959",
@@ -9874,6 +4600,25 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/visite-guidee-nancy-street-art-la-madeleine/"
     ],
     "addedAt": "2026-12-10"
+  },
+  {
+    "uuid": "dn-29160",
+    "title": "Visite et atelier - Goûter artistique",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-23",
+    "endDate": "2026-12-23",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/0a0dae5f1227df4a90b9.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/visite-et-atelier-gouter-artistique/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021020/2b6b426d15406e89-800x520.webp"
   },
   {
     "uuid": "al-6534681",
@@ -10066,7 +4811,33 @@ const EVENTS = [
     ],
     "serieUuid": "778cecf0-aab7-11f1-b1da-e58cbb17ef7d",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/778cecf0-aab7-11f1-b1da-e58cbb17ef7d/0/ORIGINE_M_6a9eada6bbac2.jpeg",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/778cecf0-aab7-11f1-b1da-e58cbb17ef7d/0/ORIGINE_M_6a9eada6bbac2.jpeg"
+  },
+  {
+    "uuid": "al-6534644",
+    "title": "Atelier de vannerie parent-enfant",
+    "category": "activite",
+    "subcats": [],
+    "date": "2026-12-29",
+    "endDate": "2026-12-29",
+    "dateText": "",
+    "schedule": "de 14h30 à 16h",
+    "place": "L'Agora de PAMbio",
+    "city": "Pont-à-Mousson",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/161e5ca3995666f1ae2b.jpg",
+    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6534644-atelier-de-vannerie-parent-enfant",
+    "source": "alentoor",
+    "description": "Atelier parents-enfants spécial Noël : Renne en osier\n\nAtelier adapté aux débutants\n\nLa matière, la technique et les outils sont fournis ; vous arriverez avec un tablier et repartirez avec votre objet tressé et de la fierté plein les yeux. \n\nType de public : Tout public",
+    "street": "9 rue du 26ème Bataillon des Chasseurs à Pied",
+    "postalCode": "54700",
+    "fetchedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://www.alentoor.fr/photos/classifieds/b8/e4/b8e4ed6648060b4c2dbdc6882e2ba846ddfc21c67d6b8d1f02154ffc086f1ed6-large.jpg",
     "tags": [
       "famille"
     ]
@@ -10095,36 +4866,10 @@ const EVENTS = [
     ],
     "serieUuid": "778cecf0-aab7-11f1-b1da-e58cbb17ef7d",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/778cecf0-aab7-11f1-b1da-e58cbb17ef7d/0/ORIGINE_M_6a9eada6bbac2.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "al-6534644",
-    "title": "Atelier de vannerie parent-enfant",
-    "category": "activite",
-    "subcats": [],
-    "date": "2026-12-29",
-    "endDate": "2026-12-29",
-    "dateText": "",
-    "schedule": "de 14h30 à 16h",
-    "place": "L'Agora de PAMbio",
-    "city": "Pont-à-Mousson",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/161e5ca3995666f1ae2b.jpg",
-    "url": "https://www.alentoor.fr/pont-a-mousson/agenda/6534644-atelier-de-vannerie-parent-enfant",
-    "source": "alentoor",
-    "description": "Atelier parents-enfants spécial Noël : Renne en osier\n\nAtelier adapté aux débutants\n\nLa matière, la technique et les outils sont fournis ; vous arriverez avec un tablier et repartirez avec votre objet tressé et de la fierté plein les yeux. \n\nType de public : Tout public",
-    "street": "9 rue du 26ème Bataillon des Chasseurs à Pied",
-    "postalCode": "54700",
-    "fetchedAt": "2026-12-10",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/b8/e4/b8e4ed6648060b4c2dbdc6882e2ba846ddfc21c67d6b8d1f02154ffc086f1ed6-large.jpg",
-    "tags": [
-      "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/778cecf0-aab7-11f1-b1da-e58cbb17ef7d/0/ORIGINE_M_6a9eada6bbac2.jpeg"
   },
   {
     "uuid": "al-6500307",
@@ -10335,7 +5080,7 @@ const EVENTS = [
     "city": "Blénod-lès-Pont-À-Mousson",
     "free": false,
     "reservation": false,
-    "image": "images/c/1335c85ba1ee0d868a40.jpg",
+    "image": "https://www.alentoor.fr/photos/classifieds/ff/84/ff84b74b1227b5e97fee914ed4c08b78c759ea098822431371ba4d4ef8131957-large.jpg",
     "url": "https://www.alentoor.fr/blenod-les-pont-a-mousson/agenda/6476266-reveillon-de-l-association-ambroise-croizat",
     "source": "alentoor",
     "description": "Réveillon de l'Association Ambroise Croizat\n\nL'Association Ambroise Croizat vous donne rendez-vous le 31 décembre pour célébrer la nouvelle année lors d'une soirée festive et conviviale !\n\nRéservations à patrice265@wanadoo.fr ou au 06 76 14 21 33\n\nType de public : Tout public",
@@ -10343,7 +5088,7 @@ const EVENTS = [
     "postalCode": "54700",
     "fetchedAt": "2026-12-10",
     "addedAt": "2026-12-10",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/ff/84/ff84b74b1227b5e97fee914ed4c08b78c759ea098822431371ba4d4ef8131957-large.jpg",
+    "fallbackImage": "affiches-auto/al-6476266-2026-12-31-out0co.svg",
     "tags": [
       "fun"
     ]
@@ -10607,6 +5352,25 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "lx-reveillon-du-31-decembre",
+    "title": "Réveillon du 31 décembre",
+    "category": "autre",
+    "subcats": [],
+    "date": "2026-12-31",
+    "endDate": "2026-12-31",
+    "dateText": "",
+    "schedule": "",
+    "place": "Salle Monta",
+    "city": "Laxou",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/8098647aca28e0cbb614.jpg",
+    "url": "https://www.laxou.fr/fr/agenda/reveillon-du-31-decembre_-d.html",
+    "source": "laxou",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.laxou.fr/globalflexit/images/img_base/agendas/297/1200_630_7_reveillon2026.png"
+  },
+  {
     "uuid": "fb-1688984532823096",
     "title": "Candlelight : Les Quatre Saisons de Vivaldi",
     "category": "autre",
@@ -10787,10 +5551,10 @@ const EVENTS = [
       "https://www.nancy.fr/agenda/details-agenda?uuid=d6e6206a-eefd-11f1-9d09-9be2a14e266e"
     ],
     "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b57e815c-ed71-11f1-8a0c-e9f39ec9ca61/0/1-1_M_6b0ea10206352.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b57e815c-ed71-11f1-8a0c-e9f39ec9ca61/0/1-1_M_6b0ea10206352.jpeg"
   },
   {
     "uuid": "8d045770-ed70-11f1-9113-35e7b414f554",
@@ -10824,78 +5588,6 @@ const EVENTS = [
     ],
     "date": "2027-01-06",
     "endDate": "2027-01-06",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/0f8713c447b0bb295559.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-elise-franck-la-fuite/"
-    ],
-    "serieUuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c4d3914-ee5b-11f1-a936-fb23fcc2f07c/0/1-1_M_6b102bebec56a.jpeg"
-  },
-  {
-    "uuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c-j2",
-    "title": "Une heure, une oeuvre : Élise Franck, La fuite",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-07",
-    "endDate": "2027-01-07",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/0f8713c447b0bb295559.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-elise-franck-la-fuite/"
-    ],
-    "serieUuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c4d3914-ee5b-11f1-a936-fb23fcc2f07c/0/1-1_M_6b102bebec56a.jpeg"
-  },
-  {
-    "uuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c-j3",
-    "title": "Une heure, une oeuvre : Élise Franck, La fuite",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-08",
-    "endDate": "2027-01-08",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/0f8713c447b0bb295559.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-elise-franck-la-fuite/"
-    ],
-    "serieUuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c4d3914-ee5b-11f1-a936-fb23fcc2f07c/0/1-1_M_6b102bebec56a.jpeg"
-  },
-  {
-    "uuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c-j4",
-    "title": "Une heure, une oeuvre : Élise Franck, La fuite",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-09",
-    "endDate": "2027-01-09",
     "dateText": "",
     "schedule": "de 12h30 à 13h30",
     "place": "Musée des Beaux-Arts",
@@ -10970,11 +5662,11 @@ const EVENTS = [
     "city": "Nancy",
     "free": false,
     "reservation": false,
-    "image": "affiches-auto/dn-29113-2027-01-06-48mfzv.svg",
+    "image": "images/c/e938a40bf3f9b63d3818.jpg",
     "url": "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-contes-mediatheque-saint-pierre-2/",
     "source": "destination-nancy",
     "addedAt": "2026-12-10",
-    "autoPoster": true,
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021015/795b0479362f465b-800x520.webp",
     "tags": [
       "famille"
     ]
@@ -10992,66 +5684,84 @@ const EVENTS = [
     "city": "Nancy",
     "free": false,
     "reservation": false,
-    "image": "affiches-auto/dn-29114-2027-01-06-6dh4uy.svg",
+    "image": "images/c/5c7f05bf9ff0fba7aa01.jpg",
     "url": "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-contes-mediatheque-manufacture-2/",
     "source": "destination-nancy",
     "addedAt": "2026-12-10",
-    "autoPoster": true,
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021014/8675fc9bd7856be3-800x520.webp",
     "tags": [
       "famille"
     ]
   },
   {
-    "uuid": "2e15787c-8441-11f1-a7e5-e76661d05612",
+    "uuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c-j2",
+    "title": "Une heure, une oeuvre : Élise Franck, La fuite",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-07",
+    "endDate": "2027-01-07",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/0f8713c447b0bb295559.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-elise-franck-la-fuite/"
+    ],
+    "serieUuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c4d3914-ee5b-11f1-a936-fb23fcc2f07c/0/1-1_M_6b102bebec56a.jpeg"
+  },
+  {
+    "uuid": "fb-1693923162518058",
     "title": "Tout le ciel est nécessaire",
-    "category": "musique-classique",
+    "category": "autre",
     "subcats": [
       "Concert",
       "Opéra / lyrique"
     ],
     "date": "2027-01-07",
     "endDate": "2027-01-07",
-    "dateText": "",
-    "schedule": "19h",
+    "dateText": "7 janv.",
+    "schedule": "",
     "place": "Opéra national de Nancy-Lorraine",
     "city": "Nancy",
     "free": true,
     "reservation": true,
-    "image": "images/c/ec8f55ecf01298571b2e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2e15787c-8441-11f1-a7e5-e76661d05612",
+    "image": "images/fb/1693923162518058.jpg",
+    "url": "https://www.facebook.com/events/1693923162518058/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-tout-le-ciel-est-necessaire/",
-      "https://www.facebook.com/events/1693923162518058/"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=2e15787c-8441-11f1-a7e5-e76661d05612",
+      "https://www.destination-nancy.com/fete-manifestation/concert-tout-le-ciel-est-necessaire/"
     ],
-    "serieUuid": "2e15787c-8441-11f1-a7e5-e76661d05612",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2e15787c-8441-11f1-a7e5-e76661d05612/0/ORIGINE_M_6a5e2652aa943.jpeg"
+    "addedAt": "2026-12-19"
   },
   {
-    "uuid": "2e15787c-8441-11f1-a7e5-e76661d05612-j2",
-    "title": "Tout le ciel est nécessaire",
-    "category": "musique-classique",
-    "subcats": [
-      "Concert",
-      "Opéra / lyrique"
-    ],
-    "date": "2027-01-08",
-    "endDate": "2027-01-08",
+    "uuid": "vdv-26557",
+    "title": "Matinale Vand’Eco",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-01-07",
+    "endDate": "2027-01-07",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Opéra national de Nancy-Lorraine",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/ec8f55ecf01298571b2e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2e15787c-8441-11f1-a7e5-e76661d05612",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-tout-le-ciel-est-necessaire/",
-      "https://www.facebook.com/events/1693923162518058/"
-    ],
-    "serieUuid": "2e15787c-8441-11f1-a7e5-e76661d05612",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2e15787c-8441-11f1-a7e5-e76661d05612/0/ORIGINE_M_6a5e2652aa943.jpeg"
+    "schedule": "8h",
+    "place": "Mairie",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
+    "url": "https://www.vandoeuvre.fr/evenement/matinale-vandeco/",
+    "source": "vandoeuvre",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "zen-casse-noisette-2",
@@ -11121,6 +5831,56 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c-j3",
+    "title": "Une heure, une oeuvre : Élise Franck, La fuite",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-08",
+    "endDate": "2027-01-08",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/0f8713c447b0bb295559.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-elise-franck-la-fuite/"
+    ],
+    "serieUuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c4d3914-ee5b-11f1-a936-fb23fcc2f07c/0/1-1_M_6b102bebec56a.jpeg"
+  },
+  {
+    "uuid": "2e15787c-8441-11f1-a7e5-e76661d05612-j2",
+    "title": "Tout le ciel est nécessaire",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-01-08",
+    "endDate": "2027-01-08",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Opéra national de Nancy-Lorraine",
+    "city": "Nancy",
+    "free": true,
+    "reservation": true,
+    "image": "images/c/ec8f55ecf01298571b2e.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2e15787c-8441-11f1-a7e5-e76661d05612",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/concert-tout-le-ciel-est-necessaire/",
+      "https://www.facebook.com/events/1693923162518058/"
+    ],
+    "serieUuid": "2e15787c-8441-11f1-a7e5-e76661d05612",
+    "addedAt": "2026-07-21",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2e15787c-8441-11f1-a7e5-e76661d05612/0/ORIGINE_M_6a5e2652aa943.jpeg"
+  },
+  {
     "uuid": "2b863c26-4212-11f0-a885-5b7411380fb9",
     "title": "Les Années 80",
     "category": "musiques-actuelles",
@@ -11146,10 +5906,10 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/les-annees-80/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2b863c26-4212-11f0-a885-5b7411380fb9/0/ORIGINE_M_68419d819cf17.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2b863c26-4212-11f0-a885-5b7411380fb9/0/ORIGINE_M_68419d819cf17.jpeg"
   },
   {
     "uuid": "cx-sortie-de-residence-ne-z-vrose",
@@ -11225,6 +5985,30 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c-j4",
+    "title": "Une heure, une oeuvre : Élise Franck, La fuite",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/0f8713c447b0bb295559.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-elise-franck-la-fuite/"
+    ],
+    "serieUuid": "3c4d3914-ee5b-11f1-a936-fb23fcc2f07c",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3c4d3914-ee5b-11f1-a936-fb23fcc2f07c/0/1-1_M_6b102bebec56a.jpeg"
+  },
+  {
     "uuid": "d4f51eb8-05ca-11f1-9592-83ea71871cea",
     "title": "Amine Radi : La Suivette",
     "category": "spectacle",
@@ -11249,68 +6033,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1212958433559246/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d4f51eb8-05ca-11f1-9592-83ea71871cea/0/ORIGINE_M_6989fb2e0d784.jpeg",
     "tags": [
       "fun"
-    ]
-  },
-  {
-    "uuid": "fb-2043734976290709",
-    "title": "L'enfer c'est belle-mère - NANCY",
-    "category": "autre",
-    "subcats": [
-      "Humour",
-      "Théâtre"
     ],
-    "date": "2027-01-09",
-    "endDate": "2027-01-09",
-    "dateText": "9 janv.",
-    "schedule": "",
-    "place": "2027 à 19:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/2043734976290709.jpg",
-    "url": "https://www.facebook.com/events/2043734976290709/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=79c20cdc-c31a-11f1-a884-bd861e04195a",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-lenfer-cest-belle-mere/"
-    ],
-    "addedAt": "2026-11-12"
-  },
-  {
-    "uuid": "fb-1843673423296008",
-    "title": "Le faiseur de bulles - spectacle enfant - NANCY",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle",
-      "Humour",
-      "Jeune public"
-    ],
-    "date": "2027-01-09",
-    "endDate": "2027-01-09",
-    "dateText": "9 janv.",
-    "schedule": "",
-    "place": "2027 à 16:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/1843673423296008.jpg",
-    "url": "https://www.facebook.com/events/1843673423296008/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=5aae5924-c31d-11f1-995e-f3b9fcd7fed0",
-      "https://www.destination-nancy.com/fete-manifestation/theatre-le-faiseur-de-bulles/"
-    ],
-    "addedAt": "2026-11-12",
-    "tags": [
-      "famille"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d4f51eb8-05ca-11f1-9592-83ea71871cea/0/ORIGINE_M_6989fb2e0d784.jpeg"
   },
   {
     "uuid": "f788a776-ed71-11f1-8e59-0750e847f5b1",
@@ -11336,36 +6062,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f788a776-ed71-11f1-8e59-0750e847f5b1/0/1-1_M_6b0ea19b31ca0.jpeg"
   },
   {
-    "uuid": "fb-2572205326609334",
-    "title": "Synchronicité - mentalisme NANCY",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Spectacle",
-      "Théâtre"
-    ],
-    "date": "2027-01-09",
-    "endDate": "2027-01-09",
-    "dateText": "9 janv.",
-    "schedule": "",
-    "place": "2027 à 21:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/2572205326609334.jpg",
-    "url": "https://www.facebook.com/events/2572205326609334/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=2f896a90-c31d-11f1-ab42-7918855291d5",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-synchronicite/"
-    ],
-    "addedAt": "2026-11-12",
-    "tags": [
-      "atypique"
-    ]
-  },
-  {
     "uuid": "5fafeab2-ed72-11f1-96da-2b2d18001098",
     "title": "Tournoi des clics et des pions",
     "category": "activite",
@@ -11386,6 +6082,81 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5fafeab2-ed72-11f1-96da-2b2d18001098/0/1-1_M_6b0ea21ad3b40.jpeg"
   },
   {
+    "uuid": "fb-1843673423296008",
+    "title": "Le faiseur de bulles - spectacle enfant - NANCY",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "dateText": "9 janv.",
+    "schedule": "",
+    "place": "2027 à 16:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/1843673423296008.jpg",
+    "url": "https://www.facebook.com/events/1843673423296008/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-le-faiseur-de-bulles/"
+    ],
+    "addedAt": "2026-11-12",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "fb-2572205326609334",
+    "title": "Synchronicité - mentalisme NANCY",
+    "category": "musiques-actuelles",
+    "subcats": [],
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "dateText": "9 janv.",
+    "schedule": "",
+    "place": "2027 à 21:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/2572205326609334.jpg",
+    "url": "https://www.facebook.com/events/2572205326609334/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-synchronicite/"
+    ],
+    "addedAt": "2026-11-12",
+    "tags": [
+      "atypique"
+    ]
+  },
+  {
+    "uuid": "fb-2043734976290709",
+    "title": "L'enfer c'est belle-mère - NANCY",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "dateText": "9 janv.",
+    "schedule": "",
+    "place": "2027 à 19:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/2043734976290709.jpg",
+    "url": "https://www.facebook.com/events/2043734976290709/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-lenfer-cest-belle-mere/"
+    ],
+    "addedAt": "2026-11-12"
+  },
+  {
     "uuid": "vdv-19932",
     "title": "Ateliers philo",
     "category": "autre",
@@ -11400,11 +6171,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-19932-2027-01-09-1xoffuk.svg",
     "url": "https://www.vandoeuvre.fr/evenement/ateliers-philo/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-10",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "vdv-29905",
@@ -11419,11 +6190,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/atelier-realite-virtuelle/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "al-6018980",
@@ -11614,10 +6385,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-animaux-a-superpouvoirs/"
     ],
     "addedAt": "2026-11-11",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/16fac6f2-dc72-11ee-8cb5-e7baf691a751/0/1-1_M_6af2d143f095f.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/16fac6f2-dc72-11ee-8cb5-e7baf691a751/0/1-1_M_6af2d143f095f.jpeg"
   },
   {
     "uuid": "cx-decouverte-du-shibari",
@@ -11642,6 +6413,25 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "vdv-13177",
+    "title": "Concert du nouvel an",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-01-10",
+    "endDate": "2026-01-10",
+    "dateText": "Du 10 janvier 2027 au 10 janvier 2026",
+    "schedule": "15h30",
+    "place": "Salle des Fêtes",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/ea58f905470b5c167c58.jpg",
+    "url": "https://www.vandoeuvre.fr/evenement/concert-du-nouvel-an/",
+    "source": "vandoeuvre",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2021/12/concert-nouvel-an-symphonic.jpg"
+  },
+  {
     "uuid": "vdv-21559",
     "title": "Concert de Nouvel An",
     "category": "autre",
@@ -11654,11 +6444,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-21559-2027-01-10-16itjig.svg",
     "url": "https://www.vandoeuvre.fr/evenement/concert-de-nouvel-an/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-09",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "01ab3516-ab64-11f1-b487-a78a9c177174",
@@ -11747,10 +6537,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-contes-bricoles/"
     ],
     "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/82d473e0-ed73-11f1-bb8c-37a315ce73f1/0/1-1_M_6b0ee12c7ebd4.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/82d473e0-ed73-11f1-bb8c-37a315ce73f1/0/1-1_M_6b0ee12c7ebd4.jpeg"
   },
   {
     "uuid": "1545614c-e290-11f1-b198-55e13844b82e",
@@ -11790,13 +6580,13 @@ const EVENTS = [
     "city": "Nancy",
     "free": true,
     "reservation": false,
-    "image": "images/c/3a75346d8d15c47ba52e.jpg",
+    "image": "https://agenda-static.grandnancy.eu/fichiers/EVENT/39486ca6-faf4-11ed-9d41-ed122e7d2e81/0/1-1_M_6afc71fac5c9a.jpeg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=39486ca6-faf4-11ed-9d41-ed122e7d2e81",
     "altUrls": [
       "https://www.destination-nancy.com/fete-manifestation/conference-representation-de-la-biodiversite/"
     ],
     "addedAt": "2026-11-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/39486ca6-faf4-11ed-9d41-ed122e7d2e81/0/1-1_M_6afc71fac5c9a.jpeg"
+    "fallbackImage": "affiches-auto/39486ca6-faf4-11ed-9d41-ed122e7d2e81-2027-01-13-160f3dm.svg"
   },
   {
     "uuid": "c1c462fe-aab6-11f1-81b4-cb91fb2bc0e1",
@@ -11821,10 +6611,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/lecture-en-allemand-lesestunde/"
     ],
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/c1c462fe-aab6-11f1-81b4-cb91fb2bc0e1/0/ORIGINE_M_6a9eac75c0ebd.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/c1c462fe-aab6-11f1-81b4-cb91fb2bc0e1/0/ORIGINE_M_6a9eac75c0ebd.jpeg"
   },
   {
     "uuid": "0b5148a0-ed98-11f1-8565-15e91c0a922f",
@@ -11898,85 +6688,13 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
   },
   {
-    "uuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb-j2",
-    "title": "On vous dit tout sur... la consommation des ressources naturelles",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/35d3b1f4be37768801c8.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-consommation-des-ressources-naturelles/"
-    ],
-    "serieUuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
-    "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
-  },
-  {
-    "uuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb-j3",
-    "title": "On vous dit tout sur... la consommation des ressources naturelles",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-15",
-    "endDate": "2027-01-15",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/35d3b1f4be37768801c8.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-consommation-des-ressources-naturelles/"
-    ],
-    "serieUuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
-    "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
-  },
-  {
-    "uuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb-j4",
-    "title": "On vous dit tout sur... la consommation des ressources naturelles",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-16",
-    "endDate": "2027-01-16",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/35d3b1f4be37768801c8.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-consommation-des-ressources-naturelles/"
-    ],
-    "serieUuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
-    "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
-  },
-  {
     "uuid": "dn-28395",
     "title": "Exposition - Titanides et Titans - Marion Bataille",
     "category": "exposition",
     "subcats": [],
     "date": "2027-01-13",
-    "endDate": "2027-04-09",
-    "dateText": "Du 13 janvier au 9 avril 2027",
+    "endDate": "2027-02-26",
+    "dateText": "Du 13 janvier au 26 février 2027",
     "schedule": "",
     "place": "",
     "city": "Vandœuvre-lès-Nancy",
@@ -11987,6 +6705,25 @@ const EVENTS = [
     "source": "destination-nancy",
     "addedAt": "2026-11-15",
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020793/cb2897e822f12b51-800x520.webp"
+  },
+  {
+    "uuid": "dn-29233",
+    "title": "Exposition - C'était tous les dimanches",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2027-01-13",
+    "endDate": "2027-02-24",
+    "dateText": "Du 13 janvier au 24 février 2027",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/68ffb1216448e301a3a2.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/exposition-cetait-tous-les-dimanches/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021054/51ed30749fa129f3-800x520.webp"
   },
   {
     "uuid": "cx-impro-comedy-lab-03-au-bbc",
@@ -12014,6 +6751,27 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "vdv-30063",
+    "title": "Etudiants : distribution gratuite de produits d’hygiène",
+    "category": "jeune-public",
+    "subcats": [
+      "Social"
+    ],
+    "date": "2027-01-13",
+    "endDate": "2027-01-13",
+    "dateText": "",
+    "schedule": "De 10h à 17h",
+    "place": "Square de Lisbonne",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
+    "url": "https://www.vandoeuvre.fr/evenement/etudiants-distribution-gratuite-de-produits-dhygiene/",
+    "source": "vandoeuvre",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
+  },
+  {
     "uuid": "al-6514964",
     "title": "Masterclass Franck Agulhon et Justin Frieh",
     "category": "musiques-actuelles",
@@ -12037,6 +6795,30 @@ const EVENTS = [
     "imageSource": "https://www.alentoor.fr/photos/classifieds/ed/70/ed70fb114d10e061c5f39c5c43f80c655e5b85ac9aa40ef264713ec1855d9f37-large.jpg"
   },
   {
+    "uuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb-j2",
+    "title": "On vous dit tout sur... la consommation des ressources naturelles",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/35d3b1f4be37768801c8.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-consommation-des-ressources-naturelles/"
+    ],
+    "serieUuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
+    "addedAt": "2026-12-02",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
+  },
+  {
     "uuid": "354de648-cbcb-11f1-bd55-b9307d1cd9a9",
     "title": "Quand l’eau et le végétal inspirent l’Art",
     "category": "activite",
@@ -12054,13 +6836,13 @@ const EVENTS = [
     "image": "images/c/1c563781baad6dba5280.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=354de648-cbcb-11f1-bd55-b9307d1cd9a9",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-quand-leau-et-le-vegetal-inspirent-lart/"
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-quand-leau-et-le-vegetal-inspirent-lart/"
     ],
     "addedAt": "2026-10-20",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/354de648-cbcb-11f1-bd55-b9307d1cd9a9/0/ORIGINE_M_6ad62cdd52495.jpeg"
   },
   {
-    "uuid": "08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "uuid": "po-08b84dd4-8441-11f1-b2e6-d74ea7d49166",
     "title": "Le Deux centième",
     "category": "musique-classique",
     "subcats": [
@@ -12076,18 +6858,19 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/220f67515c206fa771fb.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "source": "poirel",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
       "https://www.destination-nancy.com/fete-manifestation/concert-le-deux-centieme-beethoven/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
       "https://www.facebook.com/events/2160332551518460/"
     ],
-    "serieUuid": "08b84dd4-8441-11f1-b2e6-d74ea7d49166",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/08b84dd4-8441-11f1-b2e6-d74ea7d49166/0/ORIGINE_M_6a5e261404222.jpeg"
   },
   {
-    "uuid": "08b84dd4-8441-11f1-b2e6-d74ea7d49166-j2",
+    "uuid": "po-08b84dd4-8441-11f1-b2e6-d74ea7d49166-j2",
     "title": "Le Deux centième",
     "category": "musique-classique",
     "subcats": [
@@ -12103,14 +6886,15 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/220f67515c206fa771fb.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "source": "poirel",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
       "https://www.destination-nancy.com/fete-manifestation/concert-le-deux-centieme-beethoven/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
       "https://www.facebook.com/events/2160332551518460/"
     ],
-    "serieUuid": "08b84dd4-8441-11f1-b2e6-d74ea7d49166",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/08b84dd4-8441-11f1-b2e6-d74ea7d49166/0/ORIGINE_M_6a5e261404222.jpeg"
   },
   {
@@ -12157,6 +6941,25 @@ const EVENTS = [
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020522/713f24cbe84017d9-800x520.webp"
   },
   {
+    "uuid": "dn-28982",
+    "title": "Visite guidée - Entre midi - le rendez-vous de la conservation - L'Étrange cas de Monsieur Gallé",
+    "category": "activite",
+    "subcats": [],
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/817397f01041835f77c8.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/visite-guidee-entre-midi-le-rendez-vous-de-la-conservation-letrange-cas-de-monsieur-galle/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020979/4da1464b89dca04e-800x520.webp"
+  },
+  {
     "uuid": "al-6231300",
     "title": "Concert – les Nanas dans l'Rétro",
     "category": "musiques-actuelles",
@@ -12178,6 +6981,57 @@ const EVENTS = [
     "fetchedAt": "2026-11-12",
     "addedAt": "2026-11-12",
     "imageSource": "https://www.alentoor.fr/assets/img/event/default/concert-medium.jpg"
+  },
+  {
+    "uuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb-j3",
+    "title": "On vous dit tout sur... la consommation des ressources naturelles",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-15",
+    "endDate": "2027-01-15",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/35d3b1f4be37768801c8.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-consommation-des-ressources-naturelles/"
+    ],
+    "serieUuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
+    "addedAt": "2026-12-02",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
+  },
+  {
+    "uuid": "08b84dd4-8441-11f1-b2e6-d74ea7d49166-j2",
+    "title": "Le Deux centième",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-01-15",
+    "endDate": "2027-01-15",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/220f67515c206fa771fb.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/concert-le-deux-centieme-beethoven/",
+      "https://poirel.nancy.fr/agenda/details-agenda?uuid=08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+      "https://www.facebook.com/events/2160332551518460/"
+    ],
+    "serieUuid": "08b84dd4-8441-11f1-b2e6-d74ea7d49166",
+    "addedAt": "2026-10-25",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/08b84dd4-8441-11f1-b2e6-d74ea7d49166/0/ORIGINE_M_6a5e261404222.jpeg"
   },
   {
     "uuid": "e8d91432-ed98-11f1-a36b-a1f47057d797",
@@ -12369,6 +7223,30 @@ const EVENTS = [
     "imageSource": "https://www.alentoor.fr/photos/classifieds/1d/50/1d50fb8d747af2399de8ea142345b56c7838c0987b2526bc97c38363337e870d-large.jpg"
   },
   {
+    "uuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb-j4",
+    "title": "On vous dit tout sur... la consommation des ressources naturelles",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-16",
+    "endDate": "2027-01-16",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/35d3b1f4be37768801c8.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-consommation-des-ressources-naturelles/"
+    ],
+    "serieUuid": "5c8f654e-ed9d-11f1-918d-21d1fadb4fcb",
+    "addedAt": "2026-12-02",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5c8f654e-ed9d-11f1-918d-21d1fadb4fcb/0/1-1_M_6b0eead49def7.jpeg"
+  },
+  {
     "uuid": "0d95cadc-a798-11f1-9ece-6b935d4f9997",
     "title": "Breakfast Club",
     "category": "activite",
@@ -12440,7 +7318,7 @@ const EVENTS = [
     "image": "images/c/d492958f6ca1eb0fc047.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d4238386-c31a-11f1-b2a5-bde25b27759d",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-le-salon-des-artistes-concert-aperitif/",
+      "https://www.destination-nancy.com/fete-manifestation/concert-aperitif-le-salon-des-artistes/",
       "https://www.facebook.com/events/1670302671800696/"
     ],
     "addedAt": "2026-10-09",
@@ -12470,36 +7348,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b8887e34-ed99-11f1-bfd4-1dc3676ae7cc/0/1-1_M_6b0ee470cecf5.jpeg"
   },
   {
-    "uuid": "fb-4589146748013556",
-    "title": "On est tous le con d'un autre - NANCY",
-    "category": "autre",
-    "subcats": [
-      "Humour",
-      "Théâtre"
-    ],
-    "date": "2027-01-16",
-    "endDate": "2027-01-16",
-    "dateText": "16 janv.",
-    "schedule": "",
-    "place": "2027 à 21:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/4589146748013556.jpg",
-    "url": "https://www.facebook.com/events/4589146748013556/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=9ec7ed6a-c31c-11f1-ae11-2d389e08f6d7",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-on-est-tous-le-con-dun-autre-enfin-yen-a-qui-ont-de-lavance/"
-    ],
-    "addedAt": "2026-11-12",
-    "tags": [
-      "fun"
-    ]
-  },
-  {
     "uuid": "d8849b84-c31c-11f1-abaa-6351b3775d6b",
     "title": "Super connasse",
     "category": "spectacle",
@@ -12521,10 +7369,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/spectacle-super-connasse/"
     ],
     "addedAt": "2026-10-09",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d8849b84-c31c-11f1-abaa-6351b3775d6b/0/ORIGINE_M_6ac79ba8812d1.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d8849b84-c31c-11f1-abaa-6351b3775d6b/0/ORIGINE_M_6ac79ba8812d1.jpeg"
   },
   {
     "uuid": "2a0ccde2-8447-11f1-8e1b-ebaddb1c196b",
@@ -12536,31 +7384,6 @@ const EVENTS = [
     ],
     "date": "2027-01-16",
     "endDate": "2027-01-16",
-    "dateText": "",
-    "schedule": "de 13h à 19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/38662157bbdb4235bfa0.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2a0ccde2-8447-11f1-8e1b-ebaddb1c196b",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-alexandra-cismondi/"
-    ],
-    "serieUuid": "2a0ccde2-8447-11f1-8e1b-ebaddb1c196b",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2a0ccde2-8447-11f1-8e1b-ebaddb1c196b/0/ORIGINE_M_6a5e305cdfabb.jpeg"
-  },
-  {
-    "uuid": "2a0ccde2-8447-11f1-8e1b-ebaddb1c196b-j2",
-    "title": "Atelier mensuel avec Alexandra Cismondi",
-    "category": "activite",
-    "subcats": [
-      "Théâtre",
-      "Atelier / jeux"
-    ],
-    "date": "2027-01-17",
-    "endDate": "2027-01-17",
     "dateText": "",
     "schedule": "de 13h à 19h",
     "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
@@ -12596,6 +7419,32 @@ const EVENTS = [
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020544/e213721c609c7ada-800x520.webp"
   },
   {
+    "uuid": "fb-4589146748013556",
+    "title": "On est tous le con d'un autre - NANCY",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-01-16",
+    "endDate": "2027-01-16",
+    "dateText": "16 janv.",
+    "schedule": "",
+    "place": "2027 à 21:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/4589146748013556.jpg",
+    "url": "https://www.facebook.com/events/4589146748013556/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-on-est-tous-le-con-dun-autre-enfin-yen-a-qui-ont-de-lavance/"
+    ],
+    "addedAt": "2026-11-12",
+    "tags": [
+      "fun"
+    ]
+  },
+  {
     "uuid": "vdv-23486",
     "title": "Sensibilisation aux Gestes Qui Sauvent",
     "category": "autre",
@@ -12608,11 +7457,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": true,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-23486-2027-01-16-8r7hp3.svg",
     "url": "https://www.vandoeuvre.fr/evenement/sensibilisation-aux-gestes-qui-sauvent/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-05",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "vdv-24398",
@@ -12627,11 +7476,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/cafe-musical/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "vdv-28427",
@@ -12648,11 +7497,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": true,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/junior-book-club-2/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "famille"
     ]
@@ -12670,11 +7519,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/focus-jeux-video/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "fun"
     ]
@@ -12907,6 +7756,31 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "2a0ccde2-8447-11f1-8e1b-ebaddb1c196b-j2",
+    "title": "Atelier mensuel avec Alexandra Cismondi",
+    "category": "activite",
+    "subcats": [
+      "Théâtre",
+      "Atelier / jeux"
+    ],
+    "date": "2027-01-17",
+    "endDate": "2027-01-17",
+    "dateText": "",
+    "schedule": "de 13h à 19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/38662157bbdb4235bfa0.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2a0ccde2-8447-11f1-8e1b-ebaddb1c196b",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-alexandra-cismondi/"
+    ],
+    "serieUuid": "2a0ccde2-8447-11f1-8e1b-ebaddb1c196b",
+    "addedAt": "2026-07-21",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2a0ccde2-8447-11f1-8e1b-ebaddb1c196b/0/ORIGINE_M_6a5e305cdfabb.jpeg"
+  },
+  {
     "uuid": "893b3bc0-ed9a-11f1-b8e1-97703fa82632",
     "title": "Ad'Line",
     "category": "musiques-actuelles",
@@ -12971,7 +7845,7 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
-    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "uuid": "cx-napoline",
     "title": "Napoline",
     "category": "spectacle",
     "subcats": [
@@ -12981,25 +7855,26 @@ const EVENTS = [
     "date": "2027-01-19",
     "endDate": "2027-01-19",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/df8dedab73feaddceaec.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "image": "images/c/555231e79ab1d35b7a12.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/napoline",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
       "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
-      "https://nancy.curieux.net/agenda/evenement/napoline",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
       "https://www.facebook.com/events/1063380366398820/"
     ],
-    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+    "serieUuid": "cx-napoline",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f59a19a097-napoline.jpg"
   },
   {
-    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69-j2",
+    "uuid": "cx-napoline-j2",
     "title": "Napoline",
     "category": "spectacle",
     "subcats": [
@@ -13009,25 +7884,26 @@ const EVENTS = [
     "date": "2027-01-20",
     "endDate": "2027-01-20",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/df8dedab73feaddceaec.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "image": "images/c/555231e79ab1d35b7a12.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/napoline",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
       "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
-      "https://nancy.curieux.net/agenda/evenement/napoline",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
       "https://www.facebook.com/events/1063380366398820/"
     ],
-    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+    "serieUuid": "cx-napoline",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f59a19a097-napoline.jpg"
   },
   {
-    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69-j3",
+    "uuid": "cx-napoline-j3",
     "title": "Napoline",
     "category": "spectacle",
     "subcats": [
@@ -13037,25 +7913,26 @@ const EVENTS = [
     "date": "2027-01-21",
     "endDate": "2027-01-21",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/df8dedab73feaddceaec.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "image": "images/c/555231e79ab1d35b7a12.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/napoline",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
       "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
-      "https://nancy.curieux.net/agenda/evenement/napoline",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
       "https://www.facebook.com/events/1063380366398820/"
     ],
-    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+    "serieUuid": "cx-napoline",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f59a19a097-napoline.jpg"
   },
   {
-    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69-j4",
+    "uuid": "cx-napoline-j4",
     "title": "Napoline",
     "category": "spectacle",
     "subcats": [
@@ -13065,22 +7942,23 @@ const EVENTS = [
     "date": "2027-01-22",
     "endDate": "2027-01-22",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/df8dedab73feaddceaec.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "image": "images/c/555231e79ab1d35b7a12.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/napoline",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
       "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
-      "https://nancy.curieux.net/agenda/evenement/napoline",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
       "https://www.facebook.com/events/1063380366398820/"
     ],
-    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+    "serieUuid": "cx-napoline",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f59a19a097-napoline.jpg"
   },
   {
     "uuid": "dn-28397",
@@ -13100,6 +7978,46 @@ const EVENTS = [
     "source": "destination-nancy",
     "addedAt": "2026-11-15",
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020796/b474f9dd3014470d-800x520.webp"
+  },
+  {
+    "uuid": "dn-29275",
+    "title": "Exposition - Mémoires/images/visions",
+    "category": "exposition",
+    "subcats": [],
+    "date": "2027-01-19",
+    "endDate": "2027-02-24",
+    "dateText": "Du 19 janvier au 24 février 2027",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/a214a50a29327cdf6952.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/exposition-memoires-images-visions/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021063/cbe43138cc0083e9-800x520.webp"
+  },
+  {
+    "uuid": "vln-301",
+    "title": "Groupes de parole pour les proches aidants Orchidée",
+    "category": "citoyennete",
+    "subcats": [
+      "Solidarité"
+    ],
+    "date": "2027-01-19",
+    "endDate": "2027-06-29",
+    "dateText": "Du 19 janvier au 29 juin 2027",
+    "schedule": "14 à 16h",
+    "place": "Résidence autonomie Paul Adam",
+    "city": "Villers-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/bc9294c788696b09d475.jpg",
+    "url": "https://www.villerslesnancy.fr/agenda/evenement/groupes-de-parole-pour-les-proches-aidants-orchidee",
+    "source": "villers-les-nancy",
+    "addedAt": "2026-05-24",
+    "imageSource": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2024/orchidees.jpg"
   },
   {
     "uuid": "al-6534671",
@@ -13146,6 +8064,34 @@ const EVENTS = [
     "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/capture_decran_2026-07-08_a_11.35.56.png?itok=XU5ae4DC"
   },
   {
+    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69-j2",
+    "title": "Napoline",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/df8dedab73feaddceaec.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
+      "https://nancy.curieux.net/agenda/evenement/napoline",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
+      "https://www.facebook.com/events/1063380366398820/"
+    ],
+    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+  },
+  {
     "uuid": "1ca1a94e-ed9b-11f1-8565-c92aed49053a",
     "title": "Bidouilles sonores",
     "category": "activite",
@@ -13189,10 +8135,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-histoires-en-musique/"
     ],
     "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/94951a8c-ee66-11f1-b0b1-45eba91f37b9/0/1-1_M_6b103c60d9e92.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/94951a8c-ee66-11f1-b0b1-45eba91f37b9/0/1-1_M_6b103c60d9e92.jpeg"
   },
   {
     "uuid": "abc12190-ed9b-11f1-afe6-99daaba0981a",
@@ -13215,10 +8161,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-petite-fabrique-de-pions/"
     ],
     "addedAt": "2026-12-02",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/abc12190-ed9b-11f1-afe6-99daaba0981a/0/1-1_M_6b0ee8be68f94.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/abc12190-ed9b-11f1-afe6-99daaba0981a/0/1-1_M_6b0ee8be68f94.jpeg"
   },
   {
     "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
@@ -13229,78 +8175,6 @@ const EVENTS = [
     ],
     "date": "2027-01-20",
     "endDate": "2027-01-20",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/ce38b2f6b0f4d14f9614.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-romantisme/"
-    ],
-    "serieUuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/788d81b8-ee6f-11f1-b4f6-4f35093eebc3/0/1-1_M_6b104b057cd61.jpeg"
-  },
-  {
-    "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3-j2",
-    "title": "L’instant d’art : le romantisme",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-21",
-    "endDate": "2027-01-21",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/ce38b2f6b0f4d14f9614.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-romantisme/"
-    ],
-    "serieUuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/788d81b8-ee6f-11f1-b4f6-4f35093eebc3/0/1-1_M_6b104b057cd61.jpeg"
-  },
-  {
-    "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3-j3",
-    "title": "L’instant d’art : le romantisme",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-22",
-    "endDate": "2027-01-22",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/ce38b2f6b0f4d14f9614.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-romantisme/"
-    ],
-    "serieUuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
-    "addedAt": "2026-12-03",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/788d81b8-ee6f-11f1-b4f6-4f35093eebc3/0/1-1_M_6b104b057cd61.jpeg"
-  },
-  {
-    "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3-j4",
-    "title": "L’instant d’art : le romantisme",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-23",
-    "endDate": "2027-01-23",
     "dateText": "",
     "schedule": "de 12h30 à 13h",
     "place": "Musée des Beaux-Arts",
@@ -13330,19 +8204,35 @@ const EVENTS = [
     "dateText": "Du 20 janvier au 26 2027",
     "schedule": "de 14h à 15h30",
     "place": "",
-    "city": "",
+    "city": "Nancy",
     "free": false,
     "reservation": true,
     "image": "images/c/1616b7a79a395af73344.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=b0ba3206-f474-11f1-a825-911e9eb298e0",
     "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=d63d63fa-f473-11f1-a3cb-2b430b5084b1"
+      "https://www.destination-nancy.com/fete-manifestation/atelier-coder-et-construire-des-robots-en-anglais/"
     ],
     "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b0ba3206-f474-11f1-a825-911e9eb298e0/0/ORIGINE_M_6b1a646065573.jpeg",
-    "tags": [
-      "famille"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b0ba3206-f474-11f1-a825-911e9eb298e0/0/ORIGINE_M_6b1a646065573.jpeg"
+  },
+  {
+    "uuid": "dn-29165",
+    "title": "Atelier - Coder et construire des robots en italien",
+    "category": "activite",
+    "subcats": [],
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/e2ac1a0d84c1d07b8117.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/atelier-coder-et-construire-des-robots-en-italien/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021040/621b5405923ff82e-800x520.webp"
   },
   {
     "uuid": "vdv-24346",
@@ -13359,11 +8249,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "affiches-auto/vdv-24346-2027-01-20-1pgi0i6.svg",
     "url": "https://www.vandoeuvre.fr/evenement/ateliers-cree-ton-jeu-video-avec-scratch-3/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "autoPoster": true,
     "tags": [
       "famille"
     ]
@@ -13407,6 +8297,58 @@ const EVENTS = [
     "rsvp": "",
     "online": false,
     "addedAt": "2026-12-10"
+  },
+  {
+    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69-j3",
+    "title": "Napoline",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/df8dedab73feaddceaec.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
+      "https://nancy.curieux.net/agenda/evenement/napoline",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
+      "https://www.facebook.com/events/1063380366398820/"
+    ],
+    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+  },
+  {
+    "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3-j2",
+    "title": "L’instant d’art : le romantisme",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/ce38b2f6b0f4d14f9614.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-romantisme/"
+    ],
+    "serieUuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/788d81b8-ee6f-11f1-b4f6-4f35093eebc3/0/1-1_M_6b104b057cd61.jpeg"
   },
   {
     "uuid": "fb50a998-8445-11f1-960e-b35c5b3392d1",
@@ -13483,6 +8425,7 @@ const EVENTS = [
     "image": "images/c/bbb095a3bb67351f1688.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e4270666-f2ec-11f1-8aa3-1592f08b84d0",
     "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/exposition-regardez-voir/",
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=e4270666-f2ec-11f1-8aa3-1592f08b84d0"
     ],
     "addedAt": "2026-12-09",
@@ -13530,6 +8473,58 @@ const EVENTS = [
     "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_1505224367.jpeg?itok=ntYVmYy9"
   },
   {
+    "uuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69-j4",
+    "title": "Napoline",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-01-22",
+    "endDate": "2027-01-22",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/df8dedab73feaddceaec.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-napoline/",
+      "https://nancy.curieux.net/agenda/evenement/napoline",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/19/Napoline",
+      "https://www.facebook.com/events/1063380366398820/"
+    ],
+    "serieUuid": "223c81bc-7b9f-11f1-989e-db719ec5fa69",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/223c81bc-7b9f-11f1-989e-db719ec5fa69/0/ORIGINE_M_6a4faa7b14f25.jpeg"
+  },
+  {
+    "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3-j3",
+    "title": "L’instant d’art : le romantisme",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-22",
+    "endDate": "2027-01-22",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/ce38b2f6b0f4d14f9614.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-romantisme/"
+    ],
+    "serieUuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/788d81b8-ee6f-11f1-b4f6-4f35093eebc3/0/1-1_M_6b104b057cd61.jpeg"
+  },
+  {
     "uuid": "5601279c-7adb-11f1-8f03-e1593c2341b4",
     "title": "Madame Arthur",
     "category": "musiques-actuelles",
@@ -13557,10 +8552,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1746181719704868/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5601279c-7adb-11f1-8f03-e1593c2341b4/0/ORIGINE_M_6a4e61fc853e2.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5601279c-7adb-11f1-8f03-e1593c2341b4/0/ORIGINE_M_6a4e61fc853e2.jpeg"
   },
   {
     "uuid": "aadd11d4-f77f-11f0-ae07-67797396b944",
@@ -13678,6 +8673,7 @@ const EVENTS = [
     "url": "https://www.zenith-de-nancy.com/evenement/festival-mondial-de-la-magie/",
     "source": "zenith-nancy",
     "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-festival-mondial-de-la-magie/",
       "https://nancy.curieux.net/agenda/evenement/festival-mondial-de-la-magie-1",
       "https://www.alentoor.fr/maxeville/agenda/5544176-festival-mondial-de-la-magie-troisieme-edition"
     ],
@@ -13700,11 +8696,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/conference-lire-lenvironnement-grace-aux-plantes/",
     "source": "vandoeuvre",
     "addedAt": "2026-09-04",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "fb-1341730284529875",
@@ -13783,6 +8779,30 @@ const EVENTS = [
     "tags": [
       "fun"
     ]
+  },
+  {
+    "uuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3-j4",
+    "title": "L’instant d’art : le romantisme",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-23",
+    "endDate": "2027-01-23",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/ce38b2f6b0f4d14f9614.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-linstant-dart-le-romantisme/"
+    ],
+    "serieUuid": "788d81b8-ee6f-11f1-b4f6-4f35093eebc3",
+    "addedAt": "2026-12-03",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/788d81b8-ee6f-11f1-b4f6-4f35093eebc3/0/1-1_M_6b104b057cd61.jpeg"
   },
   {
     "uuid": "dn-29123",
@@ -14106,15 +9126,15 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/recital/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-08",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "lcn-audition-regionale-des-inouis-2027",
-    "title": "Audition régionale des iNOUïS 2027",
+    "title": "Audition des iNOUïS 2027",
     "category": "musiques-actuelles",
     "subcats": [
       "Concert",
@@ -14193,10 +9213,10 @@ const EVENTS = [
     "image": "images/c/b525ed490f5820796a96.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=51316630-ef04-11f1-b22a-b1b3d1148b6a",
     "addedAt": "2026-12-04",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/51316630-ef04-11f1-b22a-b1b3d1148b6a/0/1-1_M_6b1148b0d1e24.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/51316630-ef04-11f1-b22a-b1b3d1148b6a/0/1-1_M_6b1148b0d1e24.jpeg"
   },
   {
     "uuid": "729a7908-f08d-11f1-b852-fd01d5c29191",
@@ -14219,10 +9239,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-les-ani-jeux/"
     ],
     "addedAt": "2026-12-06",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/729a7908-f08d-11f1-b852-fd01d5c29191/0/1-1_M_6b13d87a66e2d.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/729a7908-f08d-11f1-b852-fd01d5c29191/0/1-1_M_6b13d87a66e2d.jpeg"
   },
   {
     "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
@@ -14243,69 +9263,9 @@ const EVENTS = [
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
     "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
     "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
-  },
-  {
-    "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad-j2",
-    "title": "On vous dit tout sur... le vert et le jaune",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-le-vert-et-le-jaune/"
     ],
-    "date": "2027-01-28",
-    "endDate": "2027-01-28",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/04ea4fbe0604b801cff6.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
-    "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
-  },
-  {
-    "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad-j3",
-    "title": "On vous dit tout sur... le vert et le jaune",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-29",
-    "endDate": "2027-01-29",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/04ea4fbe0604b801cff6.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
-    "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
-  },
-  {
-    "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad-j4",
-    "title": "On vous dit tout sur... le vert et le jaune",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-01-30",
-    "endDate": "2027-01-30",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/04ea4fbe0604b801cff6.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
-    "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
-    "addedAt": "2026-12-10",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
   },
   {
@@ -14340,14 +9300,35 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/concert-gourmand/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-10",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "fun"
     ]
+  },
+  {
+    "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad-j2",
+    "title": "On vous dit tout sur... le vert et le jaune",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/04ea4fbe0604b801cff6.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
+    "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
   },
   {
     "uuid": "fd8f972c-8348-11f0-8660-97ecffa190ce",
@@ -14422,9 +9403,9 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/28b4dd72-804b-11f1-8b3e-7f3f616f0d34/0/1-1_M_6a5781a454a61.jpeg"
   },
   {
-    "uuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "uuid": "cx-vents-contraires",
     "title": "Vents contraires",
-    "category": "jeune-public",
+    "category": "spectacle",
     "subcats": [
       "Théâtre",
       "Théâtre contemporain"
@@ -14432,27 +9413,28 @@ const EVENTS = [
     "date": "2027-01-28",
     "endDate": "2027-01-28",
     "dateText": "",
-    "schedule": "14h30",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/2f2bdfb45c1c9a937cfe.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "image": "images/c/1602e82909808a57ef0a.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/vents-contraires",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-vents-contraires/",
-      "https://nancy.curieux.net/agenda/evenement/vents-contraires",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/28/Vents-contraires",
       "https://www.facebook.com/events/1086999987004351/"
     ],
-    "serieUuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/62ba43dc-7b9f-11f1-9d3c-15c569c549d6/0/ORIGINE_M_6a4faae7415c4.jpeg"
+    "serieUuid": "cx-vents-contraires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5a72cbcca-vents-contraires.jpg"
   },
   {
-    "uuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6-j2",
+    "uuid": "cx-vents-contraires-j2",
     "title": "Vents contraires",
-    "category": "jeune-public",
+    "category": "spectacle",
     "subcats": [
       "Théâtre",
       "Théâtre contemporain"
@@ -14460,27 +9442,28 @@ const EVENTS = [
     "date": "2027-01-29",
     "endDate": "2027-01-29",
     "dateText": "",
-    "schedule": "14h30",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/2f2bdfb45c1c9a937cfe.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "image": "images/c/1602e82909808a57ef0a.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/vents-contraires",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-vents-contraires/",
-      "https://nancy.curieux.net/agenda/evenement/vents-contraires",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/28/Vents-contraires",
       "https://www.facebook.com/events/1086999987004351/"
     ],
-    "serieUuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/62ba43dc-7b9f-11f1-9d3c-15c569c549d6/0/ORIGINE_M_6a4faae7415c4.jpeg"
+    "serieUuid": "cx-vents-contraires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5a72cbcca-vents-contraires.jpg"
   },
   {
-    "uuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6-j3",
+    "uuid": "cx-vents-contraires-j3",
     "title": "Vents contraires",
-    "category": "jeune-public",
+    "category": "spectacle",
     "subcats": [
       "Théâtre",
       "Théâtre contemporain"
@@ -14488,22 +9471,23 @@ const EVENTS = [
     "date": "2027-01-30",
     "endDate": "2027-01-30",
     "dateText": "",
-    "schedule": "14h30",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/2f2bdfb45c1c9a937cfe.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "image": "images/c/1602e82909808a57ef0a.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/vents-contraires",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-vents-contraires/",
-      "https://nancy.curieux.net/agenda/evenement/vents-contraires",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/28/Vents-contraires",
       "https://www.facebook.com/events/1086999987004351/"
     ],
-    "serieUuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/62ba43dc-7b9f-11f1-9d3c-15c569c549d6/0/ORIGINE_M_6a4faae7415c4.jpeg"
+    "serieUuid": "cx-vents-contraires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5a72cbcca-vents-contraires.jpg"
   },
   {
     "uuid": "2d426d9e-b05c-11ee-9a01-db475e605a50",
@@ -14591,6 +9575,55 @@ const EVENTS = [
     "addedAt": "2026-11-12"
   },
   {
+    "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad-j3",
+    "title": "On vous dit tout sur... le vert et le jaune",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/04ea4fbe0604b801cff6.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
+    "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
+  },
+  {
+    "uuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6-j2",
+    "title": "Vents contraires",
+    "category": "jeune-public",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "dateText": "",
+    "schedule": "14h30",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/2f2bdfb45c1c9a937cfe.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-vents-contraires/",
+      "https://nancy.curieux.net/agenda/evenement/vents-contraires",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/28/Vents-contraires",
+      "https://www.facebook.com/events/1086999987004351/"
+    ],
+    "serieUuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/62ba43dc-7b9f-11f1-9d3c-15c569c549d6/0/ORIGINE_M_6a4faae7415c4.jpeg"
+  },
+  {
     "uuid": "zen-clement-viktorovitch",
     "title": "CLÉMENT VIKTOROVITCH",
     "category": "spectacle",
@@ -14618,6 +9651,25 @@ const EVENTS = [
     "tags": [
       "incontournable"
     ]
+  },
+  {
+    "uuid": "vdv-30054",
+    "title": "Rencontre entre Philippe Claudel et Lauri Fernández",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "dateText": "",
+    "schedule": "18h",
+    "place": "",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
+    "url": "https://www.vandoeuvre.fr/evenement/rencontre-entre-philippe-claudel-et-lauri-fernandez/",
+    "source": "vandoeuvre",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "al-6526630",
@@ -14664,6 +9716,28 @@ const EVENTS = [
       "https://www.alentoor.fr/neuves-maisons/agenda/6395310-les-coquettes-nouveau-spectacle-tournee"
     ],
     "addedAt": "2026-11-12"
+  },
+  {
+    "uuid": "lcn-comment-mieux-faire-societe-5-l-intimite-table-ronde",
+    "title": "Comment mieux faire société #5 : L'intimité",
+    "category": "activite",
+    "subcats": [
+      "Rendez-vous",
+      "Table ronde"
+    ],
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "dateText": "",
+    "schedule": "",
+    "place": "L'Autre Canal",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "images/c/4360d783e301ff3b4103.jpg",
+    "url": "https://lautrecanalnancy.fr/agenda/comment-mieux-faire-societe-5-l-intimite-table-ronde",
+    "source": "autre-canal",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/14.jpg?itok=PvqqDbsC"
   },
   {
     "uuid": "fb-1691752808664163",
@@ -14735,6 +9809,55 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad-j4",
+    "title": "On vous dit tout sur... le vert et le jaune",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/04ea4fbe0604b801cff6.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
+    "serieUuid": "e8082054-f3e5-11f1-bcaf-3dc6c82643ad",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e8082054-f3e5-11f1-bcaf-3dc6c82643ad/0/1-1_M_6b197530e4b36.jpeg"
+  },
+  {
+    "uuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6-j3",
+    "title": "Vents contraires",
+    "category": "jeune-public",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "dateText": "",
+    "schedule": "14h30",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/2f2bdfb45c1c9a937cfe.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-vents-contraires/",
+      "https://nancy.curieux.net/agenda/evenement/vents-contraires",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/01/28/Vents-contraires",
+      "https://www.facebook.com/events/1086999987004351/"
+    ],
+    "serieUuid": "62ba43dc-7b9f-11f1-9d3c-15c569c549d6",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/62ba43dc-7b9f-11f1-9d3c-15c569c549d6/0/ORIGINE_M_6a4faae7415c4.jpeg"
+  },
+  {
     "uuid": "66c16a86-8447-11f1-afb1-635e8fa37a21",
     "title": "Atelier en famille avec Simon Delattre",
     "category": "activite",
@@ -14760,10 +9883,10 @@ const EVENTS = [
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Stage-ateliers-cours/Autres-loisirs/Lorraine/Meurthe-et-moselle/Nancy/2027/01/30/Atelier-en-famille-avec-simon-delattre"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/66c16a86-8447-11f1-afb1-635e8fa37a21/0/ORIGINE_M_6a5e30c2bab11.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/66c16a86-8447-11f1-afb1-635e8fa37a21/0/ORIGINE_M_6a5e30c2bab11.jpeg"
   },
   {
     "uuid": "0f6d3c20-f08e-11f1-9d87-8186238bf3fc",
@@ -14811,10 +9934,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1614324666187949/"
     ],
     "addedAt": "2026-09-15",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ee63cf2e-b03e-11f1-abed-3b1ad858af25/0/ORIGINE_M_6aa7f46825469.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/ee63cf2e-b03e-11f1-abed-3b1ad858af25/0/ORIGINE_M_6aa7f46825469.jpeg"
   },
   {
     "uuid": "d8a079f4-f08e-11f1-ac1f-a90b83c4173e",
@@ -14861,10 +9984,29 @@ const EVENTS = [
       "https://www.facebook.com/events/1836489977628771/"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b00fc4dc-8440-11f1-9e84-ff268e224426/0/ORIGINE_M_6a5e257f42368.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b00fc4dc-8440-11f1-9e84-ff268e224426/0/ORIGINE_M_6a5e257f42368.jpeg"
+  },
+  {
+    "uuid": "vdv-30049",
+    "title": "Conférence sur la Bataille de Nancy",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "dateText": "",
+    "schedule": "15h",
+    "place": "Médiathèque",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
+    "url": "https://www.vandoeuvre.fr/evenement/conference-sur-la-bataille-de-nancy/",
+    "source": "vandoeuvre",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "lcn-trouver-son-timbre-et-sa-personnalite-vocale-atelier-de-technique-vocale",
@@ -14994,6 +10136,9 @@ const EVENTS = [
     "image": "images/c/b97c77f12bef5089b884.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=29e9a75c-f24e-11f1-adfd-4386c91c59ec",
     "addedAt": "2026-12-08",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/conference-rencontre-avec-zoe-grumberg/"
+    ],
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/29e9a75c-f24e-11f1-adfd-4386c91c59ec/0/ORIGINE_M_6b16c8bf0c67f.jpeg"
   },
   {
@@ -15037,11 +10182,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-21984-2027-01-31-1ivmpgr.svg",
     "url": "https://www.vandoeuvre.fr/evenement/nouvel-an-chinois/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-24",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg",
+    "autoPoster": true,
     "tags": [
       "fun"
     ]
@@ -15274,10 +10419,10 @@ const EVENTS = [
       "https://www.facebook.com/events/873556245627125/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d6838784-f511-11f0-8410-39fa44be7276/0/ORIGINE_M_696decdd27ea4.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d6838784-f511-11f0-8410-39fa44be7276/0/ORIGINE_M_696decdd27ea4.jpeg"
   },
   {
     "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
@@ -15298,69 +10443,9 @@ const EVENTS = [
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
     "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
     "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
-  },
-  {
-    "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1-j2",
-    "title": "Une heure, une oeuvre : Barbara Idzikowska, Laundry",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-une-heure-une-oeuvre-barbara-idzikowska-laundry/"
     ],
-    "date": "2027-02-04",
-    "endDate": "2027-02-04",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9c8fca0443d94ca40b87.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
-    "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
-  },
-  {
-    "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1-j3",
-    "title": "Une heure, une oeuvre : Barbara Idzikowska, Laundry",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-02-05",
-    "endDate": "2027-02-05",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9c8fca0443d94ca40b87.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
-    "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
-  },
-  {
-    "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1-j4",
-    "title": "Une heure, une oeuvre : Barbara Idzikowska, Laundry",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-02-06",
-    "endDate": "2027-02-06",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9c8fca0443d94ca40b87.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
-    "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
-    "addedAt": "2026-12-10",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
   },
   {
@@ -15457,6 +10542,27 @@ const EVENTS = [
     "imageSource": "https://www.esseylesnancy.fr/sites/default/files/styles/img__960x640__crop_main/public/media/images/adobestock_189173547.jpeg?itok=0JTeDBE7"
   },
   {
+    "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1-j2",
+    "title": "Une heure, une oeuvre : Barbara Idzikowska, Laundry",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-02-04",
+    "endDate": "2027-02-04",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9c8fca0443d94ca40b87.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
+    "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
+  },
+  {
     "uuid": "4bb3f678-43d8-11f1-ad09-57f47d5e5def",
     "title": "Élie Semoun",
     "category": "spectacle",
@@ -15482,10 +10588,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1527142609417402/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4bb3f678-43d8-11f1-ad09-57f47d5e5def/0/ORIGINE_M_69f21862b4e6e.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4bb3f678-43d8-11f1-ad09-57f47d5e5def/0/ORIGINE_M_69f21862b4e6e.jpeg"
   },
   {
     "uuid": "erp-2027-02-04-izia",
@@ -15527,6 +10633,27 @@ const EVENTS = [
     "rsvp": "",
     "online": false,
     "addedAt": "2026-12-10"
+  },
+  {
+    "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1-j3",
+    "title": "Une heure, une oeuvre : Barbara Idzikowska, Laundry",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-02-05",
+    "endDate": "2027-02-05",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9c8fca0443d94ca40b87.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
+    "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
   },
   {
     "uuid": "48b444a0-6340-11f1-a5e2-fb334d604793",
@@ -15580,10 +10707,10 @@ const EVENTS = [
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=b4e0c020-eade-11f0-8e7b-378ba6bae0ca"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b4e0c020-eade-11f0-8e7b-378ba6bae0ca/0/ORIGINE_M_6a5dd168cbf99.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b4e0c020-eade-11f0-8e7b-378ba6bae0ca/0/ORIGINE_M_6a5dd168cbf99.jpeg"
   },
   {
     "uuid": "4dac1d0a-f3e3-11f1-b607-03f13d8185ba",
@@ -15606,10 +10733,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/diners-a-prouve/"
     ],
     "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4dac1d0a-f3e3-11f1-b607-03f13d8185ba/0/ORIGINE_M_6b19707533803.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4dac1d0a-f3e3-11f1-b607-03f13d8185ba/0/ORIGINE_M_6b19707533803.jpeg"
   },
   {
     "uuid": "94f0e1d6-7adb-11f1-bd59-5d1d5ad20509",
@@ -15732,6 +10859,27 @@ const EVENTS = [
     ]
   },
   {
+    "uuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1-j4",
+    "title": "Une heure, une oeuvre : Barbara Idzikowska, Laundry",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9c8fca0443d94ca40b87.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
+    "serieUuid": "17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/17f11a68-f3ec-11f1-b170-eb7a5aaa1ea1/0/1-1_M_6b197f9191b06.jpeg"
+  },
+  {
     "uuid": "69d29114-43d8-11f1-8fd6-374aad76cf31",
     "title": "Jeanfi Janssens",
     "category": "spectacle",
@@ -15759,10 +10907,10 @@ const EVENTS = [
       "https://www.facebook.com/events/954655373645711/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/69d29114-43d8-11f1-8fd6-374aad76cf31/0/ORIGINE_M_69f216c356bbe.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/69d29114-43d8-11f1-8fd6-374aad76cf31/0/ORIGINE_M_69f216c356bbe.jpeg"
   },
   {
     "uuid": "f2f74dd6-6340-11f1-9adb-036f869b87bb",
@@ -15878,11 +11026,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-19942-2027-02-06-1strfmh.svg",
     "url": "https://www.vandoeuvre.fr/evenement/ateliers-philo-4/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-10",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "vdv-24101",
@@ -15897,11 +11045,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-24101-2027-02-06-fvvh20.svg",
     "url": "https://www.vandoeuvre.fr/evenement/fete-dimbolc/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-08",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg",
+    "autoPoster": true,
     "tags": [
       "atypique"
     ]
@@ -16106,29 +11254,6 @@ const EVENTS = [
     "addedAt": "2026-11-12"
   },
   {
-    "uuid": "9490d2ac-ff1a-11ef-a62e-d1fdbe6f36a9",
-    "title": "Les petites histoires de science",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-02-07",
-    "endDate": "2027-02-07",
-    "dateText": "Dimanche 07 février 2027 - 15h",
-    "schedule": "15h",
-    "place": "Le Féru des sciences",
-    "city": "Jarville-la-Malgrange",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/71046704208bc0352e4d.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9490d2ac-ff1a-11ef-a62e-d1fdbe6f36a9",
-    "addedAt": "2026-10-01",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9490d2ac-ff1a-11ef-a62e-d1fdbe6f36a9/0/1-1_M_67d1454e44ce2.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
     "uuid": "1de03e3e-8810-11f0-bfcc-abbc252f2115",
     "title": "Thomas Marty - Spectacle",
     "category": "spectacle",
@@ -16155,10 +11280,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1274684797171244/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/1de03e3e-8810-11f0-bfcc-abbc252f2115/0/ORIGINE_M_68b70ad524ea6.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/1de03e3e-8810-11f0-bfcc-abbc252f2115/0/ORIGINE_M_68b70ad524ea6.jpeg"
   },
   {
     "uuid": "vdv-29956",
@@ -16175,11 +11300,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/dimanches-musicaux-de-lauditorium/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-08",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "vdv-29969",
@@ -16194,11 +11319,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/loto-familial-2/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-10",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "famille",
       "fun"
@@ -16296,7 +11421,7 @@ const EVENTS = [
     "image": "images/c/9774e48c381e2edfff23.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d0694e24-841d-11f1-867a-975cfdaed090",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-laurent-baffie-spectacle/",
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-laurent-baffie/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Humour/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Laurent-baffie-oh-p-n-laurent",
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=d0694e24-841d-11f1-867a-975cfdaed090",
       "https://www.facebook.com/events/852827294052214/",
@@ -16306,8 +11431,8 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d0694e24-841d-11f1-867a-975cfdaed090/0/ORIGINE_M_6a5deafd287df.jpeg"
   },
   {
-    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
-    "title": "Magistral·e·s",
+    "uuid": "cx-magistral-e-s",
+    "title": "Magistral.e.s",
     "category": "spectacle",
     "subcats": [
       "Théâtre",
@@ -16316,26 +11441,27 @@ const EVENTS = [
     "date": "2027-02-09",
     "endDate": "2027-02-09",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "image": "images/c/42cbc36d3b33c8affdd9.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
-      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
       "https://www.facebook.com/events/1360521459613883/"
     ],
-    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+    "serieUuid": "cx-magistral-e-s",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5af69bd6b-magistral-e-s.jpg"
   },
   {
-    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6-j2",
-    "title": "Magistral·e·s",
+    "uuid": "cx-magistral-e-s-j2",
+    "title": "Magistral.e.s",
     "category": "spectacle",
     "subcats": [
       "Théâtre",
@@ -16344,26 +11470,27 @@ const EVENTS = [
     "date": "2027-02-10",
     "endDate": "2027-02-10",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "image": "images/c/42cbc36d3b33c8affdd9.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
-      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
       "https://www.facebook.com/events/1360521459613883/"
     ],
-    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+    "serieUuid": "cx-magistral-e-s",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5af69bd6b-magistral-e-s.jpg"
   },
   {
-    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6-j3",
-    "title": "Magistral·e·s",
+    "uuid": "cx-magistral-e-s-j3",
+    "title": "Magistral.e.s",
     "category": "spectacle",
     "subcats": [
       "Théâtre",
@@ -16372,26 +11499,27 @@ const EVENTS = [
     "date": "2027-02-11",
     "endDate": "2027-02-11",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "image": "images/c/42cbc36d3b33c8affdd9.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
-      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
       "https://www.facebook.com/events/1360521459613883/"
     ],
-    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+    "serieUuid": "cx-magistral-e-s",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5af69bd6b-magistral-e-s.jpg"
   },
   {
-    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6-j4",
-    "title": "Magistral·e·s",
+    "uuid": "cx-magistral-e-s-j4",
+    "title": "Magistral.e.s",
     "category": "spectacle",
     "subcats": [
       "Théâtre",
@@ -16400,22 +11528,23 @@ const EVENTS = [
     "date": "2027-02-12",
     "endDate": "2027-02-12",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "image": "images/c/42cbc36d3b33c8affdd9.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
       "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
-      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
       "https://www.facebook.com/events/1360521459613883/"
     ],
-    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+    "serieUuid": "cx-magistral-e-s",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5af69bd6b-magistral-e-s.jpg"
   },
   {
     "uuid": "dn-28401",
@@ -16452,11 +11581,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/animation-beignets-carnaval/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-02",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "famille"
     ]
@@ -16510,6 +11639,34 @@ const EVENTS = [
     "addedAt": "2026-11-12"
   },
   {
+    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6-j2",
+    "title": "Magistral·e·s",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-02-10",
+    "endDate": "2027-02-10",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
+      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
+      "https://www.facebook.com/events/1360521459613883/"
+    ],
+    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+  },
+  {
     "uuid": "2469a8fa-b03f-11f1-9cfb-5591397026be",
     "title": "Alexis Le Rossignol : Chamboulé",
     "category": "spectacle",
@@ -16558,10 +11715,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-bastelstunde/"
     ],
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/030dcd90-aab7-11f1-a8f9-89371135bfea/0/ORIGINE_M_6a9eace350fb2.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/030dcd90-aab7-11f1-a8f9-89371135bfea/0/ORIGINE_M_6a9eace350fb2.jpeg"
   },
   {
     "uuid": "3de3c5a8-ad15-11ed-ac62-370a861096b3",
@@ -16605,69 +11762,9 @@ const EVENTS = [
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
     "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
     "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
-  },
-  {
-    "uuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168-j2",
-    "title": "On vous dit tout sur... la nature en héritage : les oeuvres qui nous questionnent",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-on-vous-dit-tout-sur-la-nature-en-heritage-les-oeuvres-qui-nous-questionnent/"
     ],
-    "date": "2027-02-11",
-    "endDate": "2027-02-11",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7284c38bff43133386c9.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
-    "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
-  },
-  {
-    "uuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168-j3",
-    "title": "On vous dit tout sur... la nature en héritage : les oeuvres qui nous questionnent",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-02-12",
-    "endDate": "2027-02-12",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7284c38bff43133386c9.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
-    "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
-  },
-  {
-    "uuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168-j4",
-    "title": "On vous dit tout sur... la nature en héritage : les oeuvres qui nous questionnent",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "dateText": "",
-    "schedule": "de 12h30 à 13h30",
-    "place": "Musée des Beaux-Arts",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7284c38bff43133386c9.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
-    "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
-    "addedAt": "2026-12-10",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
   },
   {
@@ -16685,11 +11782,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "affiches-auto/vdv-24342-2027-02-10-1gx3w0i.svg",
     "url": "https://www.vandoeuvre.fr/evenement/ateliers-cree-ton-jeu-video-avec-scratch/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "autoPoster": true,
     "tags": [
       "famille"
     ]
@@ -16720,6 +11817,55 @@ const EVENTS = [
       "https://lautrecanalnancy.fr/agenda/and-also-trees-catherine-graindorge"
     ],
     "addedAt": "2026-11-12"
+  },
+  {
+    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6-j3",
+    "title": "Magistral·e·s",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-02-11",
+    "endDate": "2027-02-11",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
+      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
+      "https://www.facebook.com/events/1360521459613883/"
+    ],
+    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+  },
+  {
+    "uuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168-j2",
+    "title": "On vous dit tout sur... la nature en héritage : les oeuvres qui nous questionnent",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-02-11",
+    "endDate": "2027-02-11",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/7284c38bff43133386c9.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
+    "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
   },
   {
     "uuid": "12e98228-8446-11f1-bdef-7790b2f11508",
@@ -16767,6 +11913,9 @@ const EVENTS = [
     "image": "images/c/15ebaeb9a326e37d9a23.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=4347a2a4-f3f1-11f1-b419-013af6fc4ebc",
     "addedAt": "2026-12-10",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-entre-midi-le-rendez-vous-de-la-conservation-ombelliferes-des-plantes-inspirantes-pour-lecole-de-nancy/"
+    ],
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4347a2a4-f3f1-11f1-b419-013af6fc4ebc/0/1-1_M_6b1988b320541.jpeg"
   },
   {
@@ -16907,6 +12056,55 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6-j4",
+    "title": "Magistral·e·s",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-02-12",
+    "endDate": "2027-02-12",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e7283a8b5884f7fd53e5.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-magistral-e-s/",
+      "https://nancy.curieux.net/agenda/evenement/magistral-e-s",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/09/Magistral-e-s",
+      "https://www.facebook.com/events/1360521459613883/"
+    ],
+    "serieUuid": "9f3d9da4-7b9f-11f1-9386-dbb5d45352e6",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f3d9da4-7b9f-11f1-9386-dbb5d45352e6/0/ORIGINE_M_6a4fab4cc6670.jpeg"
+  },
+  {
+    "uuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168-j3",
+    "title": "On vous dit tout sur... la nature en héritage : les oeuvres qui nous questionnent",
+    "category": "activite",
+    "subcats": [
+      "Visite guidée"
+    ],
+    "date": "2027-02-12",
+    "endDate": "2027-02-12",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/7284c38bff43133386c9.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
+    "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
+  },
+  {
     "uuid": "2a1ab8fe-3c93-11f1-956f-cdf33b40c453",
     "title": "Guillaume Meurice",
     "category": "spectacle",
@@ -16956,8 +12154,8 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cd8ecf24-ca11-11f0-af03-990b5c843bd9/0/1-1_M_6b06b1c55ac5c.jpeg"
   },
   {
-    "uuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
-    "title": "Les Bodin's",
+    "uuid": "zen-les-bodins",
+    "title": "Les Bodin’s",
     "category": "spectacle",
     "subcats": [
       "Spectacle",
@@ -16966,28 +12164,29 @@ const EVENTS = [
     "date": "2027-02-12",
     "endDate": "2027-02-12",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Zénith du Grand Nancy",
+    "schedule": "",
+    "place": "Zénith de Nancy",
     "city": "Maxéville",
     "free": false,
     "reservation": true,
-    "image": "images/c/53d5fa4fccb1f6278c65.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "image": "images/c/7ff4e8098d405749f511.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/les-bodins/",
+    "source": "zenith-nancy",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-les-bodins/",
-      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3",
-      "https://www.zenith-de-nancy.com/evenement/les-bodins/"
+      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3"
     ],
-    "serieUuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/13d9d68c-f513-11f0-bf2f-71f3ee1d58fb/0/ORIGINE_M_696deef18af87.jpeg",
+    "serieUuid": "zen-les-bodins",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2025/12/LesBodins_40X60-BD-350x524.jpg",
     "tags": [
       "incontournable"
     ]
   },
   {
-    "uuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb-j2",
-    "title": "Les Bodin's",
+    "uuid": "zen-les-bodins-j2",
+    "title": "Les Bodin’s",
     "category": "spectacle",
     "subcats": [
       "Spectacle",
@@ -16996,28 +12195,29 @@ const EVENTS = [
     "date": "2027-02-13",
     "endDate": "2027-02-13",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Zénith du Grand Nancy",
+    "schedule": "",
+    "place": "Zénith de Nancy",
     "city": "Maxéville",
     "free": false,
     "reservation": true,
-    "image": "images/c/53d5fa4fccb1f6278c65.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "image": "images/c/7ff4e8098d405749f511.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/les-bodins/",
+    "source": "zenith-nancy",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-les-bodins/",
-      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3",
-      "https://www.zenith-de-nancy.com/evenement/les-bodins/"
+      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3"
     ],
-    "serieUuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/13d9d68c-f513-11f0-bf2f-71f3ee1d58fb/0/ORIGINE_M_696deef18af87.jpeg",
+    "serieUuid": "zen-les-bodins",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2025/12/LesBodins_40X60-BD-350x524.jpg",
     "tags": [
       "incontournable"
     ]
   },
   {
-    "uuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb-j3",
-    "title": "Les Bodin's",
+    "uuid": "zen-les-bodins-j3",
+    "title": "Les Bodin’s",
     "category": "spectacle",
     "subcats": [
       "Spectacle",
@@ -17026,21 +12226,22 @@ const EVENTS = [
     "date": "2027-02-14",
     "endDate": "2027-02-14",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Zénith du Grand Nancy",
+    "schedule": "",
+    "place": "Zénith de Nancy",
     "city": "Maxéville",
     "free": false,
     "reservation": true,
-    "image": "images/c/53d5fa4fccb1f6278c65.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "image": "images/c/7ff4e8098d405749f511.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/les-bodins/",
+    "source": "zenith-nancy",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-les-bodins/",
-      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3",
-      "https://www.zenith-de-nancy.com/evenement/les-bodins/"
+      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3"
     ],
-    "serieUuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/13d9d68c-f513-11f0-bf2f-71f3ee1d58fb/0/ORIGINE_M_696deef18af87.jpeg",
+    "serieUuid": "zen-les-bodins",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2025/12/LesBodins_40X60-BD-350x524.jpg",
     "tags": [
       "incontournable"
     ]
@@ -17067,64 +12268,10 @@ const EVENTS = [
     ],
     "serieUuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
     "addedAt": "2026-11-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3/0/1-1_M_6afc0965033c9.jpeg",
     "tags": [
       "atypique"
-    ]
-  },
-  {
-    "uuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3-j2",
-    "title": "Scientific game jam – HACKATHON",
-    "category": "festival",
-    "subcats": [
-      "Evénement"
     ],
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "dateText": "",
-    "schedule": "17h à 23h",
-    "place": "Le Féru des sciences",
-    "city": "Jarville-la-Malgrange",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/0b99a7b1b58da08959e8.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/scientific-game-jam-hackathon/"
-    ],
-    "serieUuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3/0/1-1_M_6afc0965033c9.jpeg",
-    "tags": [
-      "atypique"
-    ]
-  },
-  {
-    "uuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3-j3",
-    "title": "Scientific game jam – HACKATHON",
-    "category": "festival",
-    "subcats": [
-      "Evénement"
-    ],
-    "date": "2027-02-14",
-    "endDate": "2027-02-14",
-    "dateText": "",
-    "schedule": "17h à 23h",
-    "place": "Le Féru des sciences",
-    "city": "Jarville-la-Malgrange",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/0b99a7b1b58da08959e8.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/scientific-game-jam-hackathon/"
-    ],
-    "serieUuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3/0/1-1_M_6afc0965033c9.jpeg",
-    "tags": [
-      "atypique"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3/0/1-1_M_6afc0965033c9.jpeg"
   },
   {
     "uuid": "0cfe0034-caa9-11f0-91ae-5379b006b74f",
@@ -17240,31 +12387,82 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
-    "uuid": "fb-1124993833548042",
-    "title": "L'amour est dans le blé - NANCY",
-    "category": "autre",
+    "uuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168-j4",
+    "title": "On vous dit tout sur... la nature en héritage : les oeuvres qui nous questionnent",
+    "category": "activite",
     "subcats": [
-      "Humour",
-      "Théâtre"
+      "Visite guidée"
     ],
     "date": "2027-02-13",
     "endDate": "2027-02-13",
-    "dateText": "13 févr.",
-    "schedule": "",
-    "place": "2027 à 19:00 Salle Raugraff",
+    "dateText": "",
+    "schedule": "de 12h30 à 13h30",
+    "place": "Musée des Beaux-Arts",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/fb/1124993833548042.jpg",
-    "url": "https://www.facebook.com/events/1124993833548042/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=f3b37a3e-c31b-11f1-8cc6-2dd443600beb",
-      "https://www.destination-nancy.com/fete-manifestation/theatre-humoristique-lamour-est-dans-le-ble/"
+    "image": "images/c/7284c38bff43133386c9.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
+    "serieUuid": "cabe0544-f3f0-11f1-abcd-eb1f2eab3168",
+    "addedAt": "2026-12-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabe0544-f3f0-11f1-abcd-eb1f2eab3168/0/1-1_M_6b198749e6774.jpeg"
+  },
+  {
+    "uuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb-j2",
+    "title": "Les Bodin's",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Humour"
     ],
-    "addedAt": "2026-12-10"
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Zénith du Grand Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/53d5fa4fccb1f6278c65.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-les-bodins/",
+      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3",
+      "https://www.zenith-de-nancy.com/evenement/les-bodins/"
+    ],
+    "serieUuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "addedAt": "2026-10-25",
+    "tags": [
+      "incontournable"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/13d9d68c-f513-11f0-bf2f-71f3ee1d58fb/0/ORIGINE_M_696deef18af87.jpeg"
+  },
+  {
+    "uuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3-j2",
+    "title": "Scientific game jam – HACKATHON",
+    "category": "festival",
+    "subcats": [
+      "Evénement"
+    ],
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "dateText": "",
+    "schedule": "17h à 23h",
+    "place": "Le Féru des sciences",
+    "city": "Jarville-la-Malgrange",
+    "free": true,
+    "reservation": true,
+    "image": "images/c/0b99a7b1b58da08959e8.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/scientific-game-jam-hackathon/"
+    ],
+    "serieUuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
+    "addedAt": "2026-11-18",
+    "tags": [
+      "atypique"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3/0/1-1_M_6afc0965033c9.jpeg"
   },
   {
     "uuid": "775d05de-b03f-11f1-ad11-c70bd431b99f",
@@ -17293,91 +12491,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/775d05de-b03f-11f1-ad11-c70bd431b99f/0/ORIGINE_M_6aa7f54dc7e89.jpeg"
   },
   {
-    "uuid": "fb-2113143216018970",
-    "title": "Les maîtres de l'impro - NANCY",
-    "category": "autre",
-    "subcats": [
-      "Spectacle",
-      "Humour",
-      "Théâtre"
-    ],
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "dateText": "13 févr.",
-    "schedule": "",
-    "place": "2027 à 21:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/2113143216018970.jpg",
-    "url": "https://www.facebook.com/events/2113143216018970/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=d1a8070c-c31b-11f1-812c-f5f7eb896e4a",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-les-maitres-de-limpro/"
-    ],
-    "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "fb-1112436444612691",
-    "title": "Moche, moche et rigolote - spectacle enfant - NANCY",
-    "category": "spectacle",
-    "subcats": [
-      "Humour",
-      "Théâtre",
-      "Jeune public"
-    ],
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "dateText": "13 févr.",
-    "schedule": "",
-    "place": "2027 à 15:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/1112436444612691.jpg",
-    "url": "https://www.facebook.com/events/1112436444612691/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=835b89ec-c31c-11f1-acbe-316138d68feb",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-enfants-moche-moche-et-rigolote/"
-    ],
-    "addedAt": "2026-12-10",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "fb-1128685653430377",
-    "title": "Papi se (re)marie - NANCY",
-    "category": "autre",
-    "subcats": [
-      "Humour",
-      "Théâtre"
-    ],
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "dateText": "13 févr.",
-    "schedule": "",
-    "place": "2027 à 17:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/1128685653430377.jpg",
-    "url": "https://www.facebook.com/events/1128685653430377/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=29890890-c31c-11f1-b490-7f672e8dccf9"
-    ],
-    "addedAt": "2026-12-10"
-  },
-  {
     "uuid": "78c0e3f8-8440-11f1-8df5-71e869a2da61",
     "title": "Les Contes de Perrault",
     "category": "musique-classique",
@@ -17399,37 +12512,10 @@ const EVENTS = [
     ],
     "serieUuid": "78c0e3f8-8440-11f1-8df5-71e869a2da61",
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/78c0e3f8-8440-11f1-8df5-71e869a2da61/0/ORIGINE_M_6a5e2522750e1.jpeg",
     "tags": [
       "incontournable"
-    ]
-  },
-  {
-    "uuid": "78c0e3f8-8440-11f1-8df5-71e869a2da61-j2",
-    "title": "Les Contes de Perrault",
-    "category": "musique-classique",
-    "subcats": [
-      "Opéra / lyrique"
     ],
-    "date": "2027-02-14",
-    "endDate": "2027-02-14",
-    "dateText": "",
-    "schedule": "17h",
-    "place": "Opéra national de Nancy-Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9c2d02a498deab94d88f.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=78c0e3f8-8440-11f1-8df5-71e869a2da61",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-les-contes-de-perrault/"
-    ],
-    "serieUuid": "78c0e3f8-8440-11f1-8df5-71e869a2da61",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/78c0e3f8-8440-11f1-8df5-71e869a2da61/0/ORIGINE_M_6a5e2522750e1.jpeg",
-    "tags": [
-      "incontournable"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/78c0e3f8-8440-11f1-8df5-71e869a2da61/0/ORIGINE_M_6a5e2522750e1.jpeg"
   },
   {
     "uuid": "dn-24658",
@@ -17449,6 +12535,78 @@ const EVENTS = [
     "source": "destination-nancy",
     "addedAt": "2026-10-12",
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019360/cd69f0d6a017fe42-800x520.webp"
+  },
+  {
+    "uuid": "fb-1124993833548042",
+    "title": "L'amour est dans le blé - NANCY",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "dateText": "13 févr.",
+    "schedule": "",
+    "place": "2027 à 19:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/1124993833548042.jpg",
+    "url": "https://www.facebook.com/events/1124993833548042/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-humoristique-lamour-est-dans-le-ble/"
+    ],
+    "addedAt": "2026-12-10"
+  },
+  {
+    "uuid": "fb-1112436444612691",
+    "title": "Moche, moche et rigolote - spectacle enfant - NANCY",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "dateText": "13 févr.",
+    "schedule": "",
+    "place": "2027 à 15:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/1112436444612691.jpg",
+    "url": "https://www.facebook.com/events/1112436444612691/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-enfants-moche-moche-et-rigolote/"
+    ],
+    "addedAt": "2026-12-10",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "fb-2113143216018970",
+    "title": "Les maîtres de l'impro - NANCY",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "dateText": "13 févr.",
+    "schedule": "",
+    "place": "2027 à 21:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/2113143216018970.jpg",
+    "url": "https://www.facebook.com/events/2113143216018970/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-les-maitres-de-limpro/"
+    ],
+    "addedAt": "2026-12-10"
   },
   {
     "uuid": "cx-cuerpo-samedi",
@@ -17485,11 +12643,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-24136-2027-02-13-c02zrm.svg",
     "url": "https://www.vandoeuvre.fr/evenement/sensibilisation-aux-gestes-qui-sauvent-2/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-05",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "al-6431781",
@@ -17559,6 +12717,110 @@ const EVENTS = [
     "tags": [
       "fun"
     ]
+  },
+  {
+    "uuid": "fb-1128685653430377",
+    "title": "Papi se (re)marie - NANCY",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "dateText": "13 févr.",
+    "schedule": "",
+    "place": "2027 à 17:00 Salle Raugraff",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/fb/1128685653430377.jpg",
+    "url": "https://www.facebook.com/events/1128685653430377/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "addedAt": "2026-12-10"
+  },
+  {
+    "uuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb-j3",
+    "title": "Les Bodin's",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Humour"
+    ],
+    "date": "2027-02-14",
+    "endDate": "2027-02-14",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Zénith du Grand Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/53d5fa4fccb1f6278c65.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-les-bodins/",
+      "https://nancy.curieux.net/agenda/evenement/les-bodin-s-3",
+      "https://www.zenith-de-nancy.com/evenement/les-bodins/"
+    ],
+    "serieUuid": "13d9d68c-f513-11f0-bf2f-71f3ee1d58fb",
+    "addedAt": "2026-10-25",
+    "tags": [
+      "incontournable"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/13d9d68c-f513-11f0-bf2f-71f3ee1d58fb/0/ORIGINE_M_696deef18af87.jpeg"
+  },
+  {
+    "uuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3-j3",
+    "title": "Scientific game jam – HACKATHON",
+    "category": "festival",
+    "subcats": [
+      "Evénement"
+    ],
+    "date": "2027-02-14",
+    "endDate": "2027-02-14",
+    "dateText": "",
+    "schedule": "17h à 23h",
+    "place": "Le Féru des sciences",
+    "city": "Jarville-la-Malgrange",
+    "free": true,
+    "reservation": true,
+    "image": "images/c/0b99a7b1b58da08959e8.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/scientific-game-jam-hackathon/"
+    ],
+    "serieUuid": "eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3",
+    "addedAt": "2026-11-18",
+    "tags": [
+      "atypique"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb7217a4-ccf5-11ef-8bf1-fd0b30470dd3/0/1-1_M_6afc0965033c9.jpeg"
+  },
+  {
+    "uuid": "78c0e3f8-8440-11f1-8df5-71e869a2da61-j2",
+    "title": "Les Contes de Perrault",
+    "category": "musique-classique",
+    "subcats": [
+      "Opéra / lyrique"
+    ],
+    "date": "2027-02-14",
+    "endDate": "2027-02-14",
+    "dateText": "",
+    "schedule": "17h",
+    "place": "Opéra national de Nancy-Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9c2d02a498deab94d88f.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=78c0e3f8-8440-11f1-8df5-71e869a2da61",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-les-contes-de-perrault/"
+    ],
+    "serieUuid": "78c0e3f8-8440-11f1-8df5-71e869a2da61",
+    "addedAt": "2026-07-21",
+    "tags": [
+      "incontournable"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/78c0e3f8-8440-11f1-8df5-71e869a2da61/0/ORIGINE_M_6a5e2522750e1.jpeg"
   },
   {
     "uuid": "cx-cheffe-oui-cheffe-3",
@@ -17791,9 +13053,9 @@ const EVENTS = [
     ]
   },
   {
-    "uuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059",
-    "title": "Quatrième A",
-    "category": "jeune-public",
+    "uuid": "cx-quatrieme-a-lutte-de-classe",
+    "title": "Quatrième A (lutte de classe)",
+    "category": "spectacle",
     "subcats": [
       "Théâtre",
       "Théâtre contemporain"
@@ -17801,27 +13063,28 @@ const EVENTS = [
     "date": "2027-02-17",
     "endDate": "2027-02-17",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e3331d836123ae55a338.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "image": "images/c/aa33d0bb5194bfbb188b.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
       "https://www.destination-nancy.com/fete-manifestation/theatre-quatrieme-a-lutte-de-classe/",
-      "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/17/Quatrieme-a-(lutte-de-classe)",
       "https://www.facebook.com/events/1648476470175502/"
     ],
-    "serieUuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/750ce3ae-7ba0-11f1-820f-d92a1e81d059/0/ORIGINE_M_6a4facb37af45.jpeg"
+    "serieUuid": "cx-quatrieme-a-lutte-de-classe",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5b83abaf7-quatrieme-a-lutte-de-classe.jpg"
   },
   {
-    "uuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059-j2",
-    "title": "Quatrième A",
-    "category": "jeune-public",
+    "uuid": "cx-quatrieme-a-lutte-de-classe-j2",
+    "title": "Quatrième A (lutte de classe)",
+    "category": "spectacle",
     "subcats": [
       "Théâtre",
       "Théâtre contemporain"
@@ -17829,27 +13092,28 @@ const EVENTS = [
     "date": "2027-02-18",
     "endDate": "2027-02-18",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e3331d836123ae55a338.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "image": "images/c/aa33d0bb5194bfbb188b.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
       "https://www.destination-nancy.com/fete-manifestation/theatre-quatrieme-a-lutte-de-classe/",
-      "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/17/Quatrieme-a-(lutte-de-classe)",
       "https://www.facebook.com/events/1648476470175502/"
     ],
-    "serieUuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/750ce3ae-7ba0-11f1-820f-d92a1e81d059/0/ORIGINE_M_6a4facb37af45.jpeg"
+    "serieUuid": "cx-quatrieme-a-lutte-de-classe",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5b83abaf7-quatrieme-a-lutte-de-classe.jpg"
   },
   {
-    "uuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059-j3",
-    "title": "Quatrième A",
-    "category": "jeune-public",
+    "uuid": "cx-quatrieme-a-lutte-de-classe-j3",
+    "title": "Quatrième A (lutte de classe)",
+    "category": "spectacle",
     "subcats": [
       "Théâtre",
       "Théâtre contemporain"
@@ -17857,22 +13121,23 @@ const EVENTS = [
     "date": "2027-02-19",
     "endDate": "2027-02-19",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e3331d836123ae55a338.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "image": "images/c/aa33d0bb5194bfbb188b.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
       "https://www.destination-nancy.com/fete-manifestation/theatre-quatrieme-a-lutte-de-classe/",
-      "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/17/Quatrieme-a-(lutte-de-classe)",
       "https://www.facebook.com/events/1648476470175502/"
     ],
-    "serieUuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/750ce3ae-7ba0-11f1-820f-d92a1e81d059/0/ORIGINE_M_6a4facb37af45.jpeg"
+    "serieUuid": "cx-quatrieme-a-lutte-de-classe",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5b83abaf7-quatrieme-a-lutte-de-classe.jpg"
   },
   {
     "uuid": "dn-28403",
@@ -17968,6 +13233,34 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059-j2",
+    "title": "Quatrième A",
+    "category": "jeune-public",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-02-18",
+    "endDate": "2027-02-18",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e3331d836123ae55a338.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-quatrieme-a-lutte-de-classe/",
+      "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/17/Quatrieme-a-(lutte-de-classe)",
+      "https://www.facebook.com/events/1648476470175502/"
+    ],
+    "serieUuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/750ce3ae-7ba0-11f1-820f-d92a1e81d059/0/ORIGINE_M_6a4facb37af45.jpeg"
+  },
+  {
     "uuid": "01bad2f8-4217-11f0-8d71-bdccb3db1929",
     "title": "Nawell Madani",
     "category": "spectacle",
@@ -17994,10 +13287,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1364997018085686/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/01bad2f8-4217-11f0-8d71-bdccb3db1929/0/ORIGINE_M_6841a59f034cd.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/01bad2f8-4217-11f0-8d71-bdccb3db1929/0/ORIGINE_M_6841a59f034cd.jpeg"
   },
   {
     "uuid": "cx-eteins-la-lumiere",
@@ -18022,10 +13315,12 @@ const EVENTS = [
     "imageSource": "https://www.curieux.net/img/e/2026/12/6b0feb5d786f7-eteins-la-lumiere.png"
   },
   {
-    "uuid": "lcn-soiree-finta-0",
+    "uuid": "lcn-soiree-finta-jeanneto",
     "title": "Soirée FINTA +",
     "category": "activite",
-    "subcats": [],
+    "subcats": [
+      "Musicien•nes"
+    ],
     "date": "2027-02-18",
     "endDate": "2027-02-18",
     "dateText": "",
@@ -18034,11 +13329,11 @@ const EVENTS = [
     "city": "Nancy",
     "free": true,
     "reservation": false,
-    "image": "images/c/b06de7cd914249b8580f.jpg",
-    "url": "https://lautrecanalnancy.fr/agenda/soiree-finta-0",
+    "image": "images/c/3931560964a9a857c319.jpg",
+    "url": "https://lautrecanalnancy.fr/agenda/soiree-finta-jeanneto",
     "source": "autre-canal",
-    "addedAt": "2026-12-10",
-    "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/img-defaut.png?itok=TZuM_OZG",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/04-17_-184759_-_nf5_2169.jpg?itok=P2dybT0Y",
     "tags": [
       "atypique"
     ]
@@ -18072,6 +13367,34 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059-j3",
+    "title": "Quatrième A",
+    "category": "jeune-public",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-02-19",
+    "endDate": "2027-02-19",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e3331d836123ae55a338.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-quatrieme-a-lutte-de-classe/",
+      "https://nancy.curieux.net/agenda/evenement/quatrieme-a-lutte-de-classe",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/02/17/Quatrieme-a-(lutte-de-classe)",
+      "https://www.facebook.com/events/1648476470175502/"
+    ],
+    "serieUuid": "750ce3ae-7ba0-11f1-820f-d92a1e81d059",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/750ce3ae-7ba0-11f1-820f-d92a1e81d059/0/ORIGINE_M_6a4facb37af45.jpeg"
+  },
+  {
     "uuid": "fed3193c-c632-11f1-84d6-9d4a4f43837d",
     "title": "Huiles, molécules et émulsions : les secrets de la margarine",
     "category": "conference",
@@ -18095,7 +13418,7 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/fed3193c-c632-11f1-84d6-9d4a4f43837d/0/1-1_M_6accc9e1680e0.jpeg"
   },
   {
-    "uuid": "3992a932-8440-11f1-aa7a-9d91bc444512",
+    "uuid": "po-3992a932-8440-11f1-aa7a-9d91bc444512",
     "title": "The Kid",
     "category": "spectacle",
     "subcats": [
@@ -18111,16 +13434,17 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/dd5eb36e21bae4f406af.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512",
+    "source": "poirel",
     "altUrls": [
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512"
     ],
-    "serieUuid": "3992a932-8440-11f1-aa7a-9d91bc444512",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-3992a932-8440-11f1-aa7a-9d91bc444512",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3992a932-8440-11f1-aa7a-9d91bc444512/0/ORIGINE_M_6a5e24b873e44.jpeg"
   },
   {
-    "uuid": "3992a932-8440-11f1-aa7a-9d91bc444512-j2",
+    "uuid": "po-3992a932-8440-11f1-aa7a-9d91bc444512-j2",
     "title": "The Kid",
     "category": "spectacle",
     "subcats": [
@@ -18136,12 +13460,13 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/dd5eb36e21bae4f406af.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512",
+    "source": "poirel",
     "altUrls": [
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512"
     ],
-    "serieUuid": "3992a932-8440-11f1-aa7a-9d91bc444512",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-3992a932-8440-11f1-aa7a-9d91bc444512",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3992a932-8440-11f1-aa7a-9d91bc444512/0/ORIGINE_M_6a5e24b873e44.jpeg"
   },
   {
@@ -18253,6 +13578,31 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "3992a932-8440-11f1-aa7a-9d91bc444512-j2",
+    "title": "The Kid",
+    "category": "spectacle",
+    "subcats": [
+      "Cinéma / projection",
+      "Concert"
+    ],
+    "date": "2027-02-20",
+    "endDate": "2027-02-20",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/dd5eb36e21bae4f406af.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512",
+    "altUrls": [
+      "https://poirel.nancy.fr/agenda/details-agenda?uuid=3992a932-8440-11f1-aa7a-9d91bc444512"
+    ],
+    "serieUuid": "3992a932-8440-11f1-aa7a-9d91bc444512",
+    "addedAt": "2026-10-25",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3992a932-8440-11f1-aa7a-9d91bc444512/0/ORIGINE_M_6a5e24b873e44.jpeg"
+  },
+  {
     "uuid": "0899a186-c31b-11f1-9e27-53a0d22e0bea",
     "title": "Deux heures de bonheur pour 30 ans d'emmerdes",
     "category": "spectacle",
@@ -18275,33 +13625,6 @@ const EVENTS = [
     ],
     "addedAt": "2026-10-09",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0899a186-c31b-11f1-9e27-53a0d22e0bea/0/ORIGINE_M_6ac7989e30671.jpeg"
-  },
-  {
-    "uuid": "fb-1966878010659830",
-    "title": "Faut pas pousser Papy et Mamy dans les orties - NANCY",
-    "category": "autre",
-    "subcats": [
-      "Humour",
-      "Théâtre"
-    ],
-    "date": "2027-02-20",
-    "endDate": "2027-02-20",
-    "dateText": "20 févr.",
-    "schedule": "",
-    "place": "2027 à 17:00 Salle Raugraff",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/1966878010659830.jpg",
-    "url": "https://www.facebook.com/events/1966878010659830/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=91e34438-c31b-11f1-b41a-f3d54352913e",
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-faut-pas-pousser-papy-et-mamy-dans-les-orties/"
-    ],
-    "addedAt": "2026-12-10"
   },
   {
     "uuid": "056db126-a6a3-11f1-91ff-a328348d8031",
@@ -18378,31 +13701,27 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4fb8eb16-8447-11f1-a18b-d3b047936406/0/ORIGINE_M_6a5e309c1d6e9.jpeg"
   },
   {
-    "uuid": "4fb8eb16-8447-11f1-a18b-d3b047936406-j2",
-    "title": "Atelier mensuel avec Adil Laboudi",
-    "category": "activite",
-    "subcats": [
-      "Théâtre",
-      "Atelier / jeux",
-      "Stage, atelier"
-    ],
-    "date": "2027-02-21",
-    "endDate": "2027-02-21",
-    "dateText": "",
-    "schedule": "de 13h à 19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "uuid": "fb-1966878010659830",
+    "title": "Faut pas pousser Papy et Mamy dans les orties - NANCY",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-02-20",
+    "endDate": "2027-02-20",
+    "dateText": "20 févr.",
+    "schedule": "",
+    "place": "2027 à 17:00 Salle Raugraff",
     "city": "Nancy",
     "free": false,
-    "reservation": true,
-    "image": "images/c/350192d0581778fd79af.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=4fb8eb16-8447-11f1-a18b-d3b047936406",
+    "reservation": false,
+    "image": "images/fb/1966878010659830.jpg",
+    "url": "https://www.facebook.com/events/1966878010659830/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-adil-laboudi/",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Stage-ateliers-cours/Autres-loisirs/Lorraine/Meurthe-et-moselle/Nancy/2027/02/20/Atelier-mensuel"
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-faut-pas-pousser-papy-et-mamy-dans-les-orties/"
     ],
-    "serieUuid": "4fb8eb16-8447-11f1-a18b-d3b047936406",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4fb8eb16-8447-11f1-a18b-d3b047936406/0/ORIGINE_M_6a5e309c1d6e9.jpeg"
+    "addedAt": "2026-12-10"
   },
   {
     "uuid": "vdv-13391",
@@ -18438,11 +13757,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/focus-jeux-video-2/",
     "source": "vandoeuvre",
     "addedAt": "2026-09-08",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "fun"
     ]
@@ -18475,6 +13794,33 @@ const EVENTS = [
     "tags": [
       "fun"
     ]
+  },
+  {
+    "uuid": "4fb8eb16-8447-11f1-a18b-d3b047936406-j2",
+    "title": "Atelier mensuel avec Adil Laboudi",
+    "category": "activite",
+    "subcats": [
+      "Théâtre",
+      "Atelier / jeux",
+      "Stage, atelier"
+    ],
+    "date": "2027-02-21",
+    "endDate": "2027-02-21",
+    "dateText": "",
+    "schedule": "de 13h à 19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/350192d0581778fd79af.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=4fb8eb16-8447-11f1-a18b-d3b047936406",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-adil-laboudi/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Stage-ateliers-cours/Autres-loisirs/Lorraine/Meurthe-et-moselle/Nancy/2027/02/20/Atelier-mensuel"
+    ],
+    "serieUuid": "4fb8eb16-8447-11f1-a18b-d3b047936406",
+    "addedAt": "2026-07-21",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/4fb8eb16-8447-11f1-a18b-d3b047936406/0/ORIGINE_M_6a5e309c1d6e9.jpeg"
   },
   {
     "uuid": "fb-1647883400151633",
@@ -18517,7 +13863,7 @@ const EVENTS = [
     "url": "https://nancy.curieux.net/agenda/evenement/stage-python-des-vacances-d-hiver-12-17-ans-nancy",
     "source": "curieux-net",
     "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=16f6a556-efbe-11f1-a2df-d11ce56ae66c"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=951e3904-efbd-11f1-9690-f7fe5574fd69"
     ],
     "addedAt": "2026-12-10",
     "imageSource": "https://www.curieux.net/img/e/2026/12/6b17bebb58e3d-stage-python-des-vacances-d-hiver-12-17-ans-nancy.png"
@@ -18543,7 +13889,7 @@ const EVENTS = [
     "url": "https://nancy.curieux.net/agenda/evenement/stage-d-hiver-codage-et-robotique-8-14-ans-nancy",
     "source": "curieux-net",
     "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=f087bf90-efbd-11f1-9005-69a6c907fdc5",
+      "https://www.nancy.fr/agenda/details-agenda?uuid=bc44a7de-efbd-11f1-8e88-059806bc7427",
       "https://www.destination-nancy.com/fete-manifestation/stage-dhiver-codage-et-robotique-pour-les-8-14-ans/"
     ],
     "addedAt": "2026-12-10",
@@ -18551,6 +13897,44 @@ const EVENTS = [
     "tags": [
       "famille"
     ]
+  },
+  {
+    "uuid": "dn-29162",
+    "title": "Ateliers, stages de loisirs - Stage Python des vacances d'hiver pour les 12-17 ans",
+    "category": "activite",
+    "subcats": [],
+    "date": "2027-02-22",
+    "endDate": "2027-02-22",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/30ed1b53f21a9cee1587.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-stage-python-des-vacances-dhiver-pour-les-12-17-ans/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021031/44db32a42e39949d-800x520.webp"
+  },
+  {
+    "uuid": "dn-29277",
+    "title": "Stage collectif - Restaurez votre fauteuil Voltaire",
+    "category": "activite",
+    "subcats": [],
+    "date": "2027-02-22",
+    "endDate": "2027-02-26",
+    "dateText": "Du 22 au 26 février 2027",
+    "schedule": "",
+    "place": "",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/7ae5525a1184e58245d2.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/stage-collectif-restaurez-votre-fauteuil-voltaire-2/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021062/699efb263be8da5d-800x520.webp"
   },
   {
     "uuid": "cx-stage-theatre-et-ou-cinema",
@@ -18673,44 +14057,17 @@ const EVENTS = [
     "city": "Jarville-la-Malgrange",
     "free": true,
     "reservation": false,
-    "image": "images/c/93a30b64cd55b56aecaf.jpg",
+    "image": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0c17127c-5589-11f0-88cf-bb9f729e81dc/0/1-1_M_686245af0da0f.jpeg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0c17127c-5589-11f0-88cf-bb9f729e81dc",
     "altUrls": [
       "https://www.destination-nancy.com/fete-manifestation/festival-scientifique-vrrroum/"
     ],
     "serieUuid": "0c17127c-5589-11f0-88cf-bb9f729e81dc",
     "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0c17127c-5589-11f0-88cf-bb9f729e81dc/0/1-1_M_686245af0da0f.jpeg",
     "tags": [
       "incontournable"
-    ]
-  },
-  {
-    "uuid": "0c17127c-5589-11f0-88cf-bb9f729e81dc-j2",
-    "title": "VRRROUM !",
-    "category": "festival",
-    "subcats": [
-      "Evénement"
     ],
-    "date": "2027-02-25",
-    "endDate": "2027-02-25",
-    "dateText": "",
-    "schedule": "9h > 18h",
-    "place": "Le Féru des sciences",
-    "city": "Jarville-la-Malgrange",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/93a30b64cd55b56aecaf.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0c17127c-5589-11f0-88cf-bb9f729e81dc",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/festival-scientifique-vrrroum/"
-    ],
-    "serieUuid": "0c17127c-5589-11f0-88cf-bb9f729e81dc",
-    "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0c17127c-5589-11f0-88cf-bb9f729e81dc/0/1-1_M_686245af0da0f.jpeg",
-    "tags": [
-      "incontournable"
-    ]
+    "fallbackImage": "affiches-auto/0c17127c-5589-11f0-88cf-bb9f729e81dc-2027-02-24-i811j.svg"
   },
   {
     "uuid": "al-6226042",
@@ -18787,6 +14144,33 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "0c17127c-5589-11f0-88cf-bb9f729e81dc-j2",
+    "title": "VRRROUM !",
+    "category": "festival",
+    "subcats": [
+      "Evénement"
+    ],
+    "date": "2027-02-25",
+    "endDate": "2027-02-25",
+    "dateText": "",
+    "schedule": "9h > 18h",
+    "place": "Le Féru des sciences",
+    "city": "Jarville-la-Malgrange",
+    "free": true,
+    "reservation": false,
+    "image": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0c17127c-5589-11f0-88cf-bb9f729e81dc/0/1-1_M_686245af0da0f.jpeg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0c17127c-5589-11f0-88cf-bb9f729e81dc",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/festival-scientifique-vrrroum/"
+    ],
+    "serieUuid": "0c17127c-5589-11f0-88cf-bb9f729e81dc",
+    "addedAt": "2026-11-24",
+    "tags": [
+      "incontournable"
+    ],
+    "fallbackImage": "affiches-auto/0c17127c-5589-11f0-88cf-bb9f729e81dc-j2-2027-02-25-1crh71f.svg"
+  },
+  {
     "uuid": "26a5d6ae-8446-11f1-b5af-53420d0010ce",
     "title": "Croisement(s) – Houda avec Adil Laboudi",
     "category": "conference",
@@ -18813,153 +14197,6 @@ const EVENTS = [
     ],
     "addedAt": "2026-07-21",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/26a5d6ae-8446-11f1-b5af-53420d0010ce/0/ORIGINE_M_6a5e2ea9afa1e.jpeg"
-  },
-  {
-    "uuid": "951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "title": "Stage Python des vacances d'hiver, 12-17 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-02-25",
-    "endDate": "2027-02-25",
-    "dateText": "",
-    "schedule": "de 16h à 18h30",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/87b1ac351b99f6f0d13a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "serieUuid": "951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/951e3904-efbd-11f1-9690-f7fe5574fd69/0/ORIGINE_M_6b127b2f8354b.jpeg"
-  },
-  {
-    "uuid": "951e3904-efbd-11f1-9690-f7fe5574fd69-j2",
-    "title": "Stage Python des vacances d'hiver, 12-17 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-02-26",
-    "endDate": "2027-02-26",
-    "dateText": "",
-    "schedule": "de 16h à 18h30",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/87b1ac351b99f6f0d13a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "serieUuid": "951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/951e3904-efbd-11f1-9690-f7fe5574fd69/0/ORIGINE_M_6b127b2f8354b.jpeg"
-  },
-  {
-    "uuid": "951e3904-efbd-11f1-9690-f7fe5574fd69-j3",
-    "title": "Stage Python des vacances d'hiver, 12-17 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-02-27",
-    "endDate": "2027-02-27",
-    "dateText": "",
-    "schedule": "de 16h à 18h30",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/87b1ac351b99f6f0d13a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "serieUuid": "951e3904-efbd-11f1-9690-f7fe5574fd69",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/951e3904-efbd-11f1-9690-f7fe5574fd69/0/ORIGINE_M_6b127b2f8354b.jpeg"
-  },
-  {
-    "uuid": "bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-02-25",
-    "endDate": "2027-02-25",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/8b3a258598069a1a0509.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "serieUuid": "bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/bc44a7de-efbd-11f1-8e88-059806bc7427/0/ORIGINE_M_6b127b71363a9.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "bc44a7de-efbd-11f1-8e88-059806bc7427-j2",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-02-26",
-    "endDate": "2027-02-26",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/8b3a258598069a1a0509.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "serieUuid": "bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/bc44a7de-efbd-11f1-8e88-059806bc7427/0/ORIGINE_M_6b127b71363a9.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "bc44a7de-efbd-11f1-8e88-059806bc7427-j3",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-02-27",
-    "endDate": "2027-02-27",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/8b3a258598069a1a0509.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "serieUuid": "bc44a7de-efbd-11f1-8e88-059806bc7427",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/bc44a7de-efbd-11f1-8e88-059806bc7427/0/ORIGINE_M_6b127b71363a9.jpeg",
-    "tags": [
-      "famille"
-    ]
   },
   {
     "uuid": "fb-1419359326762408",
@@ -19028,6 +14265,55 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
+    "uuid": "951e3904-efbd-11f1-9690-f7fe5574fd69-j2",
+    "title": "Stage Python des vacances d'hiver, 12-17 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "dateText": "",
+    "schedule": "de 16h à 18h30",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/87b1ac351b99f6f0d13a.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=951e3904-efbd-11f1-9690-f7fe5574fd69",
+    "serieUuid": "951e3904-efbd-11f1-9690-f7fe5574fd69",
+    "addedAt": "2026-12-05",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/951e3904-efbd-11f1-9690-f7fe5574fd69/0/ORIGINE_M_6b127b2f8354b.jpeg"
+  },
+  {
+    "uuid": "bc44a7de-efbd-11f1-8e88-059806bc7427-j2",
+    "title": "Stage d'hiver codage et robotique, 8-14 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "dateText": "",
+    "schedule": "de 09h30 à 16h",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/8b3a258598069a1a0509.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=bc44a7de-efbd-11f1-8e88-059806bc7427",
+    "serieUuid": "bc44a7de-efbd-11f1-8e88-059806bc7427",
+    "addedAt": "2026-12-05",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/bc44a7de-efbd-11f1-8e88-059806bc7427/0/ORIGINE_M_6b127b71363a9.jpeg"
+  },
+  {
     "uuid": "9e41bce8-e8b7-11f1-b956-e1e5e57af3ab",
     "title": "Cultiver des agrumes",
     "category": "activite",
@@ -19051,7 +14337,7 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9e41bce8-e8b7-11f1-b956-e1e5e57af3ab/0/1-1_M_6b06b2ee5314e.jpeg"
   },
   {
-    "uuid": "e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+    "uuid": "po-e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
     "title": "Ça joue à Nancy - MOYETTE",
     "category": "spectacle",
     "subcats": [
@@ -19067,16 +14353,121 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/a37a0182353720657b7c.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+    "source": "poirel",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-ca-joue-a-nancy-moyette/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
       "https://www.facebook.com/events/1217326830881916/",
       "https://www.facebook.com/events/1090418287130455/"
     ],
-    "serieUuid": "e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+    "addedAt": "2026-12-19",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3/0/1-1_M_6ad875ad114ed.jpeg"
+  },
+  {
+    "uuid": "po-e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3-j2",
+    "title": "Ça joue à Nancy - MOYETTE",
+    "category": "spectacle",
+    "subcats": [
+      "Danse",
+      "Théâtre"
+    ],
+    "date": "2027-02-27",
+    "endDate": "2027-02-27",
+    "dateText": "",
+    "schedule": "18h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/a37a0182353720657b7c.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-ca-joue-a-nancy-moyette/",
+      "https://www.facebook.com/events/1217326830881916/",
+      "https://www.facebook.com/events/1090418287130455/"
+    ],
+    "serieUuid": "po-e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3/0/1-1_M_6ad875ad114ed.jpeg"
+  },
+  {
+    "uuid": "fb-1017885870640452",
+    "title": "Busta Flex + Scred Connexion • L'Autre Canal Nancy",
+    "category": "autre",
+    "subcats": [
+      "Concert",
+      "Rap"
+    ],
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "dateText": "26 févr.",
+    "schedule": "",
+    "place": "2027 à 20:30 45",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/fb/1017885870640452.jpg",
+    "url": "https://www.facebook.com/events/1017885870640452/",
+    "source": "facebook",
+    "rsvp": "",
+    "online": false,
+    "altUrls": [
+      "https://lautrecanalnancy.fr/agenda/busta-flex-scred-connexion"
+    ],
+    "addedAt": "2026-12-10"
+  },
+  {
+    "uuid": "951e3904-efbd-11f1-9690-f7fe5574fd69-j3",
+    "title": "Stage Python des vacances d'hiver, 12-17 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-02-27",
+    "endDate": "2027-02-27",
+    "dateText": "",
+    "schedule": "de 16h à 18h30",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/87b1ac351b99f6f0d13a.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=951e3904-efbd-11f1-9690-f7fe5574fd69",
+    "serieUuid": "951e3904-efbd-11f1-9690-f7fe5574fd69",
+    "addedAt": "2026-12-05",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/951e3904-efbd-11f1-9690-f7fe5574fd69/0/ORIGINE_M_6b127b2f8354b.jpeg"
+  },
+  {
+    "uuid": "bc44a7de-efbd-11f1-8e88-059806bc7427-j3",
+    "title": "Stage d'hiver codage et robotique, 8-14 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-02-27",
+    "endDate": "2027-02-27",
+    "dateText": "",
+    "schedule": "de 09h30 à 16h",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/8b3a258598069a1a0509.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=bc44a7de-efbd-11f1-8e88-059806bc7427",
+    "serieUuid": "bc44a7de-efbd-11f1-8e88-059806bc7427",
+    "addedAt": "2026-12-05",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/bc44a7de-efbd-11f1-8e88-059806bc7427/0/ORIGINE_M_6b127b71363a9.jpeg"
   },
   {
     "uuid": "e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3-j2",
@@ -19105,32 +14496,6 @@ const EVENTS = [
     "serieUuid": "e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3",
     "addedAt": "2026-10-25",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/e3d629fc-cd27-11f1-8a67-cb7b5e59c4d3/0/1-1_M_6ad875ad114ed.jpeg"
-  },
-  {
-    "uuid": "fb-1017885870640452",
-    "title": "Busta Flex + Scred Connexion • L'Autre Canal Nancy",
-    "category": "autre",
-    "subcats": [
-      "Concert",
-      "Rap"
-    ],
-    "date": "2027-02-26",
-    "endDate": "2027-02-26",
-    "dateText": "26 févr.",
-    "schedule": "",
-    "place": "2027 à 20:30 45",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/fb/1017885870640452.jpg",
-    "url": "https://www.facebook.com/events/1017885870640452/",
-    "source": "facebook",
-    "rsvp": "",
-    "online": false,
-    "altUrls": [
-      "https://lautrecanalnancy.fr/agenda/busta-flex-scred-connexion"
-    ],
-    "addedAt": "2026-12-10"
   },
   {
     "uuid": "fb-1688350739461644",
@@ -19228,6 +14593,32 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/29f382b0-efbd-11f1-a5a0-d7c7f201d28a/0/ORIGINE_M_6b127a7bb5e8c.jpeg"
   },
   {
+    "uuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
+    "title": "Stage d'hiver codage et robotique, 8-14 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-03-01",
+    "endDate": "2027-03-01",
+    "dateText": "",
+    "schedule": "de 09h30 à 16h",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/84e9779767ab82f6f8e4.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5e62330c-efbd-11f1-a30b-815ef19d72e0",
+    "serieUuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
+    "addedAt": "2026-12-05",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e62330c-efbd-11f1-a30b-815ef19d72e0/0/ORIGINE_M_6b127ad3ae3f6.jpeg"
+  },
+  {
     "uuid": "29f382b0-efbd-11f1-a5a0-d7c7f201d28a-j2",
     "title": "Stage Python des vacances d'hiver, 12-17 ans",
     "category": "jeune-public",
@@ -19249,6 +14640,32 @@ const EVENTS = [
     "serieUuid": "29f382b0-efbd-11f1-a5a0-d7c7f201d28a",
     "addedAt": "2026-12-05",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/29f382b0-efbd-11f1-a5a0-d7c7f201d28a/0/ORIGINE_M_6b127a7bb5e8c.jpeg"
+  },
+  {
+    "uuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0-j2",
+    "title": "Stage d'hiver codage et robotique, 8-14 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-03-02",
+    "endDate": "2027-03-02",
+    "dateText": "",
+    "schedule": "de 09h30 à 16h",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/84e9779767ab82f6f8e4.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5e62330c-efbd-11f1-a30b-815ef19d72e0",
+    "serieUuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
+    "addedAt": "2026-12-05",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e62330c-efbd-11f1-a30b-815ef19d72e0/0/ORIGINE_M_6b127ad3ae3f6.jpeg"
   },
   {
     "uuid": "29f382b0-efbd-11f1-a5a0-d7c7f201d28a-j3",
@@ -19274,58 +14691,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/29f382b0-efbd-11f1-a5a0-d7c7f201d28a/0/ORIGINE_M_6b127a7bb5e8c.jpeg"
   },
   {
-    "uuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-03-01",
-    "endDate": "2027-03-01",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/84e9779767ab82f6f8e4.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5e62330c-efbd-11f1-a30b-815ef19d72e0",
-    "serieUuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e62330c-efbd-11f1-a30b-815ef19d72e0/0/ORIGINE_M_6b127ad3ae3f6.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
-    "uuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0-j2",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-03-02",
-    "endDate": "2027-03-02",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/84e9779767ab82f6f8e4.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5e62330c-efbd-11f1-a30b-815ef19d72e0",
-    "serieUuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e62330c-efbd-11f1-a30b-815ef19d72e0/0/ORIGINE_M_6b127ad3ae3f6.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
     "uuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0-j3",
     "title": "Stage d'hiver codage et robotique, 8-14 ans",
     "category": "jeune-public",
@@ -19346,10 +14711,10 @@ const EVENTS = [
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=5e62330c-efbd-11f1-a30b-815ef19d72e0",
     "serieUuid": "5e62330c-efbd-11f1-a30b-815ef19d72e0",
     "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e62330c-efbd-11f1-a30b-815ef19d72e0/0/ORIGINE_M_6b127ad3ae3f6.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5e62330c-efbd-11f1-a30b-815ef19d72e0/0/ORIGINE_M_6b127ad3ae3f6.jpeg"
   },
   {
     "uuid": "8948307c-8446-11f1-9072-29b0fe042182",
@@ -19371,14 +14736,13 @@ const EVENTS = [
     "image": "images/c/010024a9bebe19ffaee1.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=8948307c-8446-11f1-9072-29b0fe042182",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-journee-en-famille/",
       "https://nancy.curieux.net/agenda/evenement/journees-en-famille-1"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/8948307c-8446-11f1-9072-29b0fe042182/0/ORIGINE_M_6a5e2f4f2d127.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/8948307c-8446-11f1-9072-29b0fe042182/0/ORIGINE_M_6a5e2f4f2d127.jpeg"
   },
   {
     "uuid": "dn-25082",
@@ -19426,6 +14790,32 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9a197d02-efbc-11f1-8ed8-13dfbb80914c/0/ORIGINE_M_6b12798a8ddb6.jpeg"
   },
   {
+    "uuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
+    "title": "Stage d'hiver codage et robotique, 8-14 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-03-04",
+    "endDate": "2027-03-04",
+    "dateText": "",
+    "schedule": "de 09h30 à 16h",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/87a944e3b66f5a130adb.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f3bdfc66-efbc-11f1-abff-6973752c361b",
+    "serieUuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
+    "addedAt": "2026-12-05",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3bdfc66-efbc-11f1-abff-6973752c361b/0/ORIGINE_M_6b127a20c3579.jpeg"
+  },
+  {
     "uuid": "9a197d02-efbc-11f1-8ed8-13dfbb80914c-j2",
     "title": "Stage Python des vacances d'hiver, 12-17 ans",
     "category": "jeune-public",
@@ -19449,55 +14839,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9a197d02-efbc-11f1-8ed8-13dfbb80914c/0/ORIGINE_M_6b12798a8ddb6.jpeg"
   },
   {
-    "uuid": "9a197d02-efbc-11f1-8ed8-13dfbb80914c-j3",
-    "title": "Stage Python des vacances d'hiver, 12-17 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-03-06",
-    "endDate": "2027-03-06",
-    "dateText": "",
-    "schedule": "de 16h à 18h30",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7690b68340043c29de70.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9a197d02-efbc-11f1-8ed8-13dfbb80914c",
-    "serieUuid": "9a197d02-efbc-11f1-8ed8-13dfbb80914c",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9a197d02-efbc-11f1-8ed8-13dfbb80914c/0/ORIGINE_M_6b12798a8ddb6.jpeg"
-  },
-  {
-    "uuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
-    ],
-    "date": "2027-03-04",
-    "endDate": "2027-03-04",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/87a944e3b66f5a130adb.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f3bdfc66-efbc-11f1-abff-6973752c361b",
-    "serieUuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3bdfc66-efbc-11f1-abff-6973752c361b/0/ORIGINE_M_6b127a20c3579.jpeg",
-    "tags": [
-      "famille"
-    ]
-  },
-  {
     "uuid": "f3bdfc66-efbc-11f1-abff-6973752c361b-j2",
     "title": "Stage d'hiver codage et robotique, 8-14 ans",
     "category": "jeune-public",
@@ -19518,36 +14859,10 @@ const EVENTS = [
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f3bdfc66-efbc-11f1-abff-6973752c361b",
     "serieUuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
     "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3bdfc66-efbc-11f1-abff-6973752c361b/0/ORIGINE_M_6b127a20c3579.jpeg",
     "tags": [
       "famille"
-    ]
-  },
-  {
-    "uuid": "f3bdfc66-efbc-11f1-abff-6973752c361b-j3",
-    "title": "Stage d'hiver codage et robotique, 8-14 ans",
-    "category": "jeune-public",
-    "subcats": [
-      "Atelier / jeux",
-      "Numérique",
-      "Jeune public"
     ],
-    "date": "2027-03-06",
-    "endDate": "2027-03-06",
-    "dateText": "",
-    "schedule": "de 09h30 à 16h",
-    "place": "",
-    "city": "",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/87a944e3b66f5a130adb.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f3bdfc66-efbc-11f1-abff-6973752c361b",
-    "serieUuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
-    "addedAt": "2026-12-05",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3bdfc66-efbc-11f1-abff-6973752c361b/0/ORIGINE_M_6b127a20c3579.jpeg",
-    "tags": [
-      "famille"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3bdfc66-efbc-11f1-abff-6973752c361b/0/ORIGINE_M_6b127a20c3579.jpeg"
   },
   {
     "uuid": "f3dbccd2-f512-11f0-84e3-5fa7c19294ee",
@@ -19575,10 +14890,10 @@ const EVENTS = [
       "https://www.facebook.com/events/1774557333200785/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3dbccd2-f512-11f0-84e3-5fa7c19294ee/0/ORIGINE_M_696deebbd91f7.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3dbccd2-f512-11f0-84e3-5fa7c19294ee/0/ORIGINE_M_696deebbd91f7.jpeg"
   },
   {
     "uuid": "cx-sortie-de-residence-on-va-pas-en-faire-un-drame",
@@ -19628,26 +14943,53 @@ const EVENTS = [
     "addedAt": "2026-12-10"
   },
   {
-    "uuid": "lcn-bamby",
-    "title": "Bamby",
-    "category": "musiques-actuelles",
+    "uuid": "9a197d02-efbc-11f1-8ed8-13dfbb80914c-j3",
+    "title": "Stage Python des vacances d'hiver, 12-17 ans",
+    "category": "jeune-public",
     "subcats": [
-      "Concert",
-      "Dancehall"
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
     ],
-    "date": "2027-03-05",
-    "endDate": "2027-03-05",
+    "date": "2027-03-06",
+    "endDate": "2027-03-06",
     "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
+    "schedule": "de 16h à 18h30",
+    "place": "",
+    "city": "",
     "free": false,
     "reservation": true,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/import/760-field_illustration_id-1780409043.png%3Fitok%3Davp8uJO-?itok=1-IDuH9m",
-    "url": "https://lautrecanalnancy.fr/agenda/bamby",
-    "source": "autre-canal",
-    "addedAt": "2026-10-31",
-    "fallbackImage": "affiches-auto/lcn-bamby-2027-03-05-bltv6.svg"
+    "image": "images/c/7690b68340043c29de70.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9a197d02-efbc-11f1-8ed8-13dfbb80914c",
+    "serieUuid": "9a197d02-efbc-11f1-8ed8-13dfbb80914c",
+    "addedAt": "2026-12-05",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9a197d02-efbc-11f1-8ed8-13dfbb80914c/0/ORIGINE_M_6b12798a8ddb6.jpeg"
+  },
+  {
+    "uuid": "f3bdfc66-efbc-11f1-abff-6973752c361b-j3",
+    "title": "Stage d'hiver codage et robotique, 8-14 ans",
+    "category": "jeune-public",
+    "subcats": [
+      "Atelier / jeux",
+      "Numérique",
+      "Jeune public"
+    ],
+    "date": "2027-03-06",
+    "endDate": "2027-03-06",
+    "dateText": "",
+    "schedule": "de 09h30 à 16h",
+    "place": "",
+    "city": "",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/87a944e3b66f5a130adb.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f3bdfc66-efbc-11f1-abff-6973752c361b",
+    "serieUuid": "f3bdfc66-efbc-11f1-abff-6973752c361b",
+    "addedAt": "2026-12-05",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f3bdfc66-efbc-11f1-abff-6973752c361b/0/ORIGINE_M_6b127a20c3579.jpeg"
   },
   {
     "uuid": "addd27b6-e236-11ef-b56d-51cfdc35b3b1",
@@ -19670,10 +15012,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/festival-soiree-wild/"
     ],
     "addedAt": "2026-11-18",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/addd27b6-e236-11ef-b56d-51cfdc35b3b1/0/1-1_M_6afc243e76efd.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/addd27b6-e236-11ef-b56d-51cfdc35b3b1/0/1-1_M_6afc243e76efd.jpeg"
   },
   {
     "uuid": "dn-24600",
@@ -19709,11 +15051,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-19936-2027-03-06-76rfar.svg",
     "url": "https://www.vandoeuvre.fr/evenement/ateliers-philo-2/",
     "source": "vandoeuvre",
     "addedAt": "2026-12-10",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "vdv-29911",
@@ -19728,11 +15070,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/focus-jeux-video-3/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "fun"
     ]
@@ -19763,32 +15105,6 @@ const EVENTS = [
       "https://lautrecanalnancy.fr/agenda/surprise-premiere-pluie"
     ],
     "addedAt": "2026-12-10"
-  },
-  {
-    "uuid": "602ab35a-e714-11f1-b718-292df9d67cc9",
-    "title": "Les petites histoires de science",
-    "category": "activite",
-    "subcats": [
-      "Visite guidée"
-    ],
-    "date": "2027-03-07",
-    "endDate": "2027-03-07",
-    "dateText": "Dimanche 07 mars 2027",
-    "schedule": "15h",
-    "place": "Le Féru des sciences",
-    "city": "Jarville-la-Malgrange",
-    "free": true,
-    "reservation": false,
-    "image": "images/c/48c5525461171aa71db1.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=602ab35a-e714-11f1-b718-292df9d67cc9",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/visite-guidee-les-petites-histoires-de-science-lindustrie-siderurgique-et-le-cinema/"
-    ],
-    "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/602ab35a-e714-11f1-b718-292df9d67cc9/0/1-1_M_6b03f912afc14.jpeg",
-    "tags": [
-      "famille"
-    ]
   },
   {
     "uuid": "al-6534656",
@@ -19856,7 +15172,7 @@ const EVENTS = [
     "imageSource": "https://www.curieux.net/img/e/2026/12/6b1028092e9f8-cabaret-voyageur-ci-joue-sponge.jpg"
   },
   {
-    "uuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+    "uuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
     "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
     "category": "spectacle",
     "subcats": [
@@ -19866,22 +15182,132 @@ const EVENTS = [
     "date": "2027-03-09",
     "endDate": "2027-03-09",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/052e26f48dfe1cd60617.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+    "image": "images/c/5b9debc6db7c98df13f7.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
       "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
-      "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
       "https://www.facebook.com/events/879689331687850/"
     ],
-    "serieUuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1/0/ORIGINE_M_6a4fad46437a9.jpeg"
+    "serieUuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5cafa35fd-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires.jpg"
+  },
+  {
+    "uuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires-j2",
+    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-10",
+    "endDate": "2027-03-10",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/5b9debc6db7c98df13f7.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
+      "https://www.facebook.com/events/879689331687850/"
+    ],
+    "serieUuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5cafa35fd-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires.jpg"
+  },
+  {
+    "uuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires-j3",
+    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-11",
+    "endDate": "2027-03-11",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/5b9debc6db7c98df13f7.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
+      "https://www.facebook.com/events/879689331687850/"
+    ],
+    "serieUuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5cafa35fd-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires.jpg"
+  },
+  {
+    "uuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires-j4",
+    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-12",
+    "endDate": "2027-03-12",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/5b9debc6db7c98df13f7.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
+      "https://www.facebook.com/events/879689331687850/"
+    ],
+    "serieUuid": "cx-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5cafa35fd-si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires.jpg"
+  },
+  {
+    "uuid": "cx-sexetera",
+    "title": "Sexetera",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-03-09",
+    "endDate": "2027-03-09",
+    "dateText": "Le mardi 9 mars 2027",
+    "schedule": "",
+    "place": "Théâtre La Voyageuse",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/bb2ec1f9cbbb591f7d50.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/sexetera",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-sexetera/"
+    ],
+    "addedAt": "2026-12-09",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b10286f4128b-sexetera.jpg"
   },
   {
     "uuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1-j2",
@@ -19912,84 +15338,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1/0/ORIGINE_M_6a4fad46437a9.jpeg"
   },
   {
-    "uuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1-j3",
-    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
-    "category": "spectacle",
-    "subcats": [
-      "Théâtre",
-      "Théâtre contemporain"
-    ],
-    "date": "2027-03-11",
-    "endDate": "2027-03-11",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/052e26f48dfe1cd60617.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
-      "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
-      "https://www.facebook.com/events/879689331687850/"
-    ],
-    "serieUuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1/0/ORIGINE_M_6a4fad46437a9.jpeg"
-  },
-  {
-    "uuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1-j4",
-    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
-    "category": "spectacle",
-    "subcats": [
-      "Théâtre",
-      "Théâtre contemporain"
-    ],
-    "date": "2027-03-12",
-    "endDate": "2027-03-12",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/052e26f48dfe1cd60617.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
-      "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
-      "https://www.facebook.com/events/879689331687850/"
-    ],
-    "serieUuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1/0/ORIGINE_M_6a4fad46437a9.jpeg"
-  },
-  {
-    "uuid": "cx-sexetera",
-    "title": "Sexetera",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2027-03-09",
-    "endDate": "2027-03-09",
-    "dateText": "Le mardi 9 mars 2027",
-    "schedule": "",
-    "place": "Théâtre La Voyageuse",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/bb2ec1f9cbbb591f7d50.jpg",
-    "url": "https://nancy.curieux.net/agenda/evenement/sexetera",
-    "source": "curieux-net",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-sexetera/"
-    ],
-    "addedAt": "2026-12-09",
-    "imageSource": "https://www.curieux.net/img/e/2026/12/6b10286f4128b-sexetera.jpg"
-  },
-  {
     "uuid": "d88af90c-6340-11f1-98b4-77db7156b741",
     "title": "Dany Boon - Humour",
     "category": "spectacle",
@@ -20015,10 +15363,10 @@ const EVENTS = [
       "https://www.facebook.com/events/686753214494675/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d88af90c-6340-11f1-98b4-77db7156b741/0/ORIGINE_M_6a26c85ec6dd0.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d88af90c-6340-11f1-98b4-77db7156b741/0/ORIGINE_M_6a26c85ec6dd0.jpeg"
   },
   {
     "uuid": "5d53ec66-bc06-11f1-acd6-278d20b8cf0f",
@@ -20069,10 +15417,10 @@ const EVENTS = [
     "image": "images/c/d1c933b6e6213da94356.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=a6eecc62-aab6-11f1-a708-8dd52b05b445",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a6eecc62-aab6-11f1-a708-8dd52b05b445/0/ORIGINE_M_6a9eac48bbea1.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/a6eecc62-aab6-11f1-a708-8dd52b05b445/0/ORIGINE_M_6a9eac48bbea1.jpeg"
   },
   {
     "uuid": "fb-1558376502426345",
@@ -20119,6 +15467,34 @@ const EVENTS = [
     "source": "autre-canal",
     "addedAt": "2026-10-31",
     "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/dsc09076.jpg?itok=r59MeBpX"
+  },
+  {
+    "uuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1-j3",
+    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-11",
+    "endDate": "2027-03-11",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/052e26f48dfe1cd60617.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
+      "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
+      "https://www.facebook.com/events/879689331687850/"
+    ],
+    "serieUuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1/0/ORIGINE_M_6a4fad46437a9.jpeg"
   },
   {
     "uuid": "572b37f6-ca15-11f0-9bf7-1b4eef81f9d5",
@@ -20188,7 +15564,7 @@ const EVENTS = [
     "image": "images/c/74f43c4e72eff79666cb.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cf3da2b8-f3e2-11f1-b96d-596dec9cdc0a",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-noe-preszow-concert/",
+      "https://www.destination-nancy.com/fete-manifestation/concert-noe-preszow-coeur-bavard/",
       "https://lautrecanalnancy.fr/agenda/noe-preszow-coeur-bavard"
     ],
     "addedAt": "2026-12-10",
@@ -20239,6 +15615,34 @@ const EVENTS = [
     "fetchedAt": "2026-11-26",
     "addedAt": "2026-11-26",
     "imageSource": "https://www.alentoor.fr/assets/img/event/default/concert-medium.jpg"
+  },
+  {
+    "uuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1-j4",
+    "title": "Si ça ne tenait qu’à moi je raconterais d’autres histoires",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-12",
+    "endDate": "2027-03-12",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/052e26f48dfe1cd60617.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-si-ca-ne-tenait-qua-moi-je-raconterais-dautres-histoires/",
+      "https://nancy.curieux.net/agenda/evenement/si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres-histoires",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/09/Si-ca-ne-tenait-qu-a-moi-je-raconterais-d-autres",
+      "https://www.facebook.com/events/879689331687850/"
+    ],
+    "serieUuid": "cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cc873c56-7ba0-11f1-8eab-4b2ee8f2a5c1/0/ORIGINE_M_6a4fad46437a9.jpeg"
   },
   {
     "uuid": "1055efc0-e8b8-11f1-b6bc-23ffa2564a41",
@@ -20356,31 +15760,6 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/82dea7d8-8447-11f1-b7fb-0dec5e720826/0/ORIGINE_M_6a5e30f1e395f.jpeg"
   },
   {
-    "uuid": "82dea7d8-8447-11f1-b7fb-0dec5e720826-j2",
-    "title": "Atelier mensuel avec Aurore Déon",
-    "category": "activite",
-    "subcats": [
-      "Théâtre",
-      "Atelier / jeux"
-    ],
-    "date": "2027-03-14",
-    "endDate": "2027-03-14",
-    "dateText": "",
-    "schedule": "de 13h à 19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/b692d8a8cb4044fe51c5.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=82dea7d8-8447-11f1-b7fb-0dec5e720826",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-aurore-deon/"
-    ],
-    "serieUuid": "82dea7d8-8447-11f1-b7fb-0dec5e720826",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/82dea7d8-8447-11f1-b7fb-0dec5e720826/0/ORIGINE_M_6a5e30f1e395f.jpeg"
-  },
-  {
     "uuid": "cx-dans-les-oreilles-de-tout-le-monde-1",
     "title": "Dans les oreilles de tout le monde",
     "category": "spectacle",
@@ -20412,11 +15791,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/10km-du-grand-nancy/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-17",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg"
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg"
   },
   {
     "uuid": "al-6524305",
@@ -20507,6 +15886,31 @@ const EVENTS = [
     "autoPoster": true
   },
   {
+    "uuid": "82dea7d8-8447-11f1-b7fb-0dec5e720826-j2",
+    "title": "Atelier mensuel avec Aurore Déon",
+    "category": "activite",
+    "subcats": [
+      "Théâtre",
+      "Atelier / jeux"
+    ],
+    "date": "2027-03-14",
+    "endDate": "2027-03-14",
+    "dateText": "",
+    "schedule": "de 13h à 19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/b692d8a8cb4044fe51c5.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=82dea7d8-8447-11f1-b7fb-0dec5e720826",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-atelier-mensuel-avec-aurore-deon/"
+    ],
+    "serieUuid": "82dea7d8-8447-11f1-b7fb-0dec5e720826",
+    "addedAt": "2026-07-21",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/82dea7d8-8447-11f1-b7fb-0dec5e720826/0/ORIGINE_M_6a5e30f1e395f.jpeg"
+  },
+  {
     "uuid": "5fc4d108-843f-11f1-afc2-d9eb468fd070",
     "title": "Brodeck",
     "category": "musique-classique",
@@ -20527,10 +15931,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/concert-brodeck-de-janssens/"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5fc4d108-843f-11f1-afc2-d9eb468fd070/0/ORIGINE_M_6a5e234b0ff3d.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5fc4d108-843f-11f1-afc2-d9eb468fd070/0/ORIGINE_M_6a5e234b0ff3d.jpeg"
   },
   {
     "uuid": "43d3cbaa-4ddc-11f1-a258-a5bba5061957",
@@ -20774,10 +16178,29 @@ const EVENTS = [
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Rock/Lorraine/Meurthe-et-moselle/Nancy/2027/03/20/The-u2-experience"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9c404412-f512-11f0-9e33-7909dc546817/0/ORIGINE_M_696dee28de3cc.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9c404412-f512-11f0-9e33-7909dc546817/0/ORIGINE_M_696dee28de3cc.jpeg"
+  },
+  {
+    "uuid": "dn-29167",
+    "title": "Grande Raclette Party",
+    "category": "autre",
+    "subcats": [],
+    "date": "2027-03-20",
+    "endDate": "2027-03-20",
+    "dateText": "",
+    "schedule": "",
+    "place": "",
+    "city": "Vandœuvre-lès-Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/f10f4d8ecc53e82c613d.jpg",
+    "url": "https://www.destination-nancy.com/fete-manifestation/grande-raclette-party/",
+    "source": "destination-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737021037/d4e8efb5fc135184-800x520.webp"
   },
   {
     "uuid": "al-6417600",
@@ -20922,7 +16345,7 @@ const EVENTS = [
     "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/sacem_univ_0.jpg?itok=H63Dqtgv"
   },
   {
-    "uuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+    "uuid": "cx-l-odeur-des-tissus",
     "title": "L'odeur des tissus",
     "category": "spectacle",
     "subcats": [
@@ -20933,21 +16356,109 @@ const EVENTS = [
     "date": "2027-03-23",
     "endDate": "2027-03-23",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/9cc849e95432ce595133.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+    "image": "images/c/69f203c2a7dd2eb80667.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
       "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
-      "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
     ],
-    "serieUuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8/0/ORIGINE_M_6a4fb068a9c14.jpeg"
+    "serieUuid": "cx-l-odeur-des-tissus",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5d2d4b27e-l-odeur-des-tissus.jpg"
+  },
+  {
+    "uuid": "cx-l-odeur-des-tissus-j2",
+    "title": "L'odeur des tissus",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-24",
+    "endDate": "2027-03-24",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/69f203c2a7dd2eb80667.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
+    ],
+    "serieUuid": "cx-l-odeur-des-tissus",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5d2d4b27e-l-odeur-des-tissus.jpg"
+  },
+  {
+    "uuid": "cx-l-odeur-des-tissus-j3",
+    "title": "L'odeur des tissus",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-25",
+    "endDate": "2027-03-25",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/69f203c2a7dd2eb80667.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
+    ],
+    "serieUuid": "cx-l-odeur-des-tissus",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5d2d4b27e-l-odeur-des-tissus.jpg"
+  },
+  {
+    "uuid": "cx-l-odeur-des-tissus-j4",
+    "title": "L'odeur des tissus",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-26",
+    "endDate": "2027-03-26",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/69f203c2a7dd2eb80667.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
+    ],
+    "serieUuid": "cx-l-odeur-des-tissus",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f5d2d4b27e-l-odeur-des-tissus.jpg"
   },
   {
     "uuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8-j2",
@@ -20960,62 +16471,6 @@ const EVENTS = [
     ],
     "date": "2027-03-24",
     "endDate": "2027-03-24",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9cc849e95432ce595133.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
-      "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
-    ],
-    "serieUuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8/0/ORIGINE_M_6a4fb068a9c14.jpeg"
-  },
-  {
-    "uuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8-j3",
-    "title": "L'odeur des tissus",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle",
-      "Théâtre",
-      "Théâtre contemporain"
-    ],
-    "date": "2027-03-25",
-    "endDate": "2027-03-25",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/9cc849e95432ce595133.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
-      "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
-    ],
-    "serieUuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8/0/ORIGINE_M_6a4fb068a9c14.jpeg"
-  },
-  {
-    "uuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8-j4",
-    "title": "L'odeur des tissus",
-    "category": "spectacle",
-    "subcats": [
-      "Spectacle",
-      "Théâtre",
-      "Théâtre contemporain"
-    ],
-    "date": "2027-03-26",
-    "endDate": "2027-03-26",
     "dateText": "",
     "schedule": "20h",
     "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
@@ -21096,14 +16551,42 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/9794538f61ad01df78ac.jpg",
+    "image": "images/c/edf4ed56e85cf7cc05bc.jpg",
     "url": "https://www.vandoeuvre.fr/evenement/ateliers-cree-ton-jeu-video-avec-scratch-4/",
     "source": "vandoeuvre",
     "addedAt": "2026-11-28",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/11/atelier-lutins.jpg",
+    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2024/12/cafe-musical.jpg",
     "tags": [
       "famille"
     ]
+  },
+  {
+    "uuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8-j3",
+    "title": "L'odeur des tissus",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-25",
+    "endDate": "2027-03-25",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9cc849e95432ce595133.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
+      "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
+    ],
+    "serieUuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8/0/ORIGINE_M_6a4fb068a9c14.jpeg"
   },
   {
     "uuid": "6c5124de-b681-11f1-8512-b525f1f0d27d",
@@ -21128,41 +16611,13 @@ const EVENTS = [
     ],
     "serieUuid": "6c5124de-b681-11f1-8512-b525f1f0d27d",
     "addedAt": "2026-09-23",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6c5124de-b681-11f1-8512-b525f1f0d27d/0/ORIGINE_M_6ab274f10ca8d.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6c5124de-b681-11f1-8512-b525f1f0d27d/0/ORIGINE_M_6ab274f10ca8d.jpeg"
   },
   {
-    "uuid": "6c5124de-b681-11f1-8512-b525f1f0d27d-j2",
-    "title": "Compagnie invitée - Peeping Tom",
-    "category": "spectacle",
-    "subcats": [
-      "Danse",
-      "Spectacle"
-    ],
-    "date": "2027-03-26",
-    "endDate": "2027-03-26",
-    "dateText": "",
-    "schedule": "de 20h à 22h",
-    "place": "Opéra national de Nancy-Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/b68f1df053b8f1a9e5ce.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=6c5124de-b681-11f1-8512-b525f1f0d27d",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-compagnie-invitee-peeping-tom/"
-    ],
-    "serieUuid": "6c5124de-b681-11f1-8512-b525f1f0d27d",
-    "addedAt": "2026-09-23",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6c5124de-b681-11f1-8512-b525f1f0d27d/0/ORIGINE_M_6ab274f10ca8d.jpeg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "34da8e56-843f-11f1-a2f4-91b239180977",
+    "uuid": "po-34da8e56-843f-11f1-a2f4-91b239180977",
     "title": "Le Son du destin - Gellis, Beethoven, Tchaïkovski",
     "category": "musique-classique",
     "subcats": [
@@ -21178,17 +16633,18 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/0ac33e27324ec4972c6c.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+    "source": "poirel",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-le-son-du-destin/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+      "https://www.destination-nancy.com/fete-manifestation/concert-le-son-du-destin/"
     ],
-    "serieUuid": "34da8e56-843f-11f1-a2f4-91b239180977",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-34da8e56-843f-11f1-a2f4-91b239180977",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/34da8e56-843f-11f1-a2f4-91b239180977/0/ORIGINE_M_6a5e23030f4bb.jpeg"
   },
   {
-    "uuid": "34da8e56-843f-11f1-a2f4-91b239180977-j2",
+    "uuid": "po-34da8e56-843f-11f1-a2f4-91b239180977-j2",
     "title": "Le Son du destin - Gellis, Beethoven, Tchaïkovski",
     "category": "musique-classique",
     "subcats": [
@@ -21204,13 +16660,14 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/0ac33e27324ec4972c6c.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+    "source": "poirel",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-le-son-du-destin/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+      "https://www.destination-nancy.com/fete-manifestation/concert-le-son-du-destin/"
     ],
-    "serieUuid": "34da8e56-843f-11f1-a2f4-91b239180977",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-34da8e56-843f-11f1-a2f4-91b239180977",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/34da8e56-843f-11f1-a2f4-91b239180977/0/ORIGINE_M_6a5e23030f4bb.jpeg"
   },
   {
@@ -21254,6 +16711,88 @@ const EVENTS = [
     "source": "autre-canal",
     "addedAt": "2026-10-31",
     "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/low_def_hatik_2024-25_refonte_elts-promoteur_draft1_copie.jpg?itok=1oXyY9UR"
+  },
+  {
+    "uuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8-j4",
+    "title": "L'odeur des tissus",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-26",
+    "endDate": "2027-03-26",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9cc849e95432ce595133.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lodeur-des-tissus/",
+      "https://nancy.curieux.net/agenda/evenement/l-odeur-des-tissus",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/23/L-odeur-des-tissus"
+    ],
+    "serieUuid": "aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aacdeffe-7ba2-11f1-80bd-8326ecb9d3f8/0/ORIGINE_M_6a4fb068a9c14.jpeg"
+  },
+  {
+    "uuid": "6c5124de-b681-11f1-8512-b525f1f0d27d-j2",
+    "title": "Compagnie invitée - Peeping Tom",
+    "category": "spectacle",
+    "subcats": [
+      "Danse",
+      "Spectacle"
+    ],
+    "date": "2027-03-26",
+    "endDate": "2027-03-26",
+    "dateText": "",
+    "schedule": "de 20h à 22h",
+    "place": "Opéra national de Nancy-Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/b68f1df053b8f1a9e5ce.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=6c5124de-b681-11f1-8512-b525f1f0d27d",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-compagnie-invitee-peeping-tom/"
+    ],
+    "serieUuid": "6c5124de-b681-11f1-8512-b525f1f0d27d",
+    "addedAt": "2026-09-23",
+    "tags": [
+      "incontournable"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6c5124de-b681-11f1-8512-b525f1f0d27d/0/ORIGINE_M_6ab274f10ca8d.jpeg"
+  },
+  {
+    "uuid": "34da8e56-843f-11f1-a2f4-91b239180977-j2",
+    "title": "Le Son du destin - Gellis, Beethoven, Tchaïkovski",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-03-26",
+    "endDate": "2027-03-26",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/0ac33e27324ec4972c6c.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/concert-le-son-du-destin/",
+      "https://poirel.nancy.fr/agenda/details-agenda?uuid=34da8e56-843f-11f1-a2f4-91b239180977"
+    ],
+    "serieUuid": "34da8e56-843f-11f1-a2f4-91b239180977",
+    "addedAt": "2026-10-25",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/34da8e56-843f-11f1-a2f4-91b239180977/0/ORIGINE_M_6a5e23030f4bb.jpeg"
   },
   {
     "uuid": "6af8f814-e8b8-11f1-b2a7-eb1cd7a852b6",
@@ -21375,7 +16914,7 @@ const EVENTS = [
     "imageSource": "https://www.alentoor.fr/photos/classifieds/6f/33/6f338560dd0bc5c7b7f2d1911cbf81247a172d0a447ff7f394007f314079a079-large.jpg"
   },
   {
-    "uuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+    "uuid": "cx-nuancier-clown",
     "title": "Nuancier clown",
     "category": "spectacle",
     "subcats": [
@@ -21386,21 +16925,109 @@ const EVENTS = [
     "date": "2027-03-30",
     "endDate": "2027-03-30",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/e0cf55b5af1c2847873b.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+    "image": "images/c/1bb3ee98dbeede1d4a43.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
       "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
-      "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
     ],
-    "serieUuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/da07fa58-7ba2-11f1-8d94-6742ff6b6269/0/ORIGINE_M_6a4fb0b7dfd48.jpeg"
+    "serieUuid": "cx-nuancier-clown",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f603495ac2-nuancier-clown.jpg"
+  },
+  {
+    "uuid": "cx-nuancier-clown-j2",
+    "title": "Nuancier clown",
+    "category": "spectacle",
+    "subcats": [
+      "Conférence - Rencontre",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-03-31",
+    "endDate": "2027-03-31",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/1bb3ee98dbeede1d4a43.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
+    ],
+    "serieUuid": "cx-nuancier-clown",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f603495ac2-nuancier-clown.jpg"
+  },
+  {
+    "uuid": "cx-nuancier-clown-j3",
+    "title": "Nuancier clown",
+    "category": "spectacle",
+    "subcats": [
+      "Conférence - Rencontre",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-04-01",
+    "endDate": "2027-04-01",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/1bb3ee98dbeede1d4a43.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
+    ],
+    "serieUuid": "cx-nuancier-clown",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f603495ac2-nuancier-clown.jpg"
+  },
+  {
+    "uuid": "cx-nuancier-clown-j4",
+    "title": "Nuancier clown",
+    "category": "spectacle",
+    "subcats": [
+      "Conférence - Rencontre",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-04-02",
+    "endDate": "2027-04-02",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/1bb3ee98dbeede1d4a43.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
+    ],
+    "serieUuid": "cx-nuancier-clown",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f603495ac2-nuancier-clown.jpg"
   },
   {
     "uuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269-j2",
@@ -21413,62 +17040,6 @@ const EVENTS = [
     ],
     "date": "2027-03-31",
     "endDate": "2027-03-31",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/e0cf55b5af1c2847873b.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
-      "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
-    ],
-    "serieUuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/da07fa58-7ba2-11f1-8d94-6742ff6b6269/0/ORIGINE_M_6a4fb0b7dfd48.jpeg"
-  },
-  {
-    "uuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269-j3",
-    "title": "Nuancier clown",
-    "category": "spectacle",
-    "subcats": [
-      "Conférence - Rencontre",
-      "Théâtre",
-      "Théâtre contemporain"
-    ],
-    "date": "2027-04-01",
-    "endDate": "2027-04-01",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/e0cf55b5af1c2847873b.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
-      "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
-      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
-    ],
-    "serieUuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/da07fa58-7ba2-11f1-8d94-6742ff6b6269/0/ORIGINE_M_6a4fb0b7dfd48.jpeg"
-  },
-  {
-    "uuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269-j4",
-    "title": "Nuancier clown",
-    "category": "spectacle",
-    "subcats": [
-      "Conférence - Rencontre",
-      "Théâtre",
-      "Théâtre contemporain"
-    ],
-    "date": "2027-04-02",
-    "endDate": "2027-04-02",
     "dateText": "",
     "schedule": "20h",
     "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
@@ -21507,6 +17078,34 @@ const EVENTS = [
     "source": "autre-canal",
     "addedAt": "2026-10-09",
     "fallbackImage": "affiches-auto/lcn-nuit-incolore-2027-03-31-6d5a4u.svg"
+  },
+  {
+    "uuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269-j3",
+    "title": "Nuancier clown",
+    "category": "spectacle",
+    "subcats": [
+      "Conférence - Rencontre",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-04-01",
+    "endDate": "2027-04-01",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e0cf55b5af1c2847873b.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
+      "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
+    ],
+    "serieUuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/da07fa58-7ba2-11f1-8d94-6742ff6b6269/0/ORIGINE_M_6a4fb0b7dfd48.jpeg"
   },
   {
     "uuid": "cx-la-nuit-je-doute",
@@ -21575,7 +17174,35 @@ const EVENTS = [
     "fallbackImage": "affiches-auto/lcn-vieux-farka-toure-2027-04-01-lo009p.svg"
   },
   {
-    "uuid": "f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
+    "uuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269-j4",
+    "title": "Nuancier clown",
+    "category": "spectacle",
+    "subcats": [
+      "Conférence - Rencontre",
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-04-02",
+    "endDate": "2027-04-02",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e0cf55b5af1c2847873b.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/clownference-nuancier-clown/",
+      "https://nancy.curieux.net/agenda/evenement/nuancier-clown",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/03/30/Nuancier-clown"
+    ],
+    "serieUuid": "da07fa58-7ba2-11f1-8d94-6742ff6b6269",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/da07fa58-7ba2-11f1-8d94-6742ff6b6269/0/ORIGINE_M_6a4fb0b7dfd48.jpeg"
+  },
+  {
+    "uuid": "zen-vianney",
     "title": "Vianney",
     "category": "musiques-actuelles",
     "subcats": [
@@ -21586,27 +17213,28 @@ const EVENTS = [
     "date": "2027-04-02",
     "endDate": "2027-04-02",
     "dateText": "",
-    "schedule": "de 20h à 22h",
-    "place": "Zénith du Grand Nancy",
+    "schedule": "",
+    "place": "Zénith de Nancy",
     "city": "Maxéville",
     "free": false,
     "reservation": true,
-    "image": "images/c/9c4837b0a361e5f7905a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
+    "image": "images/c/e29f23825873891483f8.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/vianney/",
+    "source": "zenith-nancy",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
       "https://www.destination-nancy.com/fete-manifestation/concert-vianney/",
-      "https://www.zenith-de-nancy.com/evenement/vianney/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Chanson-variete/Lorraine/Meurthe-et-moselle/Nancy/2027/04/02/Vianney"
     ],
-    "serieUuid": "f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f39a36c0-7ada-11f1-afac-f9d8fa1e2668/0/ORIGINE_M_6a4e61576e687.jpeg",
+    "serieUuid": "zen-vianney",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/05/AFF-VIAN-27_28-1-350x524.jpg",
     "tags": [
       "incontournable"
     ]
   },
   {
-    "uuid": "f39a36c0-7ada-11f1-afac-f9d8fa1e2668-j2",
+    "uuid": "zen-vianney-j2",
     "title": "Vianney",
     "category": "musiques-actuelles",
     "subcats": [
@@ -21617,21 +17245,22 @@ const EVENTS = [
     "date": "2027-04-03",
     "endDate": "2027-04-03",
     "dateText": "",
-    "schedule": "de 20h à 22h",
-    "place": "Zénith du Grand Nancy",
+    "schedule": "",
+    "place": "Zénith de Nancy",
     "city": "Maxéville",
     "free": false,
     "reservation": true,
-    "image": "images/c/9c4837b0a361e5f7905a.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
+    "image": "images/c/e29f23825873891483f8.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/vianney/",
+    "source": "zenith-nancy",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
       "https://www.destination-nancy.com/fete-manifestation/concert-vianney/",
-      "https://www.zenith-de-nancy.com/evenement/vianney/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Chanson-variete/Lorraine/Meurthe-et-moselle/Nancy/2027/04/02/Vianney"
     ],
-    "serieUuid": "f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f39a36c0-7ada-11f1-afac-f9d8fa1e2668/0/ORIGINE_M_6a4e61576e687.jpeg",
+    "serieUuid": "zen-vianney",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/05/AFF-VIAN-27_28-1-350x524.jpg",
     "tags": [
       "incontournable"
     ]
@@ -21680,6 +17309,37 @@ const EVENTS = [
     "source": "autre-canal",
     "addedAt": "2026-11-24",
     "fallbackImage": "affiches-auto/lcn-jain-2027-2027-04-02-11tuy0v.svg"
+  },
+  {
+    "uuid": "f39a36c0-7ada-11f1-afac-f9d8fa1e2668-j2",
+    "title": "Vianney",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert",
+      "Musiques actuelles",
+      "Concert - Chanson variété"
+    ],
+    "date": "2027-04-03",
+    "endDate": "2027-04-03",
+    "dateText": "",
+    "schedule": "de 20h à 22h",
+    "place": "Zénith du Grand Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/9c4837b0a361e5f7905a.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/concert-vianney/",
+      "https://www.zenith-de-nancy.com/evenement/vianney/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Chanson-variete/Lorraine/Meurthe-et-moselle/Nancy/2027/04/02/Vianney"
+    ],
+    "serieUuid": "f39a36c0-7ada-11f1-afac-f9d8fa1e2668",
+    "addedAt": "2026-10-25",
+    "tags": [
+      "incontournable"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f39a36c0-7ada-11f1-afac-f9d8fa1e2668/0/ORIGINE_M_6a4e61576e687.jpeg"
   },
   {
     "uuid": "0f5a354a-7ba3-11f1-9eac-db8194aaf111",
@@ -21755,10 +17415,10 @@ const EVENTS = [
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=6c7ebedc-c0a8-11f0-a520-459192b1d604"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6c7ebedc-c0a8-11f0-a520-459192b1d604/0/ORIGINE_M_6915fe2da4021.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6c7ebedc-c0a8-11f0-a520-459192b1d604/0/ORIGINE_M_6915fe2da4021.jpeg"
   },
   {
     "uuid": "al-6525132",
@@ -21921,10 +17581,10 @@ const EVENTS = [
     "image": "images/c/a94e6b66c870ac4e4b25.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=eb3e275a-aab6-11f1-8758-93c852126fde",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb3e275a-aab6-11f1-8758-93c852126fde/0/ORIGINE_M_6a9eacbb5e50f.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/eb3e275a-aab6-11f1-8758-93c852126fde/0/ORIGINE_M_6a9eacbb5e50f.jpeg"
   },
   {
     "uuid": "aaa13698-d7e4-11ef-9f65-c72ca5b787b2",
@@ -21976,7 +17636,7 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5ca2bc8a-c097-11f1-b993-7d7b925e5975/0/ORIGINE_M_6ac360b748bb4.jpeg"
   },
   {
-    "uuid": "0f734a04-843f-11f1-85bb-61990aa9c189",
+    "uuid": "po-0f734a04-843f-11f1-85bb-61990aa9c189",
     "title": "Éclats de cuivre #2 - Carte blanche aux cuivres et aux percussions de l'Orchestre",
     "category": "musique-classique",
     "subcats": [
@@ -21991,13 +17651,40 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/3c54f96a268741a37806.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=0f734a04-843f-11f1-85bb-61990aa9c189",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=0f734a04-843f-11f1-85bb-61990aa9c189",
+    "source": "poirel",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-eclats-de-cuivres-2-carte-blanche-aux-cuivres-et-aux-percussions-de-lorchestre/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=0f734a04-843f-11f1-85bb-61990aa9c189"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=0f734a04-843f-11f1-85bb-61990aa9c189",
+      "https://www.destination-nancy.com/fete-manifestation/concert-eclats-de-cuivres-2-carte-blanche-aux-cuivres-et-aux-percussions-de-lorchestre/"
     ],
-    "serieUuid": "0f734a04-843f-11f1-85bb-61990aa9c189",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-0f734a04-843f-11f1-85bb-61990aa9c189",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0f734a04-843f-11f1-85bb-61990aa9c189/0/ORIGINE_M_6a5e22c44d5cb.jpeg"
+  },
+  {
+    "uuid": "po-0f734a04-843f-11f1-85bb-61990aa9c189-j2",
+    "title": "Éclats de cuivre #2 - Carte blanche aux cuivres et aux percussions de l'Orchestre",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert"
+    ],
+    "date": "2027-04-08",
+    "endDate": "2027-04-08",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/3c54f96a268741a37806.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=0f734a04-843f-11f1-85bb-61990aa9c189",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=0f734a04-843f-11f1-85bb-61990aa9c189",
+      "https://www.destination-nancy.com/fete-manifestation/concert-eclats-de-cuivres-2-carte-blanche-aux-cuivres-et-aux-percussions-de-lorchestre/"
+    ],
+    "serieUuid": "po-0f734a04-843f-11f1-85bb-61990aa9c189",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/0f734a04-843f-11f1-85bb-61990aa9c189/0/ORIGINE_M_6a5e22c44d5cb.jpeg"
   },
   {
@@ -22162,6 +17849,25 @@ const EVENTS = [
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019750/2c3501d1d940a7f4-800x520.webp"
   },
   {
+    "uuid": "cx-les-pieds-tanques-4",
+    "title": "Les pieds tanqués",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-04-10",
+    "endDate": "2027-04-10",
+    "dateText": "Le samedi 10 avril 2027",
+    "schedule": "",
+    "place": "Théâtre La Voyageuse",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/9482a02099da0aee563d.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/les-pieds-tanques-4",
+    "source": "curieux-net",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b1174a44b448-les-pieds-tanques.jpg"
+  },
+  {
     "uuid": "al-6394647",
     "title": "The Loop - Tournée",
     "category": "spectacle",
@@ -22254,10 +17960,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/concert-passions-latines-canciones-y-pasiones/"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f2704916-843e-11f1-8b1b-57612e2797d4/0/ORIGINE_M_6a5e22939a83e.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f2704916-843e-11f1-8b1b-57612e2797d4/0/ORIGINE_M_6a5e22939a83e.jpeg"
   },
   {
     "uuid": "al-6394677",
@@ -22330,10 +18036,10 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/meute/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/7abb32bc-7adb-11f1-9c66-fbb576e24ee8/0/ORIGINE_M_6a4e623a27abc.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/7abb32bc-7adb-11f1-9c66-fbb576e24ee8/0/ORIGINE_M_6a4e623a27abc.jpeg"
   },
   {
     "uuid": "erp-2027-04-15-meute-live-2027",
@@ -22384,7 +18090,7 @@ const EVENTS = [
     ]
   },
   {
-    "uuid": "b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "uuid": "po-b49fa5b4-843e-11f1-b6f1-7dc484307d33",
     "title": "Bazarc Circus - L'Orchestre fait son cirque !",
     "category": "jeune-public",
     "subcats": [
@@ -22400,19 +18106,20 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/e0b4d47e8708c296b55e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "source": "poirel",
     "altUrls": [
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33"
     ],
-    "serieUuid": "b49fa5b4-843e-11f1-b6f1-7dc484307d33",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b49fa5b4-843e-11f1-b6f1-7dc484307d33/0/ORIGINE_M_6a5e222be3014.jpeg",
     "tags": [
       "famille"
     ]
   },
   {
-    "uuid": "b49fa5b4-843e-11f1-b6f1-7dc484307d33-j2",
+    "uuid": "po-b49fa5b4-843e-11f1-b6f1-7dc484307d33-j2",
     "title": "Bazarc Circus - L'Orchestre fait son cirque !",
     "category": "jeune-public",
     "subcats": [
@@ -22428,12 +18135,13 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/e0b4d47e8708c296b55e.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "source": "poirel",
     "altUrls": [
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33"
     ],
-    "serieUuid": "b49fa5b4-843e-11f1-b6f1-7dc484307d33",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b49fa5b4-843e-11f1-b6f1-7dc484307d33/0/ORIGINE_M_6a5e222be3014.jpeg",
     "tags": [
       "famille"
@@ -22462,38 +18170,10 @@ const EVENTS = [
     ],
     "serieUuid": "808e1224-843e-11f1-b502-bddbb67d4a23",
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/808e1224-843e-11f1-b502-bddbb67d4a23/0/ORIGINE_M_6a5e21d48c843.jpeg",
     "tags": [
       "incontournable"
-    ]
-  },
-  {
-    "uuid": "808e1224-843e-11f1-b502-bddbb67d4a23-j2",
-    "title": "Brundibár",
-    "category": "jeune-public",
-    "subcats": [
-      "Concert",
-      "Opéra / lyrique"
     ],
-    "date": "2027-04-17",
-    "endDate": "2027-04-17",
-    "dateText": "",
-    "schedule": "19h",
-    "place": "Opéra national de Nancy-Lorraine",
-    "city": "Nancy",
-    "free": true,
-    "reservation": true,
-    "image": "images/c/66d44a462c2d3d1a6937.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=808e1224-843e-11f1-b502-bddbb67d4a23",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/opera-pour-enfants-brundibar/"
-    ],
-    "serieUuid": "808e1224-843e-11f1-b502-bddbb67d4a23",
-    "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/808e1224-843e-11f1-b502-bddbb67d4a23/0/ORIGINE_M_6a5e21d48c843.jpeg",
-    "tags": [
-      "incontournable"
-    ]
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/808e1224-843e-11f1-b502-bddbb67d4a23/0/ORIGINE_M_6a5e21d48c843.jpeg"
   },
   {
     "uuid": "dn-24680",
@@ -22564,6 +18244,62 @@ const EVENTS = [
     "tags": [
       "fun"
     ]
+  },
+  {
+    "uuid": "b49fa5b4-843e-11f1-b6f1-7dc484307d33-j2",
+    "title": "Bazarc Circus - L'Orchestre fait son cirque !",
+    "category": "jeune-public",
+    "subcats": [
+      "Concert",
+      "Musique classique"
+    ],
+    "date": "2027-04-17",
+    "endDate": "2027-04-17",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/e0b4d47e8708c296b55e.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "altUrls": [
+      "https://poirel.nancy.fr/agenda/details-agenda?uuid=b49fa5b4-843e-11f1-b6f1-7dc484307d33"
+    ],
+    "serieUuid": "b49fa5b4-843e-11f1-b6f1-7dc484307d33",
+    "addedAt": "2026-10-25",
+    "tags": [
+      "famille"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/b49fa5b4-843e-11f1-b6f1-7dc484307d33/0/ORIGINE_M_6a5e222be3014.jpeg"
+  },
+  {
+    "uuid": "808e1224-843e-11f1-b502-bddbb67d4a23-j2",
+    "title": "Brundibár",
+    "category": "jeune-public",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-04-17",
+    "endDate": "2027-04-17",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Opéra national de Nancy-Lorraine",
+    "city": "Nancy",
+    "free": true,
+    "reservation": true,
+    "image": "images/c/66d44a462c2d3d1a6937.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=808e1224-843e-11f1-b502-bddbb67d4a23",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/opera-pour-enfants-brundibar/"
+    ],
+    "serieUuid": "808e1224-843e-11f1-b502-bddbb67d4a23",
+    "addedAt": "2026-07-21",
+    "tags": [
+      "incontournable"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/808e1224-843e-11f1-b502-bddbb67d4a23/0/ORIGINE_M_6a5e21d48c843.jpeg"
   },
   {
     "uuid": "erp-2027-04-17-zazie",
@@ -22651,10 +18387,10 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-la-petite-foire/"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f834dc0a-843d-11f1-9774-a9593b13a4ff/0/ORIGINE_M_6a5e20efc7c42.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f834dc0a-843d-11f1-9774-a9593b13a4ff/0/ORIGINE_M_6a5e20efc7c42.jpeg"
   },
   {
     "uuid": "54014f18-7ada-11f1-9292-91169a690f08",
@@ -22681,10 +18417,10 @@ const EVENTS = [
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=54014f18-7ada-11f1-9292-91169a690f08"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/54014f18-7ada-11f1-9292-91169a690f08/0/ORIGINE_M_6a4e604baeba8.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/54014f18-7ada-11f1-9292-91169a690f08/0/ORIGINE_M_6a4e604baeba8.jpeg"
   },
   {
     "uuid": "d73a74a6-e973-11f1-8e9b-49624e2cf8f8",
@@ -22729,16 +18465,15 @@ const EVENTS = [
     "image": "images/c/caa13487559f0e9be726.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=90c3d6b4-7ada-11f1-b311-798cc42faa61",
     "altUrls": [
-      "https://www.nancy.fr/agenda/details-agenda?uuid=1b8b3346-ab7d-11f1-8761-75b0bd954a34",
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-tom-baldetti/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Humour/Lorraine/Meurthe-et-moselle/Nancy/2027/04/23/Tom-baldetti-tome-1",
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=1b8b3346-ab7d-11f1-8761-75b0bd954a34"
     ],
     "addedAt": "2026-11-11",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/90c3d6b4-7ada-11f1-b311-798cc42faa61/0/ORIGINE_M_6a4e60b1999e2.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/90c3d6b4-7ada-11f1-b311-798cc42faa61/0/ORIGINE_M_6a4e60b1999e2.jpeg"
   },
   {
     "uuid": "lcn-deluxe",
@@ -22784,10 +18519,10 @@ const EVENTS = [
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=df47475e-b03f-11f1-9ae9-5b28b0f88dd7"
     ],
     "addedAt": "2026-09-15",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/df47475e-b03f-11f1-9ae9-5b28b0f88dd7/0/ORIGINE_M_6aa7f5fc25d1f.jpeg",
     "tags": [
       "fun"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/df47475e-b03f-11f1-9ae9-5b28b0f88dd7/0/ORIGINE_M_6aa7f5fc25d1f.jpeg"
   },
   {
     "uuid": "erp-2027-04-24-dani-lary-the-lary-magic-family",
@@ -22974,23 +18709,26 @@ const EVENTS = [
     "imageSource": "https://www.alentoor.fr/assets/img/event/default/brocante-medium.jpg"
   },
   {
-    "uuid": "dn-28453",
-    "title": "Spectacle - Sortie de résidence - Le temps qu'il fait - Le temps qui passe (suite)",
+    "uuid": "cx-sortie-de-residence-le-temps-qu-il-fait-le-temps-qui-passe-suite",
+    "title": "Sortie de résidence : Le temps qu'il fait - Le temps qui passe (suite)",
     "category": "spectacle",
     "subcats": [],
     "date": "2027-05-02",
     "endDate": "2027-05-02",
-    "dateText": "",
+    "dateText": "Le dimanche 2 mai 2027",
     "schedule": "",
-    "place": "",
+    "place": "Théâtre La Voyageuse",
     "city": "Nancy",
-    "free": false,
+    "free": true,
     "reservation": false,
-    "image": "images/c/2669b641bb1c9699d978.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/spectacle-sortie-de-residence-le-temps-quil-fait-le-temps-qui-passe-suite/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-18",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020833/25dc162e15cc8889-800x520.webp"
+    "image": "images/c/91ebb20189671b8cac67.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/sortie-de-residence-le-temps-qu-il-fait-le-temps-qui-passe-suite",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-sortie-de-residence-le-temps-quil-fait-le-temps-qui-passe-suite/"
+    ],
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b13e88c58c99-sortie-de-residence-le-temps-qu-il-fait-le-temps-qui-passe-suite.jpg"
   },
   {
     "uuid": "6ef6032a-4ddc-11f1-a84a-29adf486a615",
@@ -23017,6 +18755,25 @@ const EVENTS = [
     ],
     "addedAt": "2026-05-24",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6ef6032a-4ddc-11f1-a84a-29adf486a615/0/ORIGINE_M_6a02e479916e4.jpeg"
+  },
+  {
+    "uuid": "cx-cabaret-voyageur-d-une-peau-a-l-autre",
+    "title": "Cabaret Voyageur : D'une peau à l'autre",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-05-03",
+    "endDate": "2027-05-03",
+    "dateText": "Le lundi 3 mai 2027",
+    "schedule": "",
+    "place": "Théâtre La Voyageuse",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/235df22946d37e4e3765.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/cabaret-voyageur-d-une-peau-a-l-autre",
+    "source": "curieux-net",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b13e92a6ea49-cabaret-voyageur-d-une-peau-a-l-autre.jpg"
   },
   {
     "uuid": "al-6394641",
@@ -23131,10 +18888,10 @@ const EVENTS = [
     "image": "images/c/64c9fc00fc49ca27da31.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=80da2c38-aab6-11f1-bf96-6ff4c4cc56de",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/80da2c38-aab6-11f1-bf96-6ff4c4cc56de/0/ORIGINE_M_6a9eac08d7687.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/80da2c38-aab6-11f1-bf96-6ff4c4cc56de/0/ORIGINE_M_6a9eac08d7687.jpeg"
   },
   {
     "uuid": "fd7069ac-b681-11f1-9c3d-b913daa6514e",
@@ -23158,13 +18915,13 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-programme-merce-cunningham-alexander-ekman/"
     ],
     "addedAt": "2026-09-23",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/fd7069ac-b681-11f1-9c3d-b913daa6514e/0/ORIGINE_M_6ab275e481777.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/fd7069ac-b681-11f1-9c3d-b913daa6514e/0/ORIGINE_M_6ab275e481777.jpeg"
   },
   {
-    "uuid": "cabce768-843d-11f1-a373-43ec2da69bca",
+    "uuid": "po-cabce768-843d-11f1-a373-43ec2da69bca",
     "title": "Portrait d'orchestre - Beethoven",
     "category": "musique-classique",
     "subcats": [
@@ -23180,14 +18937,64 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/67b42dc10e9e60951c01.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=cabce768-843d-11f1-a373-43ec2da69bca",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=cabce768-843d-11f1-a373-43ec2da69bca",
+    "source": "poirel",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/opera-portrait-dorchestre-ludwig-van-beethoven/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=cabce768-843d-11f1-a373-43ec2da69bca"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=cabce768-843d-11f1-a373-43ec2da69bca",
+      "https://www.destination-nancy.com/fete-manifestation/opera-portrait-dorchestre-ludwig-van-beethoven/"
     ],
-    "serieUuid": "cabce768-843d-11f1-a373-43ec2da69bca",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-cabce768-843d-11f1-a373-43ec2da69bca",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabce768-843d-11f1-a373-43ec2da69bca/0/ORIGINE_M_6a5e20a3831cd.jpeg"
+  },
+  {
+    "uuid": "po-cabce768-843d-11f1-a373-43ec2da69bca-j2",
+    "title": "Portrait d'orchestre - Beethoven",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-05-14",
+    "endDate": "2027-05-14",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/67b42dc10e9e60951c01.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=cabce768-843d-11f1-a373-43ec2da69bca",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=cabce768-843d-11f1-a373-43ec2da69bca",
+      "https://www.destination-nancy.com/fete-manifestation/opera-portrait-dorchestre-ludwig-van-beethoven/"
+    ],
+    "serieUuid": "po-cabce768-843d-11f1-a373-43ec2da69bca",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabce768-843d-11f1-a373-43ec2da69bca/0/ORIGINE_M_6a5e20a3831cd.jpeg"
+  },
+  {
+    "uuid": "cx-scene-ouverte-10-1",
+    "title": "Scène Ouverte #10",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-05-13",
+    "endDate": "2027-05-13",
+    "dateText": "Le jeudi 13 mai 2027",
+    "schedule": "",
+    "place": "Théâtre La Voyageuse",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/71d72c41e76b90b02d76.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/scene-ouverte-10-1",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-scene-ouverte-10/"
+    ],
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b13e9d0bdf07-scene-ouverte-10.jpg"
   },
   {
     "uuid": "cabce768-843d-11f1-a373-43ec2da69bca-j2",
@@ -23214,25 +19021,6 @@ const EVENTS = [
     "serieUuid": "cabce768-843d-11f1-a373-43ec2da69bca",
     "addedAt": "2026-10-25",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/cabce768-843d-11f1-a373-43ec2da69bca/0/ORIGINE_M_6a5e20a3831cd.jpeg"
-  },
-  {
-    "uuid": "dn-28508",
-    "title": "Théâtre - Scène Ouverte - 10",
-    "category": "spectacle",
-    "subcats": [],
-    "date": "2027-05-13",
-    "endDate": "2027-05-13",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/aa65ce858e5b37c9af10.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/theatre-scene-ouverte-10/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020857/16f06ae946035a67-800x520.webp"
   },
   {
     "uuid": "166c8e4c-e975-11f1-904e-31ef125dd5cb",
@@ -23585,7 +19373,6 @@ const EVENTS = [
     "image": "images/c/2647b7c3452e4755f762.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=78cbf826-ea69-11f1-b405-c3f65f665479",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-play-musique-de-film-et-jeu-video/",
       "https://www.destination-nancy.com/fete-manifestation/concert-play-musique-de-film-et-jeu-video/",
       "https://poirel.nancy.fr/agenda/details-agenda?uuid=78cbf826-ea69-11f1-b405-c3f65f665479"
     ],
@@ -23593,7 +19380,7 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/78cbf826-ea69-11f1-b405-c3f65f665479/0/ORIGINE_M_6b098a9678529.jpeg"
   },
   {
-    "uuid": "6b0abe58-843d-11f1-a76f-ab750e839187",
+    "uuid": "po-6b0abe58-843d-11f1-a76f-ab750e839187",
     "title": "Place aux solistes - Le Chant des vents",
     "category": "musique-classique",
     "subcats": [
@@ -23608,13 +19395,40 @@ const EVENTS = [
     "free": false,
     "reservation": true,
     "image": "images/c/d619dfbf4879b5a26e4c.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=6b0abe58-843d-11f1-a76f-ab750e839187",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=6b0abe58-843d-11f1-a76f-ab750e839187",
+    "source": "poirel",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-place-aux-solistes-le-chant-des-vents/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=6b0abe58-843d-11f1-a76f-ab750e839187"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=6b0abe58-843d-11f1-a76f-ab750e839187",
+      "https://www.destination-nancy.com/fete-manifestation/concert-place-aux-solistes-le-chant-des-vents/"
     ],
-    "serieUuid": "6b0abe58-843d-11f1-a76f-ab750e839187",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-6b0abe58-843d-11f1-a76f-ab750e839187",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6b0abe58-843d-11f1-a76f-ab750e839187/0/ORIGINE_M_6a5e200300ace.jpeg"
+  },
+  {
+    "uuid": "po-6b0abe58-843d-11f1-a76f-ab750e839187-j2",
+    "title": "Place aux solistes - Le Chant des vents",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert"
+    ],
+    "date": "2027-05-28",
+    "endDate": "2027-05-28",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/d619dfbf4879b5a26e4c.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=6b0abe58-843d-11f1-a76f-ab750e839187",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=6b0abe58-843d-11f1-a76f-ab750e839187",
+      "https://www.destination-nancy.com/fete-manifestation/concert-place-aux-solistes-le-chant-des-vents/"
+    ],
+    "serieUuid": "po-6b0abe58-843d-11f1-a76f-ab750e839187",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6b0abe58-843d-11f1-a76f-ab750e839187/0/ORIGINE_M_6a5e200300ace.jpeg"
   },
   {
@@ -23643,7 +19457,7 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/6b0abe58-843d-11f1-a76f-ab750e839187/0/ORIGINE_M_6a5e200300ace.jpeg"
   },
   {
-    "uuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "uuid": "cx-l-extravagant-cabaret-de-la-vie",
     "title": "L'extravagant cabaret de la vie",
     "category": "spectacle",
     "subcats": [
@@ -23653,23 +19467,25 @@ const EVENTS = [
     "date": "2027-05-28",
     "endDate": "2027-05-28",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/a5489f9d4199598daaa2.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "image": "images/c/65250d17bb6e79b3963a.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-extravagant-cabaret-de-la-vie",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
       "https://www.destination-nancy.com/fete-manifestation/theatre-lextravagant-cabaret-de-la-vie/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/05/28/L-extravagant-cabaret-de-la-vie"
     ],
-    "serieUuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/27faa974-7b9c-11f1-b382-591ab6ffbc89/0/ORIGINE_M_6a4fa57c3517b.jpeg"
+    "serieUuid": "cx-l-extravagant-cabaret-de-la-vie",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f61bc3b86c-l-extravagant-cabaret-de-la-vie.jpg"
   },
   {
-    "uuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89-j2",
+    "uuid": "cx-l-extravagant-cabaret-de-la-vie-j2",
     "title": "L'extravagant cabaret de la vie",
     "category": "spectacle",
     "subcats": [
@@ -23679,23 +19495,25 @@ const EVENTS = [
     "date": "2027-05-29",
     "endDate": "2027-05-29",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/a5489f9d4199598daaa2.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "image": "images/c/65250d17bb6e79b3963a.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-extravagant-cabaret-de-la-vie",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
       "https://www.destination-nancy.com/fete-manifestation/theatre-lextravagant-cabaret-de-la-vie/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/05/28/L-extravagant-cabaret-de-la-vie"
     ],
-    "serieUuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/27faa974-7b9c-11f1-b382-591ab6ffbc89/0/ORIGINE_M_6a4fa57c3517b.jpeg"
+    "serieUuid": "cx-l-extravagant-cabaret-de-la-vie",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f61bc3b86c-l-extravagant-cabaret-de-la-vie.jpg"
   },
   {
-    "uuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89-j3",
+    "uuid": "cx-l-extravagant-cabaret-de-la-vie-j3",
     "title": "L'extravagant cabaret de la vie",
     "category": "spectacle",
     "subcats": [
@@ -23705,20 +19523,41 @@ const EVENTS = [
     "date": "2027-05-30",
     "endDate": "2027-05-30",
     "dateText": "",
-    "schedule": "19h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/a5489f9d4199598daaa2.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "image": "images/c/65250d17bb6e79b3963a.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/l-extravagant-cabaret-de-la-vie",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
       "https://www.destination-nancy.com/fete-manifestation/theatre-lextravagant-cabaret-de-la-vie/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/05/28/L-extravagant-cabaret-de-la-vie"
     ],
-    "serieUuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/27faa974-7b9c-11f1-b382-591ab6ffbc89/0/ORIGINE_M_6a4fa57c3517b.jpeg"
+    "serieUuid": "cx-l-extravagant-cabaret-de-la-vie",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f61bc3b86c-l-extravagant-cabaret-de-la-vie.jpg"
+  },
+  {
+    "uuid": "cx-circulomania",
+    "title": "Circulomania",
+    "category": "spectacle",
+    "subcats": [],
+    "date": "2027-05-28",
+    "endDate": "2027-05-28",
+    "dateText": "Le vendredi 28 mai 2027",
+    "schedule": "",
+    "place": "Théâtre La Voyageuse",
+    "city": "Nancy",
+    "free": false,
+    "reservation": false,
+    "image": "images/c/978b5ed2b5f39fadb53e.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/circulomania",
+    "source": "curieux-net",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b13ea4d30263-circulomania.jpg"
   },
   {
     "uuid": "al-6152277",
@@ -23733,7 +19572,7 @@ const EVENTS = [
     "city": "Toul",
     "free": false,
     "reservation": false,
-    "image": "images/c/56f973b4aa9c9794c370.jpg",
+    "image": "https://www.alentoor.fr/photos/classifieds/9e/05/9e05bbf9e0d34947d025f4cdab7d81bfa1cbbb51c3e8e3f1f24e9d5fdb24f1a3-large.jpg",
     "url": "https://www.alentoor.fr/toul/agenda/6152277-toute-la-famille-que-j-aime-tournee",
     "source": "alentoor",
     "description": "En découvrant cette famille... Vous allez adorer la vôtre ! Un frère et une soeur, dont le père a toujours été fan de Johnny Hallyday, sont persuadés que pour faire comme son idole, leur père va les déshériter. Ils décident de prendre les devants et de tout faire pour récupérer sa fortune... de son vivant. Cette histoire prouve que la famille c'est vraiment ce qu'il y a de plus cher... Une comédie piquante et déjantée par les auteurs de \"La Moustâche\", où les liens du sang valent de l'or... surt",
@@ -23741,7 +19580,7 @@ const EVENTS = [
     "postalCode": "54200",
     "fetchedAt": "2026-12-10",
     "addedAt": "2026-09-21",
-    "imageSource": "https://www.alentoor.fr/photos/classifieds/9e/05/9e05bbf9e0d34947d025f4cdab7d81bfa1cbbb51c3e8e3f1f24e9d5fdb24f1a3-large.jpg"
+    "fallbackImage": "affiches-auto/al-6152277-2027-05-28-svlyw8.svg"
   },
   {
     "uuid": "al-6337076",
@@ -23816,6 +19655,32 @@ const EVENTS = [
     "imageSource": "https://www.alentoor.fr/photos/classifieds/3a/11/3a11501ff26f0e2ef1b19dd5ca5de488b4437f7eaee4f174e4701d9f23198bac-large.jpg"
   },
   {
+    "uuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89-j2",
+    "title": "L'extravagant cabaret de la vie",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-05-29",
+    "endDate": "2027-05-29",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/a5489f9d4199598daaa2.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lextravagant-cabaret-de-la-vie/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/05/28/L-extravagant-cabaret-de-la-vie"
+    ],
+    "serieUuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/27faa974-7b9c-11f1-b382-591ab6ffbc89/0/ORIGINE_M_6a4fa57c3517b.jpeg"
+  },
+  {
     "uuid": "dn-27119",
     "title": "Foire Expo Nancy",
     "category": "festival",
@@ -23835,8 +19700,34 @@ const EVENTS = [
     "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737019031/25119d865a03a976-800x520.webp"
   },
   {
-    "uuid": "9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
-    "title": "Good Mourning ! (VOSTFR Reloaded)",
+    "uuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89-j3",
+    "title": "L'extravagant cabaret de la vie",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-05-30",
+    "endDate": "2027-05-30",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/a5489f9d4199598daaa2.jpg",
+    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/theatre-lextravagant-cabaret-de-la-vie/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/05/28/L-extravagant-cabaret-de-la-vie"
+    ],
+    "serieUuid": "27faa974-7b9c-11f1-b382-591ab6ffbc89",
+    "addedAt": "2026-07-10",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/27faa974-7b9c-11f1-b382-591ab6ffbc89/0/ORIGINE_M_6a4fa57c3517b.jpeg"
+  },
+  {
+    "uuid": "cx-good-mourning-vostfr-reloaded",
+    "title": "Good Mourning ! Vostfr (Reloaded)",
     "category": "spectacle",
     "subcats": [
       "Théâtre",
@@ -23845,20 +19736,106 @@ const EVENTS = [
     "date": "2027-06-01",
     "endDate": "2027-06-01",
     "dateText": "",
-    "schedule": "20h",
-    "place": "Théâtre de la Manufacture, CDN Nancy Lorraine",
+    "schedule": "",
+    "place": "La Manufacture",
     "city": "Nancy",
     "free": false,
     "reservation": true,
-    "image": "images/c/cc7b87c9d127abd88275.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
+    "image": "images/c/3d3dd327307198cdc29f.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/good-mourning-vostfr-reloaded",
+    "source": "curieux-net",
     "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
       "https://www.destination-nancy.com/fete-manifestation/theatre-good-mourning-vostfr-reloaded/",
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/06/01/Good-mourning"
     ],
-    "serieUuid": "9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
-    "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f2f9a96-7b9b-11f1-9a82-5d48134f23fd/0/ORIGINE_M_6a4fa496afaee.jpeg"
+    "serieUuid": "cx-good-mourning-vostfr-reloaded",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f6257d6b7f-good-mourning-vostfr-reloaded.jpg"
+  },
+  {
+    "uuid": "cx-good-mourning-vostfr-reloaded-j2",
+    "title": "Good Mourning ! Vostfr (Reloaded)",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-06-02",
+    "endDate": "2027-06-02",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/3d3dd327307198cdc29f.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/good-mourning-vostfr-reloaded",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-good-mourning-vostfr-reloaded/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/06/01/Good-mourning"
+    ],
+    "serieUuid": "cx-good-mourning-vostfr-reloaded",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f6257d6b7f-good-mourning-vostfr-reloaded.jpg"
+  },
+  {
+    "uuid": "cx-good-mourning-vostfr-reloaded-j3",
+    "title": "Good Mourning ! Vostfr (Reloaded)",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-06-03",
+    "endDate": "2027-06-03",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/3d3dd327307198cdc29f.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/good-mourning-vostfr-reloaded",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-good-mourning-vostfr-reloaded/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/06/01/Good-mourning"
+    ],
+    "serieUuid": "cx-good-mourning-vostfr-reloaded",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f6257d6b7f-good-mourning-vostfr-reloaded.jpg"
+  },
+  {
+    "uuid": "cx-good-mourning-vostfr-reloaded-j4",
+    "title": "Good Mourning ! Vostfr (Reloaded)",
+    "category": "spectacle",
+    "subcats": [
+      "Théâtre",
+      "Théâtre contemporain"
+    ],
+    "date": "2027-06-04",
+    "endDate": "2027-06-04",
+    "dateText": "",
+    "schedule": "",
+    "place": "La Manufacture",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/3d3dd327307198cdc29f.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/good-mourning-vostfr-reloaded",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
+      "https://www.destination-nancy.com/fete-manifestation/theatre-good-mourning-vostfr-reloaded/",
+      "https://c.estrepublicain.fr/pour-sortir/loisirs/Spectacle-theatre-conte/Theatre-contemporain/Lorraine/Meurthe-et-moselle/Nancy/2027/06/01/Good-mourning"
+    ],
+    "serieUuid": "cx-good-mourning-vostfr-reloaded",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://www.curieux.net/img/e/2026/07/6a4f6257d6b7f-good-mourning-vostfr-reloaded.jpg"
   },
   {
     "uuid": "9f2f9a96-7b9b-11f1-9a82-5d48134f23fd-j2",
@@ -23913,6 +19890,60 @@ const EVENTS = [
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f2f9a96-7b9b-11f1-9a82-5d48134f23fd/0/ORIGINE_M_6a4fa496afaee.jpeg"
   },
   {
+    "uuid": "po-2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+    "title": "Voyage en Italie - Berlioz, Rossini, Respighi",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-06-03",
+    "endDate": "2027-06-03",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/7303cd7a03e065f90e94.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+      "https://www.destination-nancy.com/fete-manifestation/opera-voyage-en-italie/"
+    ],
+    "serieUuid": "po-2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2f0c4fca-843d-11f1-80b4-8f03b45eae4f/0/ORIGINE_M_6a5e1f9e51f98.jpeg"
+  },
+  {
+    "uuid": "po-2f0c4fca-843d-11f1-80b4-8f03b45eae4f-j2",
+    "title": "Voyage en Italie - Berlioz, Rossini, Respighi",
+    "category": "musique-classique",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique"
+    ],
+    "date": "2027-06-04",
+    "endDate": "2027-06-04",
+    "dateText": "",
+    "schedule": "20h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/7303cd7a03e065f90e94.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+      "https://www.destination-nancy.com/fete-manifestation/opera-voyage-en-italie/"
+    ],
+    "serieUuid": "po-2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2f0c4fca-843d-11f1-80b4-8f03b45eae4f/0/ORIGINE_M_6a5e1f9e51f98.jpeg"
+  },
+  {
     "uuid": "9f2f9a96-7b9b-11f1-9a82-5d48134f23fd-j4",
     "title": "Good Mourning ! (VOSTFR Reloaded)",
     "category": "spectacle",
@@ -23937,132 +19968,6 @@ const EVENTS = [
     "serieUuid": "9f2f9a96-7b9b-11f1-9a82-5d48134f23fd",
     "addedAt": "2026-07-10",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9f2f9a96-7b9b-11f1-9a82-5d48134f23fd/0/ORIGINE_M_6a4fa496afaee.jpeg"
-  },
-  {
-    "uuid": "zen-heavy-week-end",
-    "title": "HEAVY WEEK-END",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2027-06-01",
-    "endDate": "2027-06-01",
-    "dateText": "",
-    "schedule": "",
-    "place": "Zénith de Nancy",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/da25f9dc8d96205e92f2.jpg",
-    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
-    "source": "zenith-nancy",
-    "serieUuid": "zen-heavy-week-end",
-    "addedAt": "2026-10-29",
-    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "zen-heavy-week-end-j2",
-    "title": "HEAVY WEEK-END",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2027-06-02",
-    "endDate": "2027-06-02",
-    "dateText": "",
-    "schedule": "",
-    "place": "Zénith de Nancy",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/da25f9dc8d96205e92f2.jpg",
-    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
-    "source": "zenith-nancy",
-    "serieUuid": "zen-heavy-week-end",
-    "addedAt": "2026-10-29",
-    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "zen-heavy-week-end-j3",
-    "title": "HEAVY WEEK-END",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2027-06-03",
-    "endDate": "2027-06-03",
-    "dateText": "",
-    "schedule": "",
-    "place": "Zénith de Nancy",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/da25f9dc8d96205e92f2.jpg",
-    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
-    "source": "zenith-nancy",
-    "serieUuid": "zen-heavy-week-end",
-    "addedAt": "2026-10-29",
-    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "zen-heavy-week-end-j4",
-    "title": "HEAVY WEEK-END",
-    "category": "musiques-actuelles",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2027-06-04",
-    "endDate": "2027-06-04",
-    "dateText": "",
-    "schedule": "",
-    "place": "Zénith de Nancy",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/da25f9dc8d96205e92f2.jpg",
-    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
-    "source": "zenith-nancy",
-    "serieUuid": "zen-heavy-week-end",
-    "addedAt": "2026-10-29",
-    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
-    "tags": [
-      "incontournable"
-    ]
-  },
-  {
-    "uuid": "2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
-    "title": "Voyage en Italie - Berlioz, Rossini, Respighi",
-    "category": "musique-classique",
-    "subcats": [
-      "Concert",
-      "Opéra / lyrique"
-    ],
-    "date": "2027-06-03",
-    "endDate": "2027-06-03",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Salle Poirel",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "images/c/7303cd7a03e065f90e94.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
-    "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/opera-voyage-en-italie/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=2f0c4fca-843d-11f1-80b4-8f03b45eae4f"
-    ],
-    "serieUuid": "2f0c4fca-843d-11f1-80b4-8f03b45eae4f",
-    "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/2f0c4fca-843d-11f1-80b4-8f03b45eae4f/0/ORIGINE_M_6a5e1f9e51f98.jpeg"
   },
   {
     "uuid": "2f0c4fca-843d-11f1-80b4-8f03b45eae4f-j2",
@@ -24114,9 +20019,84 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/spectacle-les-debhordeurs-ou-la-naissance-dun-choeur-de-clown/"
     ],
     "addedAt": "2026-07-10",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/317f5266-7b9b-11f1-a4ed-19242b91b082/0/ORIGINE_M_6a4fa3dea594a.jpeg",
     "tags": [
       "fun"
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/317f5266-7b9b-11f1-a4ed-19242b91b082/0/ORIGINE_M_6a4fa3dea594a.jpeg"
+  },
+  {
+    "uuid": "zen-heavy-week-end",
+    "title": "HEAVY WEEK-END",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert"
+    ],
+    "date": "2027-06-04",
+    "endDate": "2027-06-04",
+    "dateText": "",
+    "schedule": "",
+    "place": "Zénith de Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/da25f9dc8d96205e92f2.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
+    "source": "zenith-nancy",
+    "serieUuid": "zen-heavy-week-end",
+    "addedAt": "2026-10-29",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
+    "tags": [
+      "incontournable"
+    ]
+  },
+  {
+    "uuid": "zen-heavy-week-end-j2",
+    "title": "HEAVY WEEK-END",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert"
+    ],
+    "date": "2027-06-05",
+    "endDate": "2027-06-05",
+    "dateText": "",
+    "schedule": "",
+    "place": "Zénith de Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/da25f9dc8d96205e92f2.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
+    "source": "zenith-nancy",
+    "serieUuid": "zen-heavy-week-end",
+    "addedAt": "2026-10-29",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
+    "tags": [
+      "incontournable"
+    ]
+  },
+  {
+    "uuid": "zen-heavy-week-end-j3",
+    "title": "HEAVY WEEK-END",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert"
+    ],
+    "date": "2027-06-06",
+    "endDate": "2027-06-06",
+    "dateText": "",
+    "schedule": "",
+    "place": "Zénith de Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/da25f9dc8d96205e92f2.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/heavy-week-end/",
+    "source": "zenith-nancy",
+    "serieUuid": "zen-heavy-week-end",
+    "addedAt": "2026-10-29",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/10/Heavy-Weekend_40x60_originale-350x524.jpg",
+    "tags": [
+      "incontournable"
     ]
   },
   {
@@ -24158,11 +20138,11 @@ const EVENTS = [
     "city": "Vandœuvre-lès-Nancy",
     "free": false,
     "reservation": false,
-    "image": "images/c/061bf4ab26259609d62f.jpg",
+    "image": "affiches-auto/vdv-20096-2027-06-05-xl1e8k.svg",
     "url": "https://www.vandoeuvre.fr/evenement/marche-des-createurs/",
     "source": "vandoeuvre",
     "addedAt": "2026-09-24",
-    "imageSource": "https://www.vandoeuvre.fr/wp-content/uploads/2023/07/atelier-philo.jpg"
+    "autoPoster": true
   },
   {
     "uuid": "5fb277fa-c31a-11f1-aa2b-47001d617c12",
@@ -24234,10 +20214,10 @@ const EVENTS = [
     "image": "images/c/6eae084d9e0a140af86a.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=d67ee084-aab6-11f1-8bcf-77b0683927ec",
     "addedAt": "2026-09-08",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d67ee084-aab6-11f1-8bcf-77b0683927ec/0/ORIGINE_M_6a9eac988e14f.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d67ee084-aab6-11f1-8bcf-77b0683927ec/0/ORIGINE_M_6a9eac988e14f.jpeg"
   },
   {
     "uuid": "a135bd42-bd25-11ef-8388-9544cd2afae0",
@@ -24426,10 +20406,31 @@ const EVENTS = [
       "https://www.destination-nancy.com/fete-manifestation/spectacle-le-turc-en-italie/"
     ],
     "addedAt": "2026-07-21",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/c7db184a-843c-11f1-b25e-d70f99635aa7/0/ORIGINE_M_6a5e1ef132214.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/c7db184a-843c-11f1-b25e-d70f99635aa7/0/ORIGINE_M_6a5e1ef132214.jpeg"
+  },
+  {
+    "uuid": "zen-ninho",
+    "title": "NINHO",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert - Rap / Urbain"
+    ],
+    "date": "2027-06-26",
+    "endDate": "2027-06-26",
+    "dateText": "Samedi 26 juin 2027",
+    "schedule": "",
+    "place": "Zénith de Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/049deea3e336df492022.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/ninho/",
+    "source": "zenith-nancy",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/12/Ninho_40x60_originale-350x524.jpg"
   },
   {
     "uuid": "erp-2026-09-26-d-hier-a-aujourd-hui",
@@ -24475,13 +20476,13 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/sch-djadja-dinaz/"
     ],
     "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aa4bed98-ea73-11f1-8185-59d473c48fed/0/ORIGINE_M_6b099bb07c1bd.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/aa4bed98-ea73-11f1-8185-59d473c48fed/0/ORIGINE_M_6b099bb07c1bd.jpeg"
   },
   {
-    "uuid": "9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+    "uuid": "po-9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
     "title": "Hymnes 2 : à vous de jouer !",
     "category": "jeune-public",
     "subcats": [
@@ -24498,13 +20499,45 @@ const EVENTS = [
     "free": true,
     "reservation": true,
     "image": "images/c/e9cafc98d0abec2da344.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+    "source": "poirel",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/concert-hymnes-2-a-vous-de-jouer/",
-      "https://poirel.nancy.fr/agenda/details-agenda?uuid=9e1eaf80-843c-11f1-af34-615c5d1ac5b4"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+      "https://www.destination-nancy.com/fete-manifestation/concert-hymnes-2-a-vous-de-jouer/"
     ],
-    "serieUuid": "9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
-    "addedAt": "2026-10-25",
+    "serieUuid": "po-9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+    "addedAt": "2026-10-22",
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9e1eaf80-843c-11f1-af34-615c5d1ac5b4/0/ORIGINE_M_6a5e1eab2dc77.jpeg",
+    "tags": [
+      "famille"
+    ]
+  },
+  {
+    "uuid": "po-9e1eaf80-843c-11f1-af34-615c5d1ac5b4-j2",
+    "title": "Hymnes 2 : à vous de jouer !",
+    "category": "jeune-public",
+    "subcats": [
+      "Concert",
+      "Opéra / lyrique",
+      "Jeune public"
+    ],
+    "date": "2027-07-03",
+    "endDate": "2027-07-03",
+    "dateText": "",
+    "schedule": "19h",
+    "place": "Salle Poirel",
+    "city": "Nancy",
+    "free": true,
+    "reservation": true,
+    "image": "images/c/e9cafc98d0abec2da344.jpg",
+    "url": "https://poirel.nancy.fr/agenda/details-agenda?uuid=9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+    "source": "poirel",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+      "https://www.destination-nancy.com/fete-manifestation/concert-hymnes-2-a-vous-de-jouer/"
+    ],
+    "serieUuid": "po-9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
+    "addedAt": "2026-10-22",
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9e1eaf80-843c-11f1-af34-615c5d1ac5b4/0/ORIGINE_M_6a5e1eab2dc77.jpeg",
     "tags": [
       "famille"
@@ -24535,10 +20568,10 @@ const EVENTS = [
     ],
     "serieUuid": "9e1eaf80-843c-11f1-af34-615c5d1ac5b4",
     "addedAt": "2026-10-25",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9e1eaf80-843c-11f1-af34-615c5d1ac5b4/0/ORIGINE_M_6a5e1eab2dc77.jpeg",
     "tags": [
       "famille"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/9e1eaf80-843c-11f1-af34-615c5d1ac5b4/0/ORIGINE_M_6a5e1eab2dc77.jpeg"
   },
   {
     "uuid": "3f7b1298-e74c-11f1-b063-35ba72a5752c",
@@ -24563,29 +20596,32 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/christophe-mae/"
     ],
     "addedAt": "2026-11-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3f7b1298-e74c-11f1-b063-35ba72a5752c/0/ORIGINE_M_6b0451116c322.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/3f7b1298-e74c-11f1-b063-35ba72a5752c/0/ORIGINE_M_6b0451116c322.jpeg"
   },
   {
-    "uuid": "dn-28509",
-    "title": "Spectacle - Sortie de résidence - On va pas en faire un drame",
+    "uuid": "cx-sortie-de-residence-on-va-pas-en-faire-un-drame-1",
+    "title": "Sortie de résidence : On va pas en faire un drame",
     "category": "spectacle",
     "subcats": [],
     "date": "2027-07-03",
     "endDate": "2027-07-03",
-    "dateText": "",
+    "dateText": "Le samedi 3 juillet 2027",
     "schedule": "",
-    "place": "",
+    "place": "Théâtre La Voyageuse",
     "city": "Nancy",
-    "free": false,
+    "free": true,
     "reservation": false,
-    "image": "images/c/859e061556f2422f1247.jpg",
-    "url": "https://www.destination-nancy.com/fete-manifestation/spectacle-sortie-de-residence-on-va-pas-en-faire-un-drame-2/",
-    "source": "destination-nancy",
-    "addedAt": "2026-11-19",
-    "imageSource": "https://cdn.iris-etourism.io/media/destination_nancy/737020854/90dcaa2e755512cb-800x520.webp"
+    "image": "images/c/22907c4bd1a06383894d.jpg",
+    "url": "https://nancy.curieux.net/agenda/evenement/sortie-de-residence-on-va-pas-en-faire-un-drame-1",
+    "source": "curieux-net",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-sortie-de-residence-on-va-pas-en-faire-un-drame-2/"
+    ],
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.curieux.net/img/e/2026/12/6b13eb0dcd53b-sortie-de-residence-on-va-pas-en-faire-un-drame.jpg"
   },
   {
     "uuid": "zen-triangle-des-bermudes",
@@ -24697,7 +20733,6 @@ const EVENTS = [
     "image": "images/c/9f28b74999f1bde39fcc.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=9af24dfa-e97f-11f1-963e-992c9f01fd2b",
     "altUrls": [
-      "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-la-taille-des-fruitiers/",
       "https://www.destination-nancy.com/fete-manifestation/ateliers-stages-de-loisirs-la-taille-et-plantation-des-fruitiers/"
     ],
     "addedAt": "2026-11-27",
@@ -24726,10 +20761,54 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/forever-90s/"
     ],
     "addedAt": "2026-11-28",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f031f65e-ea73-11f1-a817-8d1d8c9f03d4/0/ORIGINE_M_6b099c25be691.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/f031f65e-ea73-11f1-a817-8d1d8c9f03d4/0/ORIGINE_M_6b099c25be691.jpeg"
+  },
+  {
+    "uuid": "lcn-bamby",
+    "title": "Bamby",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert",
+      "Dancehall"
+    ],
+    "date": "2027-10-22",
+    "endDate": "2027-10-22",
+    "dateText": "",
+    "schedule": "",
+    "place": "L'Autre Canal",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/import/760-field_illustration_id-1780409043.png%3Fitok%3Davp8uJO-?itok=1-IDuH9m",
+    "url": "https://lautrecanalnancy.fr/agenda/bamby",
+    "source": "autre-canal",
+    "addedAt": "2026-10-31",
+    "fallbackImage": "affiches-auto/lcn-bamby-2027-10-22-c3pjl.svg"
+  },
+  {
+    "uuid": "lcn-ronisia-sensational-tour",
+    "title": "Ronisia",
+    "category": "musiques-actuelles",
+    "subcats": [
+      "Concert",
+      "RnB"
+    ],
+    "date": "2027-10-28",
+    "endDate": "2027-10-28",
+    "dateText": "",
+    "schedule": "",
+    "place": "L'Autre Canal",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/3ea7d277573f6293113b.jpg",
+    "url": "https://lautrecanalnancy.fr/agenda/ronisia-sensational-tour",
+    "source": "autre-canal",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/ronisia.jpeg?itok=JVZA3YrW"
   },
   {
     "uuid": "08306448-7ada-11f1-89f4-5ffb935ea9cd",
@@ -24816,6 +20895,9 @@ const EVENTS = [
     "image": "images/c/4e708b6ec4c45d497951.jpg",
     "url": "https://www.nancy.fr/agenda/details-agenda?uuid=856287fc-f4a1-11f1-93af-29c995e7b2e6",
     "addedAt": "2026-12-10",
+    "altUrls": [
+      "https://www.destination-nancy.com/fete-manifestation/spectacle-representation-thomas-vdb-autruches/"
+    ],
     "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/856287fc-f4a1-11f1-93af-29c995e7b2e6/0/ORIGINE_M_6b1aaf970e776.jpeg"
   },
   {
@@ -24932,10 +21014,10 @@ const EVENTS = [
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Chanson-variete/Lorraine/Meurthe-et-moselle/Nancy/2027/11/25/Gael-faye"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d26feb66-7ada-11f1-9c64-45ec3db71fdf/0/ORIGINE_M_6a4e611fc7737.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/d26feb66-7ada-11f1-9c64-45ec3db71fdf/0/ORIGINE_M_6a4e611fc7737.jpeg"
   },
   {
     "uuid": "5a889812-f512-11f0-96d6-05d356c42e9d",
@@ -24960,10 +21042,10 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/hoshi/"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5a889812-f512-11f0-96d6-05d356c42e9d/0/ORIGINE_M_696dedba9eb2b.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/5a889812-f512-11f0-96d6-05d356c42e9d/0/ORIGINE_M_696dedba9eb2b.jpeg"
   },
   {
     "uuid": "erp-2027-11-26-hoshi-bonjour-docteur-tour-2027",
@@ -24985,25 +21067,6 @@ const EVENTS = [
     "source": "est-republicain",
     "addedAt": "2026-09-16",
     "autoPoster": true
-  },
-  {
-    "uuid": "lud-braderie-de-fin-dannee",
-    "title": "Braderie de fin d année",
-    "category": "autre",
-    "subcats": [],
-    "date": "2027-12-01",
-    "endDate": "2027-12-01",
-    "dateText": "",
-    "schedule": "",
-    "place": "",
-    "city": "Ludres",
-    "free": false,
-    "reservation": false,
-    "image": "images/c/7babc23ffa2e40cf809e.jpg",
-    "url": "https://www.ludres.com/liste-evenements/braderie-de-fin-dannee/",
-    "source": "ludres",
-    "addedAt": "2026-11-27",
-    "imageSource": "https://www.ludres.com/wp-content/uploads/2025/11/vente-documents.jpg"
   },
   {
     "uuid": "7ac1c104-e980-11f1-80b9-eda056cfe76b",
@@ -25053,10 +21116,10 @@ const EVENTS = [
       "https://c.estrepublicain.fr/pour-sortir/loisirs/Concert-musique/Chanson-variete/Lorraine/Meurthe-et-moselle/Nancy/2027/12/04/Patrick-fiori-tournee-2027"
     ],
     "addedAt": "2026-05-24",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/11001ae8-eae6-11f0-b2c4-b55d4eac594c/0/ORIGINE_M_695cdc75c5487.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/11001ae8-eae6-11f0-b2c4-b55d4eac594c/0/ORIGINE_M_695cdc75c5487.jpeg"
   },
   {
     "uuid": "erp-2027-12-04-chimene-badi-origine(s)-tour",
@@ -25103,8 +21166,8 @@ const EVENTS = [
     "imageSource": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/web_kas_-_affiche_sans_texte.jpeg?itok=O2cgGsbV"
   },
   {
-    "uuid": "66999b4e-eef7-11f1-84c7-5f2d9d15a039",
-    "title": "Mousquetaire",
+    "uuid": "zen-mousquetaire",
+    "title": "MOUSQUETAIRE",
     "category": "spectacle",
     "subcats": [
       "Spectacle"
@@ -25112,19 +21175,45 @@ const EVENTS = [
     "date": "2028-01-29",
     "endDate": "2028-01-29",
     "dateText": "",
-    "schedule": "de 15h à 18h",
-    "place": "Zénith du Grand Nancy",
+    "schedule": "",
+    "place": "Zénith de Nancy",
     "city": "Maxéville",
     "free": false,
     "reservation": true,
-    "image": "images/c/51c46ac1e582237a630d.jpg",
-    "url": "https://www.nancy.fr/agenda/details-agenda?uuid=66999b4e-eef7-11f1-84c7-5f2d9d15a039",
+    "image": "images/c/02f297b229a85c58bfce.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/mousquetaire/",
+    "source": "zenith-nancy",
     "altUrls": [
-      "https://www.zenith-de-nancy.com/evenement/mousquetaire/"
+      "https://www.nancy.fr/agenda/details-agenda?uuid=66999b4e-eef7-11f1-84c7-5f2d9d15a039"
     ],
-    "serieUuid": "66999b4e-eef7-11f1-84c7-5f2d9d15a039",
-    "addedAt": "2026-12-04",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/66999b4e-eef7-11f1-84c7-5f2d9d15a039/0/ORIGINE_M_6b112eb1258f8.jpeg"
+    "serieUuid": "zen-mousquetaire",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2025/12/Mousquetaire_40x60_originale-350x524.jpg"
+  },
+  {
+    "uuid": "zen-mousquetaire-j2",
+    "title": "MOUSQUETAIRE",
+    "category": "spectacle",
+    "subcats": [
+      "Spectacle"
+    ],
+    "date": "2028-01-30",
+    "endDate": "2028-01-30",
+    "dateText": "",
+    "schedule": "",
+    "place": "Zénith de Nancy",
+    "city": "Maxéville",
+    "free": false,
+    "reservation": true,
+    "image": "images/c/02f297b229a85c58bfce.jpg",
+    "url": "https://www.zenith-de-nancy.com/evenement/mousquetaire/",
+    "source": "zenith-nancy",
+    "altUrls": [
+      "https://www.nancy.fr/agenda/details-agenda?uuid=66999b4e-eef7-11f1-84c7-5f2d9d15a039"
+    ],
+    "serieUuid": "zen-mousquetaire",
+    "addedAt": "2026-12-19",
+    "imageSource": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2025/12/Mousquetaire_40x60_originale-350x524.jpg"
   },
   {
     "uuid": "66999b4e-eef7-11f1-84c7-5f2d9d15a039-j2",
@@ -25215,10 +21304,10 @@ const EVENTS = [
       "https://www.zenith-de-nancy.com/evenement/michael-gregorio/"
     ],
     "addedAt": "2026-12-04",
-    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/33ebad0e-eef7-11f1-9241-e56e38946f58/0/ORIGINE_M_6b112e5c1e0d4.jpeg",
     "tags": [
       "incontournable"
-    ]
+    ],
+    "imageSource": "https://agenda-static.grandnancy.eu/fichiers/EVENT/33ebad0e-eef7-11f1-9241-e56e38946f58/0/ORIGINE_M_6b112e5c1e0d4.jpeg"
   },
   {
     "uuid": "erp-2028-03-25-priscilla-best-of-tour-2028",

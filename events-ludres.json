@@ -1,21 +1,23 @@
 [
   {
-    "uuid": "lud-braderie-de-fin-dannee",
-    "title": "Braderie de fin d année",
-    "category": "autre",
-    "catLabel": "Autre",
-    "catEmoji": "📌",
-    "subcats": [],
-    "date": "2027-12-01",
-    "endDate": "2027-12-01",
+    "uuid": "lud-stage-de-hip-hop",
+    "title": "Stage de Hip-Hop",
+    "category": "activite",
+    "catLabel": "Activités & ateliers",
+    "catEmoji": "🎨",
+    "subcats": [
+      "sport"
+    ],
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
     "dateText": "",
     "schedule": "",
-    "place": "12",
+    "place": "23",
     "city": "Ludres",
     "free": false,
     "reservation": false,
-    "image": "https://www.ludres.com/wp-content/uploads/2025/11/vente-documents.jpg",
-    "url": "https://www.ludres.com/liste-evenements/braderie-de-fin-dannee/",
+    "image": "https://www.ludres.com/wp-content/uploads/2026/12/stage-hip-hop.jpg",
+    "url": "https://www.ludres.com/liste-evenements/stage-de-hip-hop/",
     "source": "ludres"
   }
 ]

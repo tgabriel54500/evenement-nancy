@@ -1,116 +1,5 @@
 [
   {
-    "uuid": "lcn-les-fantomatiques-attaquent",
-    "title": "Les Fantômatiques attaquent",
-    "category": "musiques-actuelles",
-    "catLabel": "Musiques actuelles",
-    "catEmoji": "🎸",
-    "subcats": [
-      "Concert"
-    ],
-    "date": "2026-12-10",
-    "endDate": "2026-12-10",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": true,
-    "reservation": false,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/lfa_cregis_bourguignon_i60a7251.jpg?itok=kafcs2ZY",
-    "url": "https://lautrecanalnancy.fr/agenda/les-fantomatiques-attaquent",
-    "source": "autre-canal"
-  },
-  {
-    "uuid": "lcn-marche-bio-et-local-29",
-    "title": "Marché bio et local",
-    "category": "activite",
-    "catLabel": "Activités & ateliers",
-    "catEmoji": "🎨",
-    "subcats": [
-      "Rendez-vous",
-      "Halle ouverte"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/20251020_valentine_laurent_-_marche_bio_clautre_canal_web9.jpg?itok=FfuhOcZ3",
-    "url": "https://lautrecanalnancy.fr/agenda/marche-bio-et-local-29",
-    "source": "autre-canal"
-  },
-  {
-    "uuid": "lcn-isha-limsa-d-aulnay-sti-bogdan",
-    "title": "Isha & Limsa d'Aulnay",
-    "category": "musiques-actuelles",
-    "catLabel": "Musiques actuelles",
-    "catEmoji": "🎸",
-    "subcats": [
-      "Concert",
-      "Rap"
-    ],
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/import/661-illustration_id-1770045012.jpg%3Fitok%3DSsPemmmk?itok=KBpZLr2K",
-    "url": "https://lautrecanalnancy.fr/agenda/isha-limsa-d-aulnay-sti-bogdan",
-    "source": "autre-canal"
-  },
-  {
-    "uuid": "lcn-benighted-necroscum",
-    "title": "Benighted",
-    "category": "musiques-actuelles",
-    "catLabel": "Musiques actuelles",
-    "catEmoji": "🎸",
-    "subcats": [
-      "Concert",
-      "Metal"
-    ],
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/import/631-illustration_id-1772641063.jpg%3Fitok%3DNTW9igKF?itok=UzKRpvo7",
-    "url": "https://lautrecanalnancy.fr/agenda/benighted-necroscum",
-    "source": "autre-canal"
-  },
-  {
-    "uuid": "lcn-marche-bio-et-local-concert-mensuel-jean-michel-moog-son-batard",
-    "title": "Marché bio et local",
-    "category": "activite",
-    "catLabel": "Activités & ateliers",
-    "catEmoji": "🎨",
-    "subcats": [
-      "Rendez-vous",
-      "Halle ouverte",
-      "Electro",
-      "Jazz"
-    ],
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/20251020_valentine_laurent_-_marche_bio_clautre_canal_web6.jpg?itok=5ldoYiVj",
-    "url": "https://lautrecanalnancy.fr/agenda/marche-bio-et-local-concert-mensuel-jean-michel-moog-son-batard",
-    "source": "autre-canal"
-  },
-  {
     "uuid": "lcn-decouverte-de-la-trompette-toma-atelier-avec-alexia-coupier",
     "title": "Découverte de la trompette T.O.M.A",
     "category": "activite",
@@ -200,7 +89,7 @@
   },
   {
     "uuid": "lcn-audition-regionale-des-inouis-2027",
-    "title": "Audition régionale des iNOUïS 2027",
+    "title": "Audition des iNOUïS 2027",
     "category": "musiques-actuelles",
     "catLabel": "Musiques actuelles",
     "catEmoji": "🎸",
@@ -241,6 +130,28 @@
     "reservation": true,
     "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/mpl_4361_def_copie.jpg?itok=ad6WZzgq",
     "url": "https://lautrecanalnancy.fr/agenda/mpl",
+    "source": "autre-canal"
+  },
+  {
+    "uuid": "lcn-comment-mieux-faire-societe-5-l-intimite-table-ronde",
+    "title": "Comment mieux faire société #5 : L'intimité",
+    "category": "activite",
+    "catLabel": "Activités & ateliers",
+    "catEmoji": "🎨",
+    "subcats": [
+      "Rendez-vous",
+      "Table ronde"
+    ],
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "dateText": "",
+    "schedule": "",
+    "place": "L'Autre Canal",
+    "city": "Nancy",
+    "free": true,
+    "reservation": false,
+    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/14.jpg?itok=PvqqDbsC",
+    "url": "https://lautrecanalnancy.fr/agenda/comment-mieux-faire-societe-5-l-intimite-table-ronde",
     "source": "autre-canal"
   },
   {
@@ -593,12 +504,14 @@
     "source": "autre-canal"
   },
   {
-    "uuid": "lcn-soiree-finta-0",
+    "uuid": "lcn-soiree-finta-jeanneto",
     "title": "Soirée FINTA +",
     "category": "activite",
     "catLabel": "Activités & ateliers",
     "catEmoji": "🎨",
-    "subcats": [],
+    "subcats": [
+      "Musicien•nes"
+    ],
     "date": "2027-02-18",
     "endDate": "2027-02-18",
     "dateText": "",
@@ -607,8 +520,8 @@
     "city": "Nancy",
     "free": true,
     "reservation": false,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/img-defaut.png?itok=TZuM_OZG",
-    "url": "https://lautrecanalnancy.fr/agenda/soiree-finta-0",
+    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/04-17_-184759_-_nf5_2169.jpg?itok=P2dybT0Y",
+    "url": "https://lautrecanalnancy.fr/agenda/soiree-finta-jeanneto",
     "source": "autre-canal"
   },
   {
@@ -768,28 +681,6 @@
     "reservation": true,
     "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/e.g.o_ok.png?itok=rPOLTmg8",
     "url": "https://lautrecanalnancy.fr/agenda/la-p-tite-fumee-2027",
-    "source": "autre-canal"
-  },
-  {
-    "uuid": "lcn-bamby",
-    "title": "Bamby",
-    "category": "musiques-actuelles",
-    "catLabel": "Musiques actuelles",
-    "catEmoji": "🎸",
-    "subcats": [
-      "Concert",
-      "Dancehall"
-    ],
-    "date": "2027-03-05",
-    "endDate": "2027-03-05",
-    "dateText": "",
-    "schedule": "",
-    "place": "L'Autre Canal",
-    "city": "Nancy",
-    "free": false,
-    "reservation": true,
-    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/import/760-field_illustration_id-1780409043.png%3Fitok%3Davp8uJO-?itok=1-IDuH9m",
-    "url": "https://lautrecanalnancy.fr/agenda/bamby",
     "source": "autre-canal"
   },
   {
@@ -1590,6 +1481,50 @@
     "reservation": true,
     "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/presse3.jpg?itok=3s-QQsG4",
     "url": "https://lautrecanalnancy.fr/agenda/ancienne-ecole-masnada-my-pollux-tawn",
+    "source": "autre-canal"
+  },
+  {
+    "uuid": "lcn-bamby",
+    "title": "Bamby",
+    "category": "musiques-actuelles",
+    "catLabel": "Musiques actuelles",
+    "catEmoji": "🎸",
+    "subcats": [
+      "Concert",
+      "Dancehall"
+    ],
+    "date": "2027-10-22",
+    "endDate": "2027-10-22",
+    "dateText": "",
+    "schedule": "",
+    "place": "L'Autre Canal",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/import/760-field_illustration_id-1780409043.png%3Fitok%3Davp8uJO-?itok=1-IDuH9m",
+    "url": "https://lautrecanalnancy.fr/agenda/bamby",
+    "source": "autre-canal"
+  },
+  {
+    "uuid": "lcn-ronisia-sensational-tour",
+    "title": "Ronisia",
+    "category": "musiques-actuelles",
+    "catLabel": "Musiques actuelles",
+    "catEmoji": "🎸",
+    "subcats": [
+      "Concert",
+      "RnB"
+    ],
+    "date": "2027-10-28",
+    "endDate": "2027-10-28",
+    "dateText": "",
+    "schedule": "",
+    "place": "L'Autre Canal",
+    "city": "Nancy",
+    "free": false,
+    "reservation": true,
+    "image": "https://lautrecanalnancy.fr/sites/default/files/lautrecanal/styles/a4_800/public/ged/ronisia.jpeg?itok=JVZA3YrW",
+    "url": "https://lautrecanalnancy.fr/agenda/ronisia-sensational-tour",
     "source": "autre-canal"
   },
   {
