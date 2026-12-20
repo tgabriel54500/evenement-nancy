@@ -1,26 +1,5 @@
 [
   {
-    "uuid": "vln-518",
-    "title": "5e étage",
-    "category": "activite",
-    "catLabel": "Activités & ateliers",
-    "catEmoji": "🎨",
-    "subcats": [
-      "Culture"
-    ],
-    "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "dateText": "",
-    "schedule": "20h",
-    "place": "Caveau de la Roële",
-    "city": "Villers-lès-Nancy",
-    "free": false,
-    "reservation": false,
-    "image": "https://www.villerslesnancy.fr/fileadmin/mediatheque/agendas/2026/0123_THEATRE__c__Gallica_Bnf.jpeg",
-    "url": "https://www.villerslesnancy.fr/agenda/evenement/5e-etage",
-    "source": "villers-les-nancy"
-  },
-  {
     "uuid": "vln-103",
     "title": "Repair café",
     "category": "activite",
@@ -29,7 +8,7 @@
     "subcats": [
       "Environnement"
     ],
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "endDate": "2027-06-30",
     "dateText": "",
     "schedule": "17h > 19h",
@@ -52,7 +31,7 @@
       "Culture",
       "Petite enfance"
     ],
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "endDate": "2027-06-12",
     "dateText": "",
     "schedule": "10h",
