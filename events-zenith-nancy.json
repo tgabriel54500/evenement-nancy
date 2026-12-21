@@ -1,26 +1,5 @@
 [
   {
-    "uuid": "zen-les-quatre-saisons",
-    "title": "Les Quatre Saisons",
-    "category": "spectacle",
-    "catLabel": "Spectacles",
-    "catEmoji": "🎭",
-    "subcats": [
-      "Danse"
-    ],
-    "date": "2026-12-20",
-    "endDate": "2026-12-20",
-    "dateText": "Dimanche 20 décembre 2026",
-    "schedule": "",
-    "place": "Zénith de Nancy",
-    "city": "Maxéville",
-    "free": false,
-    "reservation": true,
-    "image": "https://www.zenith-de-nancy.com/wp/wp-content/uploads/sites/14/2026/03/AFFICHE-4-SAISONS-FR-002-350x524.jpg",
-    "url": "https://www.zenith-de-nancy.com/evenement/les-quatre-saisons/",
-    "source": "zenith-nancy"
-  },
-  {
     "uuid": "zen-casse-noisette-2",
     "title": "Casse-Noisette",
     "category": "spectacle",
@@ -552,7 +531,7 @@
     "catLabel": "Musiques actuelles",
     "catEmoji": "🎸",
     "subcats": [
-      "Concert"
+      "Concert - Rap / Urbain"
     ],
     "date": "2027-07-02",
     "endDate": "2027-07-02",
@@ -594,7 +573,7 @@
     "catLabel": "Musiques actuelles",
     "catEmoji": "🎸",
     "subcats": [
-      "Concert"
+      "Concert - Rap / Urbain"
     ],
     "date": "2027-07-04",
     "endDate": "2027-07-04",
